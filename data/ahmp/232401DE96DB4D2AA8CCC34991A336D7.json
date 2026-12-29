@@ -1,0 +1,739 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "232401DE96DB4D2AA8CCC34991A336D7",
+ "url": "https://digi.ahmp.cz/pragapublica/permalink/232401DE96DB4D2AA8CCC34991A336D7",
+ "signature": "VNŘ N2 O1 Z2",
+ "parish": "Praha Vinoř",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Čakovice",
+  "Kbely",
+  "Letňany",
+  "Mírovice",
+  "Miškovice",
+  "Podolanka",
+  "Přezletice",
+  "Radonice",
+  "Satalice",
+  "Třeboradice",
+  "Veleň",
+  "Vinoř",
+  "Ctěnice"
+ ],
+ "place_codes": {
+  "Čakovice": 400751,
+  "Kbely": 400777,
+  "Letňany": 400807,
+  "Mírovice": 177741,
+  "Miškovice": 131555,
+  "Podolanka": 124141,
+  "Přezletice": 135305,
+  "Radonice": 138240,
+  "Satalice": 146137,
+  "Třeboradice": 400769,
+  "Veleň": 177750,
+  "Vinoř": 182371
+ },
+ "records": {
+  "N": "1711–1736",
+  "O": "1711–1736",
+  "Z": "1711–1736"
+ },
+ "scans": 287,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1711,
+   "page": "fol. 3"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1711,
+   "year_to": 1712,
+   "page": "fol. 8"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1712,
+   "year_to": 1713,
+   "page": "fol. 12"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1713,
+   "page": "fol. 13"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1714,
+   "page": "fol. 17"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1715,
+   "page": "fol. 22"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1715,
+   "year_to": 1716,
+   "page": "fol. 28"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1717,
+   "page": "fol. 33"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1718,
+   "page": "fol. 40"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1718,
+   "year_to": 1719,
+   "page": "fol. 47"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1719,
+   "year_to": 1720,
+   "page": "fol. 53"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1720,
+   "year_to": 1721,
+   "page": "fol. 58"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1721,
+   "year_to": 1722,
+   "page": "fol. 64"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1723,
+   "page": "fol. 72"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1724,
+   "page": "fol. 78"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1725,
+   "page": "fol. 84"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1726,
+   "page": "fol. 89"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1726,
+   "year_to": 1727,
+   "page": "fol. 95"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1728,
+   "page": "fol. 100"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1729,
+   "page": "fol. 105"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1729,
+   "year_to": 1730,
+   "page": "fol. 110"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1731,
+   "page": "fol. 116"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1732,
+   "page": "fol. 120"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1732,
+   "year_to": 1733,
+   "page": "fol. 126"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1733,
+   "year_to": 1734,
+   "page": "fol. 137"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1734,
+   "page": "fol. 144"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1711,
+   "page": "fol. 144",
+   "note": "nemanželské křty"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1712,
+   "year_to": 1714,
+   "page": "fol. 145",
+   "note": "nemanželské křty"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1722,
+   "page": "fol. 151",
+   "note": "nemanželské křty"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1711,
+   "page": "fol. 151"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1712,
+   "page": "fol. 153"
+  },
+  {
+   "scan": 156,
+   "type": "O",
+   "year": 1712,
+   "year_to": 1713,
+   "page": "fol. 154"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1713,
+   "year_to": 1714,
+   "page": "fol. 155"
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1715,
+   "page": "fol. 157"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1716,
+   "page": "fol. 159"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1716,
+   "year_to": 1717,
+   "page": "fol. 160"
+  },
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1718,
+   "page": "fol. 162"
+  },
+  {
+   "scan": 165,
+   "type": "O",
+   "year": 1718,
+   "year_to": 1719,
+   "page": "fol. 163"
+  },
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1719,
+   "year_to": 1720,
+   "page": "fol. 164"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1720,
+   "year_to": 1721,
+   "page": "fol. 166"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1722,
+   "page": "fol. 170"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1723,
+   "page": "fol. 173"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1724,
+   "page": "fol. 175"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1724,
+   "year_to": 1725,
+   "page": "fol. 177"
+  },
+  {
+   "scan": 181,
+   "type": "O",
+   "year": 1725,
+   "year_to": 1726,
+   "page": "fol. 179"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1726,
+   "year_to": 1727,
+   "page": "fol. 181"
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1728,
+   "page": "fol. 183"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1729,
+   "page": "fol. 185"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1729,
+   "year_to": 1730,
+   "page": "fol. 186"
+  },
+  {
+   "scan": 191,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1731,
+   "page": "fol. 189"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "page": "fol. 191"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1733,
+   "page": "fol. 193"
+  },
+  {
+   "scan": 198,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "page": "fol. 196"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1734,
+   "year_to": 1735,
+   "page": "fol. 197"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "page": "fol. 199"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1736,
+   "page": "fol. 200"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1711,
+   "page": "fol. 216"
+  },
+  {
+   "scan": 204,
+   "type": "Z",
+   "year": 1711,
+   "year_to": 1712,
+   "page": "fol. 217"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1713,
+   "page": "fol. 220"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1713,
+   "year_to": 1714,
+   "page": "fol. 223"
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1715,
+   "page": "fol. 225"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1715,
+   "year_to": 1716,
+   "page": "fol. 226"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1717,
+   "page": "fol. 228"
+  },
+  {
+   "scan": 217,
+   "type": "Z",
+   "year": 1718,
+   "page": "fol. 230"
+  },
+  {
+   "scan": 219,
+   "type": "Z",
+   "year": 1719,
+   "page": "fol. 232"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1719,
+   "year_to": 1720,
+   "page": "fol. 236"
+  },
+  {
+   "scan": 226,
+   "type": "Z",
+   "year": 1720,
+   "year_to": 1721,
+   "page": "fol. 239"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1721,
+   "year_to": 1722,
+   "page": "fol. 242"
+  },
+  {
+   "scan": 231,
+   "type": "Z",
+   "year": 1723,
+   "page": "fol. 244"
+  },
+  {
+   "scan": 233,
+   "type": "Z",
+   "year": 1723,
+   "year_to": 1724,
+   "page": "fol. 246"
+  },
+  {
+   "scan": 234,
+   "type": "Z",
+   "year": 1724,
+   "year_to": 1725,
+   "page": "fol. 247"
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1725,
+   "year_to": 1726,
+   "page": "fol. 248"
+  },
+  {
+   "scan": 236,
+   "type": "Z",
+   "year": 1726,
+   "year_to": 1727,
+   "page": "fol. 249"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1727,
+   "year_to": 1728,
+   "page": "fol. 251"
+  },
+  {
+   "scan": 240,
+   "type": "Z",
+   "year": 1728,
+   "year_to": 1729,
+   "page": "fol. 256"
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1729,
+   "year_to": 1730,
+   "page": "fol. 257"
+  },
+  {
+   "scan": 242,
+   "type": "Z",
+   "year": 1730,
+   "year_to": 1731,
+   "page": "fol. 258"
+  },
+  {
+   "scan": 243,
+   "type": "Z",
+   "year": 1731,
+   "year_to": 1732,
+   "page": "fol. 259"
+  },
+  {
+   "scan": 245,
+   "type": "Z",
+   "year": 1732,
+   "year_to": 1733,
+   "page": "fol. 261"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "page": "fol. 265"
+  },
+  {
+   "scan": 253,
+   "type": "Z",
+   "year": 1734,
+   "year_to": 1735,
+   "page": "fol. 269"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1735,
+   "year_to": 1736,
+   "page": "fol. 271"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1736,
+   "page": "fol. 275"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1734,
+   "page": "fol. 281",
+   "note": "pokračování manželských křtů"
+  },
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1734,
+   "year_to": 1735,
+   "page": "fol. 282",
+   "note": "pokračování manželských křtů"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1735,
+   "year_to": 1736,
+   "page": "fol. 291",
+   "note": "pokračování manželských křtů"
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1736,
+   "page": "fol. 298",
+   "note": "pokračování manželských křtů"
+  },
+  {
+   "scan": 278,
+   "type": "N",
+   "year": 1722,
+   "year_to": 1723,
+   "page": "fol. 316",
+   "note": "nemanželské křty"
+  },
+  {
+   "scan": 279,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1724,
+   "page": "fol. 317",
+   "note": "nemanželské křty"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1724,
+   "year_to": 1729,
+   "page": "fol. 318",
+   "note": "nemanželské křty"
+  },
+  {
+   "scan": 281,
+   "type": "N",
+   "year": 1730,
+   "year_to": 1733,
+   "page": "fol. 319",
+   "note": "nemanželské křty"
+  },
+  {
+   "scan": 282,
+   "type": "N",
+   "year": 1733,
+   "year_to": 1735,
+   "page": "fol. 320",
+   "note": "nemanželské křty"
+  },
+  {
+   "scan": 283,
+   "type": "N",
+   "year": 1735,
+   "year_to": 1736,
+   "page": "fol. 321",
+   "note": "nemanželské křty"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1736,
+   "page": "fol. 322",
+   "note": "nemanželské křty"
+  },
+  {
+   "scan": 285,
+   "type": "blank"
+  },
+  {
+   "scan": 286,
+   "type": "blank"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "5–146",
+   "type": "N",
+   "years": "1711–1734"
+  },
+  {
+   "scans": "146–153",
+   "type": "N",
+   "years": "1711–1722"
+  },
+  {
+   "scans": "153–202",
+   "type": "O",
+   "years": "1711–1736"
+  },
+  {
+   "scans": "203–259",
+   "type": "Z",
+   "years": "1711–1736"
+  },
+  {
+   "scans": "260–277",
+   "type": "N",
+   "years": "1734–1736"
+  },
+  {
+   "scans": "278–284",
+   "type": "N",
+   "years": "1722–1736"
+  }
+ ],
+ "notes": [
+  "Bez rejstříku. Ves je uvedena na okraji zápisu.",
+  "Křty manželských dětí do 2. 11. 1734 na sn. 5–146, pokračují na sn. 260–277.",
+  "Nemanželské křty mají vlastní oddíly: sn. 146 (pravá strana) – 153 a 278–284.",
+  "Křty z července 1713 v knize chybějí.",
+  "Zemřelí při moru 1713 od sn. 208 (pravá strana).",
+  "Číslování folií skáče: mezi sn. 202 a 203, 238 a 239, 259 a 260, 277 a 278."
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

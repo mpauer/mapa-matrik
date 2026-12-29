@@ -1,0 +1,97 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be93535c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be93535c-f13c-102f-8255-0050568c0263",
+ "signature": "Šu II 2",
+ "parish": "Bludov",
+ "district": "Šumperk",
+ "places": [
+  "Bludov",
+  "Dolní Studénky"
+ ],
+ "place_codes": {
+  "Bludov": 5819,
+  "Dolní Studénky": 30201
+ },
+ "records": {
+  "N": "1710–1743",
+  "O": "1710–1743",
+  "Z": "1710–1743",
+  "iN": "1720–1743"
+ },
+ "language": "latina",
+ "index": {
+  "scans": "250–268",
+  "refers_to": "page"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1710
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1715
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1716
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1718
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1718
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1741
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1742
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1713
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1739
+  },
+  {
+   "scan": 284,
+   "type": "Z",
+   "year": 1733
+  },
+  {
+   "scan": 293,
+   "type": "Z",
+   "year": 1737
+  },
+  {
+   "scan": 306,
+   "type": "Z",
+   "year": 1743
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

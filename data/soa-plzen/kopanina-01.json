@@ -1,0 +1,151 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kopanina-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/kopanina-01",
+ "signature": "Kopanina 01",
+ "parish": "Kopanina",
+ "district": "Cheb",
+ "places": [
+  "Kopanina",
+  "Hluboká",
+  "Horka",
+  "Mlýnek",
+  "Milhostov",
+  "Bor",
+  "Děvín",
+  "Mostek",
+  "Doubrava"
+ ],
+ "place_codes": {
+  "Kopanina": 69213,
+  "Hluboká": 94790,
+  "Horka": 94803,
+  "Mlýnek": 69221,
+  "Milhostov": 94811
+ },
+ "records": {
+  "N": "1653–1683",
+  "O": "1653–1682",
+  "Z": "1653–1682",
+  "iN": "1653–1683",
+  "iO": "1653–1671"
+ },
+ "scans": 181,
+ "language": "němčina, latina",
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1654
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1656
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1658
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1658
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1660
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1660
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1661
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1663
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1663
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1666
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1667
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1661,
+   "year_to": 1663
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1663
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1660
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1660
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1667
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1668
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1673
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1674
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1675
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1677
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

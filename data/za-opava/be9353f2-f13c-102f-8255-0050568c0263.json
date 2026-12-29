@@ -1,0 +1,234 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9353f2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9353f2-f13c-102f-8255-0050568c0263",
+ "signature": "Šu II 1",
+ "parish": "Bludov",
+ "district": "Šumperk",
+ "places": [
+  "Bludov",
+  "Dolní Studénky"
+ ],
+ "place_codes": {
+  "Bludov": 5819,
+  "Dolní Studénky": 30201
+ },
+ "records": {
+  "N": "1658–1710",
+  "O": "1658–1710",
+  "Z": "1658–1710"
+ },
+ "notes": [
+  "Bez rejstříku."
+ ],
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1658
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1660
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1661
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1665
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1666
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1670
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1679
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1680
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1682
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1687
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1688
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1688
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1695
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1696
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1697
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1697
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1672
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1680
+  },
+  {
+   "scan": 185,
+   "type": "O",
+   "year": 1680
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1682
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1684
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1687
+  },
+  {
+   "scan": 198,
+   "type": "O",
+   "year": 1689
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1691
+  },
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1693
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1695
+  },
+  {
+   "scan": 209,
+   "type": "O",
+   "year": 1695
+  },
+  {
+   "scan": 224,
+   "type": "O",
+   "year": 1707
+  },
+  {
+   "scan": 227,
+   "type": "O",
+   "year": 1709
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1681
+  },
+  {
+   "scan": 265,
+   "type": "Z",
+   "year": 1683
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1684
+  },
+  {
+   "scan": 269,
+   "type": "Z",
+   "year": 1685
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1688
+  },
+  {
+   "scan": 279,
+   "type": "Z",
+   "year": 1690
+  },
+  {
+   "scan": 280,
+   "type": "Z",
+   "year": 1691
+  },
+  {
+   "scan": 283,
+   "type": "Z",
+   "year": 1691
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1693
+  },
+  {
+   "scan": 298,
+   "type": "Z",
+   "year": 1697
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1698
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

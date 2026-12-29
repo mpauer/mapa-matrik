@@ -1,0 +1,120 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10765",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10765",
+ "signature": "Třebotov 01",
+ "parish": "Třebotov",
+ "district": "Praha-západ",
+ "places": [
+  "Třebotov"
+ ],
+ "place_codes": {
+  "Třebotov": 170399
+ },
+ "records": {
+  "N": "1707–1749",
+  "O": "1707–1749",
+  "Z": "1707–1749"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1708
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1710
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1711
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1714
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1718
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1722
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1730
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1731
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1733
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1715
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1724,
+   "year_to": 1725
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1738
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1744
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1748
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1720
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1722
+  },
+  {
+   "scan": 212,
+   "type": "Z",
+   "year": 1742
+  },
+  {
+   "scan": 214,
+   "type": "Z",
+   "year": 1742
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

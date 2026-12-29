@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10772",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10772",
+ "signature": "Třebotov 02",
+ "parish": "Třebotov",
+ "district": "Praha-západ",
+ "places": [
+  "Třebotov"
+ ],
+ "place_codes": {
+  "Třebotov": 170399
+ },
+ "records": {
+  "N": "1749–1770",
+  "O": "1749–1770",
+  "Z": "1749–1771"
+ },
+ "scans": 142,
+ "notes": [
+  "Křty mají číslované jen pravé strany: folio = snímek − 3. Oddaní a zemřelí jsou stránkovaní."
+ ],
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1752
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1760
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1762
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1764
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1766
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1770
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1754
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1755
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1758
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1762
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1762
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1769
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

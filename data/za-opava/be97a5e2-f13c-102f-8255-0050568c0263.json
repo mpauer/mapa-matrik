@@ -23,9 +23,153 @@
   {
    "by": "santicz88",
    "date": "2026-12-21"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
   }
  ],
  "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1696
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1696
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1697
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1702
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1706
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1707
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1711
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1718
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1719
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1720
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1721
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1722
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1723
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1726
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1726
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1728
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1746
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1695
+  },
+  {
+   "scan": 223,
+   "type": "O",
+   "year": 1697
+  },
+  {
+   "scan": 224,
+   "type": "O",
+   "year": 1698
+  },
+  {
+   "scan": 242,
+   "type": "O",
+   "year": 1708
+  },
+  {
+   "scan": 248,
+   "type": "O",
+   "year": 1712
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1713
+  },
+  {
+   "scan": 254,
+   "type": "O",
+   "year": 1716
+  },
+  {
+   "scan": 257,
+   "type": "O",
+   "year": 1719
+  },
+  {
+   "scan": 278,
+   "type": "O",
+   "year": 1740
+  },
+  {
+   "scan": 279,
+   "type": "O",
+   "year": 1740
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1747
+  },
   {
    "scan": 286,
    "type": "O",
@@ -33,10 +177,45 @@
    "by": "santicz88"
   },
   {
+   "scan": 297,
+   "type": "O",
+   "year": 1752
+  },
+  {
+   "scan": 312,
+   "type": "O",
+   "year": 1759
+  },
+  {
+   "scan": 326,
+   "type": "Z",
+   "year": 1699
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1700
+  },
+  {
+   "scan": 351,
+   "type": "Z",
+   "year": 1708
+  },
+  {
    "scan": 478,
    "type": "N",
    "year": 1753,
    "by": "santicz88"
+  },
+  {
+   "scan": 484,
+   "type": "N",
+   "year": 1754
+  },
+  {
+   "scan": 502,
+   "type": "N",
+   "year": 1756
   }
  ]
 }

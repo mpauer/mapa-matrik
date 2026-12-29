@@ -1,0 +1,102 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4198",
+ "url": "https://digi.ceskearchivy.cz/4198",
+ "signature": "Chvojnov 1",
+ "parish": "Chvojnov",
+ "district": "Pelhřimov",
+ "places": [
+  "Chvojnov"
+ ],
+ "place_codes": {
+  "Chvojnov": 55395
+ },
+ "records": {
+  "N": "1627–1711",
+  "O": "1627–1711"
+ },
+ "language": "čeština",
+ "notes": [
+  "Listy křtů jsou zpřeházené a část chybí."
+ ],
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1665
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1698
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1699
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1641
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1641
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1650
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1656
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1677
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1678
+  },
+  {
+   "scan": 241,
+   "type": "N",
+   "year": 1679
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1680
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1682
+  },
+  {
+   "scan": 295,
+   "type": "N",
+   "year": 1701
+  },
+  {
+   "scan": 299,
+   "type": "N",
+   "year": 1704
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kopanina-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/kopanina-03",
+ "signature": "Kopanina 03",
+ "parish": "Kopanina",
+ "district": "Cheb",
+ "places": [
+  "Kopanina",
+  "Hluboká",
+  "Horka",
+  "Mlýnek",
+  "Milhostov",
+  "Bor",
+  "Děvín",
+  "Mostek"
+ ],
+ "place_codes": {
+  "Kopanina": 69213,
+  "Hluboká": 94790,
+  "Horka": 94803,
+  "Mlýnek": 69221,
+  "Milhostov": 94811
+ },
+ "records": {
+  "N": "1720–1784",
+  "O": "1720–1784",
+  "Z": "1720–1784",
+  "iN": "1720–1784"
+ },
+ "scans": 237,
+ "language": "němčina, latina",
+ "points": [
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1724
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1725
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1730
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1748
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1748
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1752
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1753
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1754
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1757
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1758
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1759
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1761
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1764
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1764
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1766
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1777
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1780
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1782
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1722,
+   "year_to": 1723
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1749
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1752
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1774
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1775
+  },
+  {
+   "scan": 165,
+   "type": "O",
+   "year": 1780
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1721
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1725
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1726
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1729
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1729
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1732,
+   "year_to": 1733
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1735
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1746
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1756
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1759
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1765
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1771,
+   "year_to": 1772
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

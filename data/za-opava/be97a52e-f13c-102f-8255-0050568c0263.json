@@ -1,0 +1,236 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be97a52e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be97a52e-f13c-102f-8255-0050568c0263",
+ "signature": "Zá IV 1",
+ "parish": "Dubicko",
+ "district": "Šumperk",
+ "places": [
+  "Dubicko",
+  "Hrabová"
+ ],
+ "place_codes": {
+  "Dubicko": 33529,
+  "Hrabová": 46540
+ },
+ "records": {
+  "N": "1652–1694",
+  "O": "1659–1694",
+  "Z": "1683–1694"
+ },
+ "scans": 290,
+ "language": "čeština",
+ "notes": [
+  "Počáteční roky v records jsou podle nejstarších zapsaných bodů, kniha může začínat dřív."
+ ],
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1652
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1654
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1657
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1659
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1662
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1662
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1663
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1664
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1664
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1667
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1668
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1670
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1673
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1674
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1674
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1675
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1676
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1678
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1680
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1682
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1685
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1686
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1688
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1690
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1690
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1690
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1659
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1666
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1671
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1673
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1680
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1681
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1683
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1684
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1689
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1693
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1684
+  },
+  {
+   "scan": 273,
+   "type": "Z",
+   "year": 1690
+  },
+  {
+   "scan": 276,
+   "type": "Z",
+   "year": 1691
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

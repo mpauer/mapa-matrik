@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kopanina-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/kopanina-02",
+ "signature": "Kopanina 02",
+ "parish": "Kopanina",
+ "district": "Cheb",
+ "places": [
+  "Kopanina",
+  "Hluboká",
+  "Horka",
+  "Mlýnek",
+  "Bor",
+  "Děvín",
+  "Mostek"
+ ],
+ "place_codes": {
+  "Kopanina": 69213,
+  "Hluboká": 94790,
+  "Horka": 94803,
+  "Mlýnek": 69221
+ },
+ "records": {
+  "N": "1683–1719",
+  "O": "1683–1720",
+  "Z": "1683–1719",
+  "iN": "1683–1719"
+ },
+ "scans": 121,
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1685
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1692
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1697
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1700
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1701
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1683
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1683
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1687
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1691
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1694
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1718
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1719
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1684
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1685
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1686
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1692
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1696
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1700
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1712
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1719
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

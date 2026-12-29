@@ -1,0 +1,159 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5657",
+ "url": "https://digi.ceskearchivy.cz/5657",
+ "signature": "Mladé Bříště 1",
+ "parish": "Mladé Bříště",
+ "district": "Pelhřimov",
+ "places": [
+  "Mladé Bříště",
+  "Petrovice",
+  "Kletečná",
+  "Rybníček",
+  "Jiřice"
+ ],
+ "place_codes": {
+  "Mladé Bříště": 96768,
+  "Petrovice": 119946,
+  "Kletečná": 66184,
+  "Rybníček": 55409,
+  "Jiřice": 61042
+ },
+ "records": {
+  "N": "1707–1734",
+  "O": "1707–1734",
+  "Z": "1707–1734"
+ },
+ "scans": 178,
+ "sections": [
+  {
+   "scans": "4–109",
+   "type": "N"
+  },
+  {
+   "scans": "109–139",
+   "type": "O"
+  }
+ ],
+ "notes": [
+  "Bez rejstříku. Zemřelí od sn. 140."
+ ],
+ "points": [
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1709
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1710
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1711
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1712
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1716
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1716
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1723
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1725
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1707,
+   "year_to": 1708
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1712
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1713,
+   "year_to": 1714
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1715
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1715
+  },
+  {
+   "scan": 131,
+   "type": "O",
+   "year": 1729
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1732
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1720
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1720
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1730
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1730,
+   "year_to": 1731
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1731
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1734
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

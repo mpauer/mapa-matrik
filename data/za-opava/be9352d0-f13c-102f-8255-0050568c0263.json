@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9352d0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9352d0-f13c-102f-8255-0050568c0263",
+ "signature": "Šu II 3",
+ "parish": "Bludov",
+ "district": "Šumperk",
+ "places": [
+  "Bludov",
+  "Dolní Studénky"
+ ],
+ "place_codes": {
+  "Bludov": 5819,
+  "Dolní Studénky": 30201
+ },
+ "records": {
+  "N": "1744–1774",
+  "O": "1744–1774",
+  "Z": "1744–1774"
+ },
+ "language": "latina",
+ "notes": [
+  "Bez rejstříku."
+ ],
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1759
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1759
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1760
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1760
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1760
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1761
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1762
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1762
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1766
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1768
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1768
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1768
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1768,
+   "year_to": 1769
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1754
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1755
+  },
+  {
+   "scan": 232,
+   "type": "O",
+   "year": 1756
+  },
+  {
+   "scan": 233,
+   "type": "O",
+   "year": 1757
+  },
+  {
+   "scan": 237,
+   "type": "O",
+   "year": 1760
+  },
+  {
+   "scan": 239,
+   "type": "O",
+   "year": 1760
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1761
+  },
+  {
+   "scan": 288,
+   "type": "Z",
+   "year": 1753
+  },
+  {
+   "scan": 290,
+   "type": "Z",
+   "year": 1754
+  },
+  {
+   "scan": 294,
+   "type": "Z",
+   "year": 1755
+  },
+  {
+   "scan": 312,
+   "type": "Z",
+   "year": 1759
+  },
+  {
+   "scan": 361,
+   "type": "Z",
+   "year": 1769
+  },
+  {
+   "scan": 369,
+   "type": "Z",
+   "year": 1770
+  },
+  {
+   "scan": 377,
+   "type": "Z",
+   "year": 1772
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-29"
+  }
+ ]
+}

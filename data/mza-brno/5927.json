@@ -19,11 +19,35 @@
    "by": "gadamcz"
   },
   {
+   "scan": 38,
+   "type": "N",
+   "year": 1827,
+   "months": "I–II",
+   "page": "36",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1827,
+   "months": "II",
+   "page": "37",
+   "by": "gadamcz"
+  },
+  {
    "scan": 72,
    "type": "N",
    "year": 1828,
    "months": "I",
    "page": "fol. 70",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1828,
+   "months": "VI–VII",
+   "page": "86",
    "by": "gadamcz"
   },
   {
@@ -76,6 +100,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

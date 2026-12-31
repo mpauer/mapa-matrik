@@ -48,6 +48,42 @@
    "by": "matriky-index"
   },
   {
+   "scan": 109,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1724,
+   "months": "XI–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1724,
+   "months": "I–III",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1724,
+   "months": "III–IV",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1724,
+   "months": "IV–VI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1724,
+   "months": "VI–IX",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 121,
    "type": "N",
    "year": 1725,
@@ -69,11 +105,60 @@
    "by": "matriky-index"
   },
   {
+   "scan": 135,
+   "type": "N",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "XI–II",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 136,
    "type": "N",
    "year": 1729,
    "months": "V",
    "by": "matriky-index"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1729,
+   "months": "V–IX",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1729,
+   "months": "IX–XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "XI–III",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1730,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1730,
+   "months": "IV–VII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1730,
+   "by": "HonzinaThor"
   },
   {
    "scan": 143,
@@ -123,6 +208,21 @@
    "year": 1740,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 232,
+   "type": "O",
+   "year": 1695,
+   "months": "I–VII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 233,
+   "type": "O",
+   "year": 1695,
+   "year_to": 1696,
+   "months": "IX–II",
+   "by": "HonzinaThor"
   },
   {
    "scan": 268,
@@ -205,6 +305,10 @@
   {
    "by": "vmachek",
    "date": "2026-11-13"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

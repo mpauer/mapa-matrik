@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11198",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11198",
+ "signature": "Rožďalovice 14, Z 1807–1828",
+ "parish": "Rožďalovice",
+ "records": {
+  "Z": "1807–1828"
+ },
+ "scans": 127,
+ "places": [
+  "Břístev",
+  "Doubravany",
+  "Košík",
+  "Ledečky",
+  "Nová Hasina",
+  "Podlužany",
+  "Podolí",
+  "Pojedy",
+  "Rožďalovice",
+  "Sovolusky",
+  "Stará Hasina",
+  "Tuchom",
+  "Viničná Lhota",
+  "Zámostí",
+  "Žitovlice"
+ ],
+ "place_codes": {
+  "Břístev": 53066,
+  "Doubravany": 70823,
+  "Košík": 70831,
+  "Ledečky": 79774,
+  "Podlužany": 142662,
+  "Podolí": 142671,
+  "Pojedy": 197271,
+  "Rožďalovice": 142689,
+  "Sovolusky": 70866,
+  "Tuchom": 70874,
+  "Viničná Lhota": 79782,
+  "Zámostí": 142697,
+  "Žitovlice": 197289
+ },
+ "points": [
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1808,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1815,
+   "months": "III–XII",
+   "page": "fol. 128–129",
+   "place": "Doubravany",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1819,
+   "months": "I–IV",
+   "page": "fol. 148v–149",
+   "place": "Košík",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1826,
+   "months": "I–IV",
+   "page": "fol. 151v–152",
+   "place": "Košík",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1828,
+   "months": "VIII–V",
+   "page": "fol. 152v–153",
+   "place": "Košík",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

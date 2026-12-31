@@ -17,12 +17,24 @@
    "months": "IV",
    "page": "fol. 125",
    "by": "gadamcz"
+  },
+  {
+   "scan": 126,
+   "type": "O",
+   "year": 1842,
+   "months": "IV–V",
+   "page": "fol. 126",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

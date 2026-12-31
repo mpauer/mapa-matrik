@@ -49,12 +49,45 @@
    "page": "fol. 109",
    "place": "Voltuš",
    "by": "gadamcz"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1868,
+   "year_to": 1869,
+   "months": "V–X",
+   "page": "110",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1859,
+   "year_to": 1861,
+   "months": "XII–VII",
+   "page": "114",
+   "place": "Vranovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1869,
+   "months": "IV–X",
+   "page": "120",
+   "place": "Vranovice",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

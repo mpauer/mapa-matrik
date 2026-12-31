@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5977",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5977",
+ "signature": "9587",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "iN": "1760–1778"
+ },
+ "notes": [
+  "Roky v records zčásti jen podle přečtených snímků; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1760,
+   "year_to": 1778,
+   "letters": "A",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "letters": "K",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

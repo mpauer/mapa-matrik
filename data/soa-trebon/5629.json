@@ -1,0 +1,1309 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5629",
+ "url": "https://digi.ceskearchivy.cz/5629",
+ "signature": "Mladá Vožice 2 1654-1696",
+ "parish": "Mladá Vožice",
+ "records": {
+  "N": "1654–1689",
+  "O": "1655–1696",
+  "Z": "1677–1689"
+ },
+ "places": [
+  "Mladá Vožice"
+ ],
+ "place_codes": {
+  "Mladá Vožice": 96725
+ },
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1661,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1661,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1661,
+   "months": "VII–X",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1661,
+   "months": "XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1661,
+   "year_to": 1662,
+   "months": "XII–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1662,
+   "months": "I–III",
+   "page": "fol. 34v–35",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1662,
+   "months": "IV–VI",
+   "page": "fol. 35v–36",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1662,
+   "months": "VII–IX",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1662,
+   "months": "IX–XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1662,
+   "year_to": 1663,
+   "months": "XII–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1663,
+   "months": "I–IV",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1663,
+   "months": "IV–VIII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1663,
+   "year_to": 1664,
+   "months": "VIII–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1664,
+   "months": "I–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1664,
+   "months": "III–IV",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1664,
+   "months": "IV–VI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1664,
+   "months": "VI–VIII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1664,
+   "months": "VIII–X",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1664,
+   "months": "X–XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1664,
+   "year_to": 1665,
+   "months": "XI–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1665,
+   "page": "fol. 48v–49",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1665,
+   "months": "III",
+   "page": "fol. 49v–50",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1665,
+   "months": "III–V",
+   "page": "fol. 50v–51",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1665,
+   "months": "V–VI",
+   "page": "fol. 51v–52",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1665,
+   "months": "VI–VIII",
+   "page": "fol. 52v–53",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1665,
+   "page": "fol. 53v–54",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1665,
+   "year_to": 1666,
+   "months": "XI–I",
+   "page": "fol. 54v–55",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1666,
+   "months": "I–II",
+   "page": "fol. 55v–56",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1666,
+   "months": "II–III",
+   "page": "fol. 56v–57",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1666,
+   "months": "III–V",
+   "page": "fol. 57v–58",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1666,
+   "months": "VI–VII",
+   "page": "fol. 58v–59",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1666,
+   "months": "VII–VIII",
+   "page": "fol. 59v–60",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1666,
+   "months": "VIII–IX",
+   "page": "fol. 60v–61",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1666,
+   "months": "IX–XII",
+   "page": "fol. 61v–62",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1666,
+   "year_to": 1667,
+   "months": "XII–I",
+   "page": "fol. 62v–63",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1667,
+   "months": "I–II",
+   "page": "fol. 63v–64",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1667,
+   "months": "II–III",
+   "page": "fol. 64v–65",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1667,
+   "months": "III–IV",
+   "page": "fol. 65v–66",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1667,
+   "months": "IV–V",
+   "page": "fol. 66v–67",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1667,
+   "months": "V–VI",
+   "page": "fol. 67v–68",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1667,
+   "months": "VI–VIII",
+   "page": "fol. 68v–69",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1667,
+   "months": "VIII–X",
+   "page": "fol. 69v–70",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1667,
+   "months": "X–XII",
+   "page": "fol. 70v–71",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1668,
+   "months": "I–II",
+   "page": "fol. 71v–72",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1668,
+   "months": "III–IV",
+   "page": "fol. 72v–73",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1668,
+   "months": "V–VI",
+   "page": "fol. 73v–74",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1668,
+   "months": "VI–VII",
+   "page": "fol. 74v–75",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1668,
+   "months": "VIII",
+   "page": "fol. 75v–76",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1668,
+   "year_to": 1669,
+   "months": "X–I",
+   "page": "fol. 76v–77",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1668,
+   "year_to": 1669,
+   "months": "X–I",
+   "page": "fol. 76v–77",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1669,
+   "months": "I–II",
+   "page": "fol. 77v–78",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1669,
+   "page": "fol. 78v–79",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1669,
+   "months": "III–VI",
+   "page": "fol. 79v–80",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1669,
+   "months": "VI–VII",
+   "page": "fol. 80v–81",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1669,
+   "months": "VIII–X",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1669,
+   "year_to": 1670,
+   "months": "X–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1670,
+   "months": "II–IV",
+   "page": "fol. 83v–84",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1670,
+   "months": "IV–V",
+   "page": "fol. 84v–85",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1670,
+   "months": "V–VIII",
+   "page": "fol. 85v–86",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1670,
+   "months": "VIII–X",
+   "page": "fol. 86v–87",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1670,
+   "year_to": 1671,
+   "months": "XI–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1671,
+   "months": "II–V",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1671,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1671,
+   "months": "X–XII",
+   "page": "fol. 92v–93",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1672,
+   "months": "I–III",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1672,
+   "months": "III–VII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1672,
+   "months": "VII–IX",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1672,
+   "months": "IX",
+   "page": "fol. 94v–95",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1672,
+   "months": "X–XI",
+   "page": "fol. 95v–96",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1672,
+   "year_to": 1673,
+   "months": "XI–II",
+   "page": "fol. 96v–97",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1673,
+   "months": "II–IV",
+   "page": "fol. 97v–98",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1673,
+   "months": "IV–V",
+   "page": "fol. 98v–99",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1673,
+   "months": "VII–IX",
+   "page": "fol. 99v–100",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1673,
+   "months": "IX–XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1673,
+   "year_to": 1674,
+   "months": "XII–I",
+   "page": "fol. 101v–102",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1674,
+   "months": "I–II",
+   "page": "fol. 102v–103",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1674,
+   "months": "I–II",
+   "page": "fol. 102v–103",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1674,
+   "months": "III–IV",
+   "page": "fol. 103v–104",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1674,
+   "months": "IV–V",
+   "page": "fol. 104v–105",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1674,
+   "page": "fol. 104v–105",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1674,
+   "page": "fol. 105v–106",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1674,
+   "months": "IX–X",
+   "page": "fol. 106v–107",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1674,
+   "year_to": 1675,
+   "months": "X–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1675,
+   "page": "fol. 108v–109",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1675,
+   "page": "fol. 109v–110",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1675,
+   "page": "fol. 110v–111",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1675,
+   "months": "X–XI",
+   "page": "fol. 111v–112",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1675,
+   "months": "XII",
+   "page": "fol. 112v–113",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1676,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1676,
+   "months": "II–V",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1676,
+   "page": "fol. 115v–116",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1676,
+   "year_to": 1677,
+   "months": "XI–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1677,
+   "months": "I–IV",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1677,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1677,
+   "months": "VI–VIII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1677,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1678,
+   "months": "X–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1678,
+   "months": "I–III",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1678,
+   "months": "III–VII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1678,
+   "months": "VIII–XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1678,
+   "months": "XI–XII",
+   "page": "fol. 126",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1678,
+   "year_to": 1679,
+   "months": "XII–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1679,
+   "months": "I–III",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1679,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1679,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1679,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1679,
+   "months": "X–XII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1679,
+   "year_to": 1680,
+   "months": "XII–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1680,
+   "months": "II–IV",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1680,
+   "months": "II–IV",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1680,
+   "months": "IV–VI",
+   "page": "fol. 134v–135",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1680,
+   "months": "VI–VIII",
+   "page": "fol. 135v–136",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1680,
+   "page": "fol. 136v–137",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1680,
+   "page": "fol. 137v–138",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1680,
+   "year_to": 1681,
+   "months": "XII–II",
+   "page": "fol. 138v–139",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1681,
+   "year_to": 1682,
+   "months": "XII–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1682,
+   "months": "II–III",
+   "page": "fol. 145v–146",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1682,
+   "months": "IV–V",
+   "page": "fol. 146v–147",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1682,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1682,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1682,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1682,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1682,
+   "year_to": 1683,
+   "months": "XI–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1683,
+   "months": "II",
+   "page": "fol. 152v–153",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1683,
+   "months": "III–IV",
+   "page": "fol. 153v–154",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1683,
+   "months": "IV–VI",
+   "page": "fol. 154v–155",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1683,
+   "months": "VI–VII",
+   "page": "fol. 155v–156",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1683,
+   "months": "VII–IX",
+   "page": "fol. 156v–157",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1683,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1683,
+   "year_to": 1684,
+   "months": "X–I",
+   "page": "fol. 158v–159",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1684,
+   "months": "I–III",
+   "page": "fol. 159v–160",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1684,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1655,
+   "year_to": 1656,
+   "months": "XI–II",
+   "page": "fol. 167",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1656,
+   "months": "II–XI",
+   "page": "fol. 167v–168",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1657,
+   "year_to": 1658,
+   "months": "II–I",
+   "page": "fol. 168v–169",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1658,
+   "months": "II–X",
+   "page": "fol. 169v–170",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1658,
+   "year_to": 1659,
+   "months": "XI–VII",
+   "page": "fol. 170v–171",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 173,
+   "type": "O",
+   "year": 1659,
+   "year_to": 1660,
+   "months": "VII–II",
+   "page": "fol. 171v–172",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1660,
+   "year_to": 1661,
+   "months": "VIII–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1661,
+   "months": "II–X",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1662,
+   "year_to": 1663,
+   "months": "XI–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1663,
+   "months": "I–XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1663,
+   "year_to": 1664,
+   "months": "XI–V",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1664,
+   "months": "VI–XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1664,
+   "year_to": 1665,
+   "months": "XI–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 220,
+   "type": "O",
+   "year": 1685,
+   "months": "V–VIII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 240,
+   "type": "O",
+   "year": 1691,
+   "months": "II–VI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 245,
+   "type": "O",
+   "year": 1694,
+   "months": "I–V",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 247,
+   "type": "O",
+   "year": 1695,
+   "months": "II–XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 249,
+   "type": "Z",
+   "year": 1677,
+   "year_to": 1678,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 250,
+   "type": "Z",
+   "year": 1678,
+   "year_to": 1680,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 251,
+   "type": "Z",
+   "year": 1682,
+   "year_to": 1684,
+   "months": "XI–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 252,
+   "type": "Z",
+   "year": 1684,
+   "months": "II–VIII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 253,
+   "type": "Z",
+   "year": 1684,
+   "year_to": 1685,
+   "months": "VIII–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 254,
+   "type": "Z",
+   "year": 1685,
+   "months": "II–IX",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "X–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 256,
+   "type": "Z",
+   "year": 1686,
+   "months": "III–VI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 257,
+   "type": "Z",
+   "year": 1686,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1687,
+   "months": "I–III",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1687,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1687,
+   "year_to": 1689,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1684,
+   "months": "V",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 262,
+   "type": "N",
+   "year": 1684,
+   "months": "VI–IX",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 263,
+   "type": "N",
+   "year": 1684,
+   "months": "IX–XII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1684,
+   "year_to": 1685,
+   "months": "XII–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1684,
+   "year_to": 1685,
+   "months": "XII–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1685,
+   "months": "III–IV",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 267,
+   "type": "N",
+   "year": 1685,
+   "months": "IV–VII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1685,
+   "months": "VIII–X",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1687,
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

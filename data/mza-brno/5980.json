@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5980",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5980",
+ "signature": "9590",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "iN": "1833–1839"
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "iN",
+   "letters": "G",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "iN",
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "year": 1833,
+   "year_to": 1836,
+   "letters": "S",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "year": 1836,
+   "year_to": 1839,
+   "letters": "S",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

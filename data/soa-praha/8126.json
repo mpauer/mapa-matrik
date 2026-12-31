@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8126",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8126",
+ "signature": "Vyšehořovice 04",
+ "parish": "Vyšehořovice",
+ "records": {
+  "N": "1795–1838"
+ },
+ "scans": 47,
+ "places": [
+  "Horoušany"
+ ],
+ "place_codes": {
+  "Horoušany": 44806
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "II–VII",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1797,
+   "year_to": 1799,
+   "months": "VIII–I",
+   "page": "fol. 3",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  }
+ ]
+}

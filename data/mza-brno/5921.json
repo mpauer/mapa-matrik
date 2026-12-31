@@ -12,11 +12,27 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "N",
+   "year": 1784,
+   "months": "V–VI",
+   "page": "1",
+   "by": "gadamcz"
+  },
+  {
    "scan": 179,
    "type": "N",
    "year": 1791,
    "months": "IV",
    "page": "fol. 179",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1791,
+   "months": "V",
+   "page": "180",
    "by": "gadamcz"
   }
  ],
@@ -24,6 +40,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

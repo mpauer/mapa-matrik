@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "klatovy-06",
+ "url": "https://www.portafontium.eu/register/soap-pn/klatovy-06",
+ "signature": "Klatovy 06",
+ "parish": "Klatovy",
+ "records": {
+  "N": "1730–1754"
+ },
+ "places": [
+  "Bezděkov",
+  "Kal",
+  "Klatovy",
+  "Koryta",
+  "Lomec",
+  "Luby",
+  "Malá Víska",
+  "Novákovice",
+  "Ostřetice",
+  "Slavošovice",
+  "Sobětice",
+  "Tajanov",
+  "Točník",
+  "Tupadly",
+  "Vrhaveč"
+ ],
+ "place_codes": {
+  "Bezděkov": 3484,
+  "Kal": 65986,
+  "Koryta": 3492,
+  "Lomec": 29491,
+  "Luby": 65978,
+  "Malá Víska": 186252,
+  "Novákovice": 29505,
+  "Ostřetice": 7137,
+  "Slavošovice": 7145,
+  "Sobětice": 65951,
+  "Tajanov": 171514,
+  "Točník": 167673,
+  "Tupadly": 171522,
+  "Vrhaveč": 186287
+ },
+ "points": [
+  {
+   "scan": 370,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "XII–I",
+   "page": "723–724",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 375,
+   "type": "N",
+   "year": 1751,
+   "months": "III–IV",
+   "page": "733–734",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 401,
+   "type": "N",
+   "year": 1752,
+   "months": "VIII",
+   "page": "783–784",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 402,
+   "type": "N",
+   "year": 1752,
+   "months": "VIII–IX",
+   "page": "785–786",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  }
+ ]
+}

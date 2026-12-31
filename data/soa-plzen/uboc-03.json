@@ -1,0 +1,131 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "uboc-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/uboc-03",
+ "signature": "Úboč 03",
+ "parish": "Úboč",
+ "records": {
+  "N": "1778–1784",
+  "O": "1778–1784",
+  "Z": "1778–1784"
+ },
+ "places": [
+  "Němčice",
+  "Úboč",
+  "Únějovice",
+  "Všepadly"
+ ],
+ "place_codes": {
+  "Úboč": 172553,
+  "Únějovice": 174351,
+  "Všepadly": 187283
+ },
+ "points": [
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1782,
+   "months": "II–V",
+   "page": "128–129",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1782,
+   "months": "V–VIII",
+   "page": "130–131",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1782,
+   "months": "VIII–IX",
+   "page": "132–133",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1782,
+   "months": "IX–XI",
+   "page": "134–135",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1782,
+   "year_to": 1783,
+   "months": "XI–II",
+   "page": "136–137",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1783,
+   "months": "II–IV",
+   "page": "138–139",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1783,
+   "months": "IV–VIII",
+   "page": "140–141",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1783,
+   "months": "VIII–X",
+   "page": "142–143",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "X–I",
+   "page": "144–145",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1784,
+   "months": "I–IV",
+   "page": "146–147",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1784,
+   "months": "IV",
+   "page": "148–149",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1781,
+   "months": "II–IX",
+   "page": "172–173",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  }
+ ]
+}

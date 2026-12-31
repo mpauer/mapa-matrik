@@ -12,11 +12,25 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
    "scan": 12,
    "type": "N",
    "year": 1769,
    "months": "I",
    "by": "FiikCz"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1770,
+   "year_to": 1771,
+   "months": "XII–I",
+   "page": "56–57",
+   "by": "gadamcz"
   },
   {
    "scan": 34,
@@ -795,6 +809,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

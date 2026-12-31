@@ -31,6 +31,24 @@
    "by": "gadamcz"
   },
   {
+   "scan": 171,
+   "type": "N",
+   "year": 1696,
+   "year_to": 1697,
+   "months": "IX–II",
+   "page": "310–311",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1703,
+   "year_to": 1704,
+   "months": "IX–V",
+   "page": "324–325",
+   "by": "gadamcz"
+  },
+  {
    "scan": 181,
    "type": "N",
    "year": 1706,
@@ -176,6 +194,24 @@
    "by": "gadamcz"
   },
   {
+   "scan": 198,
+   "type": "N",
+   "year": 1728,
+   "year_to": 1731,
+   "months": "IV–IV",
+   "page": "364–365",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1734,
+   "months": "V–VIII",
+   "page": "366–367",
+   "by": "gadamcz"
+  },
+  {
    "scan": 201,
    "type": "N",
    "year": 1738,
@@ -199,6 +235,22 @@
    "year": 1746,
    "months": "VI–XII",
    "page": "376–377",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 380,
+   "type": "N",
+   "year": 1708,
+   "year_to": 1710,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 384,
+   "type": "N",
+   "year": 1715,
+   "year_to": 1719,
+   "months": "XII–VIII",
+   "page": "727–728",
    "by": "gadamcz"
   },
   {
@@ -228,6 +280,14 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
   }
  ]
 }

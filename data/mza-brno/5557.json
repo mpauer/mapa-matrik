@@ -39,9 +39,33 @@
    "by": "schranka"
   },
   {
+   "scan": 91,
+   "type": "N",
+   "year": 1826,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1840,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
    "scan": 102,
    "type": "N",
    "year": 1820,
+   "by": "xerus"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1834,
+   "year_to": 1835,
+   "months": "VIII–II",
+   "page": "34–35",
+   "place": "Niva",
    "by": "xerus"
   },
   {
@@ -59,6 +83,14 @@
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
   }
  ]
 }

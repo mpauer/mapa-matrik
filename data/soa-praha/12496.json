@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12496",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12496",
+ "signature": "Starý Rožmitál 14",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "N": "1822–1845"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1822,
+   "year_to": 1823,
+   "months": "X–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1823,
+   "months": "II–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1824,
+   "months": "VIII–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1824,
+   "months": "II–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1824,
+   "year_to": 1825,
+   "months": "V–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1825,
+   "months": "II–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1839,
+   "year_to": 1841,
+   "months": "IV–II",
+   "place": "Vranovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1824,
+   "months": "I–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1825,
+   "year_to": 1827,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1834,
+   "year_to": 1837,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

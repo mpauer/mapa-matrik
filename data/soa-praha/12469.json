@@ -56,6 +56,25 @@
    "by": "gadamcz"
   },
   {
+   "scan": 85,
+   "type": "N",
+   "year": 1889,
+   "months": "XI",
+   "page": "83",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1889,
+   "year_to": 1890,
+   "months": "XII–I",
+   "page": "84",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
    "scan": 128,
    "type": "N",
    "year": 1894,
@@ -72,6 +91,25 @@
    "by": "gadamcz"
   },
   {
+   "scan": 153,
+   "type": "N",
+   "year": 1896,
+   "months": "X",
+   "page": "149",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1896,
+   "year_to": 1897,
+   "months": "XII–I",
+   "page": "151",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
    "scan": 166,
    "type": "N",
    "year": 1898,
@@ -85,6 +123,14 @@
    "year": 1898,
    "months": "V–VI",
    "page": "fol. 164",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1901,
+   "months": "IV–V",
+   "page": "198",
    "by": "gadamcz"
   },
   {
@@ -124,6 +170,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

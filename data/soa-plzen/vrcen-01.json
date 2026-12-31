@@ -7,9 +7,207 @@
  "signature": "Vrcen 01",
  "parish": "Vrčeň",
  "records": {
-  "O": "1652–1682"
+  "O": "1652–1682",
+  "N": "1652–1682",
+  "Z": "1671–1677"
  },
  "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1652,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1657,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1659,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1660,
+   "year_to": 1661,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1661,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1661,
+   "year_to": 1662,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1663,
+   "months": "I",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1663,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1663,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1664,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1666,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1666,
+   "year_to": 1667,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1667,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1666,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1668,
+   "months": "V",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1670,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1670,
+   "months": "VII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1672,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1673,
+   "months": "IV",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1674,
+   "months": "II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1677,
+   "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1678,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1679,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1681,
+   "months": "I–III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1681,
+   "months": "VI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1681,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1682,
+   "months": "X",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1682,
+   "months": "XI",
+   "by": "pe-pan"
+  },
   {
    "scan": 83,
    "type": "O",
@@ -78,6 +276,20 @@
    "type": "O",
    "year": 1682,
    "months": "IX–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1671,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1677,
+   "months": "II",
    "by": "pe-pan"
   }
  ],

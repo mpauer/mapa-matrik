@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4804",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4804",
+ "signature": "4935",
+ "parish": "Vizovice",
+ "records": {
+  "Z": "1719–1761"
+ },
+ "points": [
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1746,
+   "months": "I–III",
+   "page": "196–197",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "XI–I",
+   "page": "202–203",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1747,
+   "year_to": 1748,
+   "months": "X–I",
+   "page": "210–211",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1748,
+   "year_to": 1749,
+   "months": "X–II",
+   "page": "216–217",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "XII–IV",
+   "page": "222–223",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1750,
+   "months": "X–XII",
+   "page": "226–227",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1751,
+   "months": "I–II",
+   "page": "228–229",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "XI–III",
+   "page": "234–235",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "XII–III",
+   "page": "240–241",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1754,
+   "months": "I–II",
+   "page": "246–247",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1755,
+   "months": "VI–VII",
+   "page": "276–277",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

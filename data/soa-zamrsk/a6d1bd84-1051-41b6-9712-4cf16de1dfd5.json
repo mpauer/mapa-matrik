@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "a6d1bd84-1051-41b6-9712-4cf16de1dfd5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/a6d1bd84-1051-41b6-9712-4cf16de1dfd5",
+ "signature": "5292",
+ "parish": "Všeň",
+ "records": {
+  "O": "1784–1818"
+ },
+ "scans": 87,
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1816,
+   "year_to": 1817,
+   "months": "II–IX",
+   "page": "12–13",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1817,
+   "year_to": 1818,
+   "months": "V–X",
+   "page": "86–87",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1798,
+   "year_to": 1803,
+   "months": "X–X",
+   "page": "167–168",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1792,
+   "months": "IX–XI",
+   "page": "177–178",
+   "place": "Všeň",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1797,
+   "page": "179–180",
+   "place": "Všeň",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1799,
+   "months": "II–VII",
+   "page": "181–182",
+   "place": "Všeň",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1799,
+   "year_to": 1802,
+   "months": "IX–XI",
+   "page": "183–184",
+   "place": "Všeň",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1809,
+   "months": "IX–XI",
+   "page": "189–190",
+   "place": "Všeň",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1813,
+   "year_to": 1814,
+   "months": "II–II",
+   "page": "195–196",
+   "place": "Všeň",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1789,
+   "months": "I–I",
+   "page": "202–203",
+   "place": "Žďár",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1795,
+   "months": "XI–X",
+   "page": "208–209",
+   "place": "Žďár",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

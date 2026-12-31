@@ -17,12 +17,59 @@
    "year": 1807,
    "months": "III",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "XI–XI",
+   "page": "208–209",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1802,
+   "months": "IV–XII",
+   "page": "210–211",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1803,
+   "months": "I–VI",
+   "page": "212–213",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1808,
+   "months": "I–VIII",
+   "page": "224–225",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "I–IX",
+   "page": "232–233",
+   "place": "Malá Lhota",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

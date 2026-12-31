@@ -11,6 +11,78 @@
  },
  "points": [
   {
+   "scan": 15,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1782,
+   "letters": "A–C",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "year": 1774,
+   "year_to": 1791,
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1776,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "iN",
+   "year": 1777,
+   "year_to": 1783,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1771,
+   "year_to": 1789,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1791,
+   "letters": "K–L",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1791,
+   "letters": "L–M",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1790,
+   "letters": "N",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 33,
+   "type": "iN",
+   "year": 1770,
+   "year_to": 1777,
+   "letters": "P",
+   "by": "gadamcz"
+  },
+  {
    "scan": 40,
    "type": "iN",
    "year": 1771,
@@ -47,6 +119,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

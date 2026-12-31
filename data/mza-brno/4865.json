@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4865",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4865",
+ "signature": "5052",
+ "parish": "Jasenná (evang. a. v.)",
+ "records": {
+  "N": "1871–1903",
+  "iN": "1871–1903"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 499,
+   "type": "iN",
+   "year": 1871,
+   "year_to": 1902,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 501,
+   "type": "iN",
+   "year": 1881,
+   "year_to": 1903,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

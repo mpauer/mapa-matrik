@@ -15,6 +15,14 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 3,
+   "type": "Z",
+   "year": 1745,
+   "months": "I–II",
+   "page": "1",
+   "by": "gadamcz"
+  },
+  {
    "scan": 100,
    "type": "Z",
    "year": 1770,
@@ -131,6 +139,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

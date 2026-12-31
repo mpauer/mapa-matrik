@@ -12,6 +12,22 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "iO",
+   "year": 1786,
+   "year_to": 1826,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1816,
+   "year_to": 1827,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
    "scan": 11,
    "type": "iO",
    "letters": "C/Č",
@@ -115,6 +131,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12478",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12478",
+ "signature": "Starý Rožmitál 35",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "O": "1875–1896"
+ },
+ "points": [
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1889,
+   "months": "II",
+   "page": "189",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 193,
+   "type": "O",
+   "year": 1889,
+   "months": "II",
+   "page": "190",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 194,
+   "type": "O",
+   "year": 1889,
+   "months": "II",
+   "page": "191",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1889,
+   "months": "II",
+   "page": "192",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 196,
+   "type": "O",
+   "year": 1889,
+   "months": "II",
+   "page": "193",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 197,
+   "type": "O",
+   "year": 1889,
+   "months": "II",
+   "page": "194",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 203,
+   "type": "O",
+   "year": 1889,
+   "months": "VII–IX",
+   "page": "200",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 228,
+   "type": "O",
+   "year": 1891,
+   "months": "VI–VII",
+   "page": "225",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 290,
+   "type": "O",
+   "year": 1895,
+   "months": "II–V",
+   "page": "287",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

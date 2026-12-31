@@ -1,0 +1,280 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "168-58",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7dfb",
+ "signature": "168/58",
+ "parish": "Trmice",
+ "district": "Ústí nad Labem",
+ "places": [
+  "Trmice"
+ ],
+ "records": {
+  "O": "1890–1906"
+ },
+ "scans": 208,
+ "language": "němčina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1895,
+   "months": "XI",
+   "page": "fol. 57",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1895,
+   "months": "XI",
+   "page": "fol. 58",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1895,
+   "year_to": 1896,
+   "months": "XI–I",
+   "page": "fol. 59",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1896,
+   "months": "II",
+   "page": "fol. 60",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1896,
+   "months": "II–V",
+   "page": "fol. 61",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1896,
+   "months": "V–VI",
+   "page": "fol. 62",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1896,
+   "months": "VI–VII",
+   "page": "fol. 63",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1896,
+   "months": "VIII",
+   "page": "fol. 64",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1896,
+   "months": "IX",
+   "page": "fol. 65",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1896,
+   "months": "IX–X",
+   "page": "fol. 66",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1896,
+   "months": "X–XI",
+   "page": "fol. 67",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1896,
+   "months": "XI",
+   "page": "fol. 68",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1897,
+   "months": "I–II",
+   "page": "fol. 69",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1897,
+   "months": "II",
+   "page": "fol. 70",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1897,
+   "months": "II–III",
+   "page": "fol. 71",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1897,
+   "months": "III",
+   "page": "fol. 72",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1897,
+   "months": "V",
+   "page": "fol. 73",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1897,
+   "months": "V–VI",
+   "page": "fol. 74",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1897,
+   "months": "VI–VIII",
+   "page": "fol. 75",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1897,
+   "months": "VIII–IX",
+   "page": "fol. 76",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1897,
+   "months": "IX",
+   "page": "fol. 77",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1897,
+   "months": "IX–X",
+   "page": "fol. 78",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1897,
+   "months": "X–XI",
+   "page": "fol. 79",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1897,
+   "months": "XI",
+   "page": "fol. 80",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1898,
+   "months": "II",
+   "page": "fol. 81",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1898,
+   "months": "II–IV",
+   "page": "fol. 82",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1898,
+   "months": "IV–V",
+   "page": "fol. 83",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1898,
+   "months": "V–VI",
+   "page": "fol. 84",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1898,
+   "months": "VI–VII",
+   "page": "fol. 85",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1898,
+   "months": "VIII",
+   "page": "fol. 86",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1898,
+   "months": "VIII–IX",
+   "page": "fol. 87",
+   "by": "bergermarcel"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-31"
+  }
+ ]
+}

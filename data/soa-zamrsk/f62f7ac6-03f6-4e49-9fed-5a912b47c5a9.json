@@ -8,10 +8,24 @@
  "parish": "Hradec Králové",
  "records": {
   "Z": "1753–1770",
-  "N": "1756–1769",
+  "N": "1754–1769",
   "O": "1755–1768"
  },
  "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1754,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1754,
+   "months": "II–III",
+   "by": "pe-pan"
+  },
   {
    "scan": 53,
    "type": "N",
@@ -27,6 +41,20 @@
    "months": "VI–VII",
    "page": "fol. 77v–78",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1759,
+   "months": "I–II",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1759,
+   "months": "II",
+   "by": "pe-pan"
   },
   {
    "scan": 115,
@@ -49,21 +77,21 @@
    "type": "N",
    "year": 1766,
    "months": "XII",
-   "by": "pe-pan"
+   "by": "matriky-index"
   },
   {
    "scan": 236,
    "type": "N",
    "year": 1768,
    "months": "II",
-   "by": "pe-pan"
+   "by": "matriky-index"
   },
   {
    "scan": 263,
    "type": "N",
    "year": 1769,
    "months": "VII",
-   "by": "pe-pan"
+   "by": "matriky-index"
   },
   {
    "scan": 304,
@@ -94,7 +122,7 @@
    "type": "O",
    "year": 1768,
    "months": "VI",
-   "by": "pe-pan"
+   "by": "matriky-index"
   },
   {
    "scan": 426,
@@ -140,7 +168,7 @@
    "type": "Z",
    "year": 1770,
    "months": "I",
-   "by": "pe-pan"
+   "by": "matriky-index"
   },
   {
    "scan": 522,

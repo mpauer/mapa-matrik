@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12483",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12483",
+ "signature": "Starý Rožmitál 27",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "iN": "1803–1845"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "iN",
+   "year": 1822,
+   "year_to": 1836,
+   "letters": "S",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

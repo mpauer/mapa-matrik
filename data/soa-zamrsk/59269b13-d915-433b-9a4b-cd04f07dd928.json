@@ -1,0 +1,312 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "59269b13-d915-433b-9a4b-cd04f07dd928",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/59269b13-d915-433b-9a4b-cd04f07dd928",
+ "signature": "4951",
+ "parish": "Libošovice",
+ "records": {
+  "iN": "1710–1841",
+  "iO": "1710–1841",
+  "iZ": "1710–1841"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "iO",
+   "year": 1763,
+   "year_to": 1837,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "iO",
+   "year": 1760,
+   "year_to": 1839,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "iO",
+   "year": 1787,
+   "year_to": 1822,
+   "letters": "J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 11,
+   "type": "iO",
+   "year": 1762,
+   "year_to": 1841,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "iO",
+   "year": 1792,
+   "year_to": 1835,
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "iO",
+   "year": 1761,
+   "year_to": 1809,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 14,
+   "type": "iO",
+   "year": 1809,
+   "year_to": 1838,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 15,
+   "type": "iO",
+   "year": 1761,
+   "year_to": 1840,
+   "letters": "L–M",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1761,
+   "year_to": 1834,
+   "letters": "Ž",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "iN",
+   "year": 1710,
+   "year_to": 1818,
+   "letters": "A–B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "iN",
+   "year": 1802,
+   "year_to": 1824,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 34,
+   "type": "iN",
+   "year": 1758,
+   "year_to": 1823,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "year": 1789,
+   "year_to": 1809,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "iN",
+   "year": 1777,
+   "year_to": 1807,
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "iN",
+   "year": 1794,
+   "year_to": 1832,
+   "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "iN",
+   "year": 1757,
+   "year_to": 1822,
+   "letters": "H–K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 48,
+   "type": "iN",
+   "year": 1795,
+   "year_to": 1806,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 51,
+   "type": "iN",
+   "year": 1710,
+   "year_to": 1779,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1780,
+   "year_to": 1824,
+   "letters": "L",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "year": 1711,
+   "year_to": 1824,
+   "letters": "L–M",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 56,
+   "type": "iN",
+   "year": 1710,
+   "letters": "M",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "year": 1787,
+   "year_to": 1809,
+   "letters": "P",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 64,
+   "type": "iN",
+   "year": 1725,
+   "year_to": 1824,
+   "letters": "R–Ř",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 65,
+   "type": "iN",
+   "year": 1757,
+   "year_to": 1798,
+   "letters": "S",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 66,
+   "type": "iN",
+   "year": 1799,
+   "year_to": 1824,
+   "letters": "S",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 67,
+   "type": "iN",
+   "year": 1714,
+   "year_to": 1825,
+   "letters": "S",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 78,
+   "type": "iN",
+   "year": 1729,
+   "year_to": 1824,
+   "letters": "V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 79,
+   "type": "iN",
+   "year": 1710,
+   "year_to": 1795,
+   "letters": "Z",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "iN",
+   "year": 1795,
+   "year_to": 1824,
+   "letters": "Z",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 81,
+   "type": "iN",
+   "year": 1710,
+   "year_to": 1789,
+   "letters": "Ž",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 82,
+   "type": "iN",
+   "year": 1789,
+   "year_to": 1824,
+   "letters": "Ž",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 83,
+   "type": "iN",
+   "year": 1818,
+   "year_to": 1823,
+   "letters": "Ž",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 84,
+   "type": "iZ",
+   "year": 1759,
+   "year_to": 1823,
+   "letters": "A",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 87,
+   "type": "iZ",
+   "year": 1816,
+   "year_to": 1824,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 90,
+   "type": "iZ",
+   "year": 1800,
+   "year_to": 1824,
+   "letters": "D–E",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 110,
+   "type": "iZ",
+   "year": 1819,
+   "year_to": 1824,
+   "letters": "S",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 117,
+   "type": "iZ",
+   "year": 1789,
+   "year_to": 1822,
+   "letters": "V",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

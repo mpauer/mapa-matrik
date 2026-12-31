@@ -1,0 +1,439 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be873270-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be873270-f13c-102f-8255-0050568c0263",
+ "signature": "NJ VI 7",
+ "parish": "Kunín",
+ "records": {
+  "Z": "1836–1876"
+ },
+ "points": [
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1852,
+   "months": "XI–XII",
+   "page": "92–93",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1853,
+   "months": "I–II",
+   "page": "94–95",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1853,
+   "months": "II–V",
+   "page": "96–97",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1853,
+   "months": "VI–XII",
+   "page": "98–99",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1854,
+   "months": "I–X",
+   "page": "100–101",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1854,
+   "year_to": 1855,
+   "months": "X–IV",
+   "page": "102–103",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1855,
+   "months": "IV–IX",
+   "page": "104–105",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1855,
+   "months": "IX–XII",
+   "page": "106–107",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1856,
+   "months": "I–X",
+   "page": "108–109",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1856,
+   "months": "X–XII",
+   "page": "110–111",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1857,
+   "months": "I–VII",
+   "page": "112–113",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1857,
+   "months": "VII–XII",
+   "page": "114–115",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1858,
+   "months": "I–IV",
+   "page": "116–117",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1858,
+   "months": "V–VII",
+   "page": "118–119",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1858,
+   "months": "VII–XI",
+   "page": "120–121",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1858,
+   "year_to": 1859,
+   "months": "XI–II",
+   "page": "122–123",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1859,
+   "months": "III–VII",
+   "page": "124–125",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1859,
+   "months": "VIII–XI",
+   "page": "126–127",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1859,
+   "year_to": 1860,
+   "months": "XII–III",
+   "page": "128–129",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1860,
+   "months": "III–IX",
+   "page": "130–131",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1860,
+   "months": "IX–XII",
+   "page": "132–133",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1860,
+   "year_to": 1861,
+   "months": "XII–II",
+   "page": "134–135",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1861,
+   "months": "II–V",
+   "page": "136–137",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1861,
+   "months": "V–X",
+   "page": "138–139",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1861,
+   "year_to": 1862,
+   "months": "XI–I",
+   "page": "140–141",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1862,
+   "months": "II–IV",
+   "page": "142–143",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1862,
+   "months": "IV–VI",
+   "page": "144–145",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1862,
+   "months": "VI–XI",
+   "page": "146–147",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1862,
+   "year_to": 1863,
+   "months": "XI–I",
+   "page": "148–149",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1863,
+   "months": "I–V",
+   "page": "150–151",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1863,
+   "months": "V–VIII",
+   "page": "152–153",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1863,
+   "months": "IX–XI",
+   "page": "154–155",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1863,
+   "year_to": 1864,
+   "months": "XI–II",
+   "page": "156–157",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1864,
+   "months": "II–VI",
+   "page": "158–159",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1864,
+   "months": "VI–IX",
+   "page": "160–161",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1864,
+   "months": "IX–XII",
+   "page": "162–163",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1865,
+   "months": "II–III",
+   "page": "164–165",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1865,
+   "months": "IV–VII",
+   "page": "166–167",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1865,
+   "months": "VII–XI",
+   "page": "168–169",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1865,
+   "year_to": 1866,
+   "months": "XI–II",
+   "page": "170–171",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1866,
+   "months": "II–IV",
+   "page": "172–173",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1866,
+   "months": "IV–VI",
+   "page": "174–175",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1866,
+   "months": "VII–IX",
+   "page": "176–177",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1866,
+   "months": "IX–X",
+   "page": "178–179",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1866,
+   "months": "X–XII",
+   "page": "180–181",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1866,
+   "year_to": 1867,
+   "months": "XII–III",
+   "page": "182–183",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1867,
+   "months": "III–VII",
+   "page": "184–185",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1867,
+   "months": "VII–XII",
+   "page": "186–187",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1868,
+   "months": "I–IV",
+   "page": "188–189",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1868,
+   "months": "IV–IX",
+   "page": "190–191",
+   "by": "bergermarcel"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ],
+ "places": [
+  "Kunín"
+ ],
+ "place_codes": {
+  "Kunín": 77283
+ }
+}

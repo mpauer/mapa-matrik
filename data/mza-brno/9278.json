@@ -8,7 +8,9 @@
  "parish": "Rusava (evang. a. v.)",
  "records": {
   "N": "1782–1843",
-  "O": "1789–1791"
+  "O": "1789–1791",
+  "iO": "1782–1837",
+  "Z": "1783–1843"
  },
  "notes": [
   "Roky v records zčásti jen podle přečtených snímků; kniha může být širší."
@@ -107,12 +109,68 @@
    "year": 1789,
    "year_to": 1791,
    "by": "gadamcz"
+  },
+  {
+   "scan": 125,
+   "type": "iO",
+   "year": 1782,
+   "year_to": 1837,
+   "letters": "B–Ch",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 126,
+   "type": "iO",
+   "year": 1782,
+   "year_to": 1837,
+   "letters": "H–M",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 128,
+   "type": "iO",
+   "year": 1782,
+   "year_to": 1836,
+   "letters": "V–Z",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "I–II",
+   "page": "2–3",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1843,
+   "months": "XI–XII",
+   "page": "126",
+   "place": "Rusava",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "IX–XII",
+   "page": "127–128",
+   "place": "Rusava",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

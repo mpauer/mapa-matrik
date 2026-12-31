@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "loucim-14",
+ "url": "https://www.portafontium.eu/register/soap-pn/loucim-14",
+ "signature": "Loučim 14",
+ "parish": "Loučim",
+ "records": {
+  "N": "1794–1811",
+  "iN": "1794–1811",
+  "O": "1794–1811",
+  "iO": "1794–1811",
+  "Z": "1794–1811",
+  "iZ": "1794–1811"
+ },
+ "scans": 42,
+ "places": [
+  "Libkov"
+ ],
+ "place_codes": {
+  "Libkov": 82937
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1797,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1799,
+   "months": "XII–III",
+   "page": "59–60",
+   "place": "Libkov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1799,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1805,
+   "months": "X–VIII",
+   "page": "65–66",
+   "place": "Libkov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1806,
+   "year_to": 1808,
+   "months": "III–IX",
+   "page": "67–68",
+   "place": "Libkov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1810,
+   "months": "X–III",
+   "page": "69–70",
+   "place": "Libkov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1809,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1811,
+   "months": "V–VI",
+   "page": "71–72",
+   "place": "Libkov",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

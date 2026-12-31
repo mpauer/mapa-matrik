@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6207",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6207",
+ "signature": "Z Biskupice 1817–1867, kniha č. 10063",
+ "parish": "Biskupice",
+ "records": {
+  "Z": "1817–1867"
+ },
+ "points": [
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1831
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-30"
+  }
+ ]
+}

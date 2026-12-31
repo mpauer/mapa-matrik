@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "skorice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/skorice-08",
+ "signature": "Skořice 08",
+ "parish": "Skořice",
+ "places": [
+  "Kolvín",
+  "Padrť",
+  "Skořice",
+  "Štítov",
+  "Trokavec",
+  "Vísky"
+ ],
+ "records": {
+  "O": "1786–1795"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "title",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

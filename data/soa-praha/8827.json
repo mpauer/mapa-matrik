@@ -14,6 +14,15 @@
  },
  "points": [
   {
+   "scan": 60,
+   "type": "O",
+   "year": 1870,
+   "months": "X",
+   "page": "fol. 59",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
    "scan": 61,
    "type": "O",
    "year": 1870,
@@ -69,12 +78,139 @@
    "months": "IV–V",
    "page": "fol. 66",
    "by": "gadamcz"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1871,
+   "months": "V–VI",
+   "page": "fol. 67",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1871,
+   "months": "VI",
+   "page": "fol. 68",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1871,
+   "months": "VI–VII",
+   "page": "fol. 69",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1871,
+   "months": "VIII–XI",
+   "page": "fol. 70",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1871,
+   "months": "XI",
+   "page": "fol. 71",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1872,
+   "months": "I–II",
+   "page": "fol. 72",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1872,
+   "months": "II",
+   "page": "fol. 73",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1872,
+   "months": "II–V",
+   "page": "fol. 74",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1872,
+   "months": "V–VI",
+   "page": "fol. 75",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1872,
+   "months": "VI–VII",
+   "page": "fol. 76",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1872,
+   "months": "VIII–IX",
+   "page": "fol. 77",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1872,
+   "months": "IX–X",
+   "page": "fol. 78",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1872,
+   "months": "X–XI",
+   "page": "fol. 79",
+   "place": "Hradiště",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1874,
+   "months": "IX–X",
+   "page": "fol. 99",
+   "place": "Hradiště",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

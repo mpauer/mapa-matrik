@@ -59,6 +59,14 @@
    "by": "FiikCz"
   },
   {
+   "scan": 80,
+   "type": "N",
+   "year": 1851,
+   "months": "II–V",
+   "page": "80–81",
+   "by": "gadamcz"
+  },
+  {
    "scan": 85,
    "type": "iN",
    "letters": "B",
@@ -124,6 +132,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

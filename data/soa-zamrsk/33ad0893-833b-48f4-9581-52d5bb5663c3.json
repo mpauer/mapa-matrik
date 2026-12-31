@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "33ad0893-833b-48f4-9581-52d5bb5663c3",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/33ad0893-833b-48f4-9581-52d5bb5663c3",
+ "signature": "78-12",
+ "parish": "Králíky",
+ "records": {
+  "O": "1784–1859"
+ },
+ "scans": 294,
+ "places": [
+  "Králíky",
+  "Červený Potok",
+  "Dolní Boříkovice",
+  "Dolní Hedeč",
+  "Dolní Lipka",
+  "Dolní Orlice",
+  "Horní Boříkovice",
+  "Horní Hedeč",
+  "Horní Lipka",
+  "Horní Morava",
+  "Horní Orlice",
+  "Králíky - Dolní díl",
+  "Králíky - Horní díl",
+  "Prostřední Lipka"
+ ],
+ "place_codes": {
+  "Králíky": 72559,
+  "Červený Potok": 72532,
+  "Dolní Boříkovice": 28720,
+  "Dolní Hedeč": 72541,
+  "Dolní Lipka": 29581,
+  "Dolní Orlice": 20770,
+  "Horní Boříkovice": 20788,
+  "Horní Hedeč": 411418,
+  "Horní Lipka": 43362,
+  "Horní Morava": 29785,
+  "Horní Orlice": 20796,
+  "Prostřední Lipka": 133809
+ },
+ "points": [
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1834,
+   "year_to": 1835,
+   "months": "XI–I",
+   "page": "105–106",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1837,
+   "months": "I–II",
+   "page": "155–156",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  }
+ ]
+}

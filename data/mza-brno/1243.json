@@ -129,6 +129,54 @@
    "by": "gadamcz"
   },
   {
+   "scan": 31,
+   "type": "N",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "XII–I",
+   "page": "56–57",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1775,
+   "months": "I–II",
+   "page": "70–71",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "XI–I",
+   "page": "80–81",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1776,
+   "months": "III–V",
+   "page": "84–85",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "XII–I",
+   "page": "92–93",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 52,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
    "scan": 106,
    "type": "O",
    "year": 1769,
@@ -588,6 +636,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

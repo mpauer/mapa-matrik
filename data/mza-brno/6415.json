@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6415",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6415",
+ "signature": "10456",
+ "parish": "Jinošov",
+ "records": {
+  "N": "1784–1891"
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1807,
+   "year_to": 1808,
+   "months": "VI–XI",
+   "page": "28–29",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1808,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1810,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1836,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1808,
+   "by": "michal-source"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1813,
+   "by": "michal-source"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1835,
+   "by": "michal-source"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

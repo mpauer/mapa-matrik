@@ -90,7 +90,7 @@
    "type": "N",
    "year": 1711,
    "months": "III",
-   "by": "pe-pan"
+   "by": "matriky-index"
   },
   {
    "scan": 6,
@@ -118,7 +118,7 @@
    "type": "N",
    "year": 1715,
    "months": "IV",
-   "by": "pe-pan"
+   "by": "matriky-index"
   },
   {
    "scan": 10,
@@ -269,6 +269,23 @@
    "year": 1730,
    "year_to": 1731,
    "by": "lubosmarkl"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1759,
+   "months": "VI–XI",
+   "page": "548–549",
+   "by": "xerus"
+  },
+  {
+   "scan": 283,
+   "type": "O",
+   "year": 1761,
+   "year_to": 1762,
+   "months": "I–VII",
+   "page": "554–555",
+   "by": "xerus"
   },
   {
    "scan": 290,
@@ -535,6 +552,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "xerus",
+   "date": "2026-12-30"
   }
  ]
 }

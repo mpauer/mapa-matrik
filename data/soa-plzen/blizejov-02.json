@@ -27,6 +27,15 @@
  },
  "points": [
   {
+   "scan": 40,
+   "type": "N",
+   "year": 1720,
+   "year_to": 1721,
+   "months": "XII–III",
+   "page": "74–75",
+   "by": "gadamcz"
+  },
+  {
    "scan": 57,
    "type": "N",
    "year": 1724,
@@ -40,6 +49,14 @@
    "year": 1724,
    "months": "VIII–X",
    "page": "110–111",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1733,
+   "months": "XI",
+   "page": "274–275",
    "by": "gadamcz"
   },
   {
@@ -153,6 +170,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

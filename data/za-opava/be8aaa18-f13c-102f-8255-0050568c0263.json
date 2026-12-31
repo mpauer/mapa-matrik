@@ -35,10 +35,90 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "O",
+   "year": 1870,
+   "months": "I",
+   "page": "1",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1877,
+   "months": "VIII–X",
+   "page": "39",
+   "by": "gadamcz"
+  },
+  {
    "scan": 41,
    "type": "O",
    "year": 1878,
    "by": "FiikCz"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1878,
+   "months": "XI",
+   "page": "42",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1879,
+   "months": "V–VIII",
+   "page": "43",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1879,
+   "months": "X–XI",
+   "page": "44",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1879,
+   "months": "XI",
+   "page": "45",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1880,
+   "months": "I",
+   "page": "46",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1880,
+   "months": "I–II",
+   "page": "47",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1880,
+   "months": "VI",
+   "page": "48",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1880,
+   "months": "VI",
+   "page": "49",
+   "by": "gadamcz"
   },
   {
    "scan": 50,
@@ -68,6 +148,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -59,6 +59,56 @@
  "scans": 405,
  "points": [
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1746,
+   "months": "II–VI",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1748,
+   "months": "I",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1748,
+   "months": "IX–X",
+   "note": "levá strana nahoře",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1750,
+   "months": "X–XI",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "XII–I",
+   "note": "pravá strana",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1753,
+   "year_to": 1754,
+   "months": "XII–I",
+   "note": "levá strana",
+   "by": "romanschulz"
+  },
+  {
    "scan": 129,
    "type": "O",
    "year": 1766,
@@ -91,11 +141,69 @@
    "by": "romanschulz"
   },
   {
+   "scan": 169,
+   "type": "O",
+   "year": 1772,
+   "months": "X–XI",
+   "page": "fol. 166",
+   "note": "pravá strana listopad 1772",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "note": "pravá strana In Mense Novembri",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1773,
+   "months": "XI",
+   "page": "fol. 174",
+   "note": "levá strana Copulati Anno 1773 Mense Novembri",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 184,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "XI–I",
+   "page": "fol. 180v–181",
+   "note": "levá strana Copulati Ao 1774 Mense Novembri, pravá přechází do 1775",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 187,
+   "type": "O",
+   "year": 1775,
+   "months": "V",
+   "note": "levá strana Mense Majo Ao 1775",
+   "by": "romanschulz"
+  },
+  {
    "scan": 193,
    "type": "O",
    "year": 1776,
    "months": "V",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1779,
+   "months": "VIII–XI",
+   "by": "romanschulz"
+  },
+  {
+   "scan": 214,
+   "type": "O",
+   "year": 1780,
+   "months": "I–IV",
+   "by": "romanschulz"
   },
   {
    "scan": 281,
@@ -124,6 +232,14 @@
    "year": 1767,
    "months": "VIII",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 392,
+   "type": "Z",
+   "year": 1772,
+   "months": "VIII",
+   "note": "pravá strana 20.–25. 8. 1772, tabulka s Num. Domus a věkem",
+   "by": "romanschulz"
   }
  ],
  "sources": [
@@ -134,6 +250,14 @@
   {
    "by": "romanschulz",
    "date": "2026-12-28"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "romanschulz",
+   "date": "2026-12-31"
   }
  ]
 }

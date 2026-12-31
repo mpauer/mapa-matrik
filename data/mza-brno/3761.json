@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "3761",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/3761",
+ "signature": "4009",
+ "parish": "Bratřejov",
+ "records": {
+  "Z": "1785–1899"
+ },
+ "points": [
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1836,
+   "year_to": 1837,
+   "months": "IV–I",
+   "page": "80–81",
+   "place": "Bratřejov",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

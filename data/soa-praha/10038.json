@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "10038",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10038",
+ "signature": "Potěhy 39",
+ "parish": "Potěhy",
+ "records": {
+  "Z": "1835–1917"
+ },
+ "scans": 123,
+ "places": [
+  "Nový Dvůr",
+  "Tupadly"
+ ],
+ "place_codes": {
+  "Tupadly": 171492
+ },
+ "points": [
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1864,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1875,
+   "months": "VI–XI",
+   "page": "122–123",
+   "place": "Tupadly",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

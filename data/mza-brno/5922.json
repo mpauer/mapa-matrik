@@ -20,6 +20,14 @@
    "by": "gadamcz"
   },
   {
+   "scan": 140,
+   "type": "N",
+   "year": 1796,
+   "months": "XII",
+   "page": "140",
+   "by": "gadamcz"
+  },
+  {
    "scan": 141,
    "type": "N",
    "year": 1796,
@@ -32,6 +40,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

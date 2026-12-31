@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dlazov-07",
+ "url": "https://www.portafontium.eu/register/soap-pn/dlazov-07",
+ "signature": "Dlažov 07",
+ "parish": "Dlažov",
+ "records": {
+  "N": "1798–1820",
+  "iN": "1798–1805",
+  "O": "1798–1821",
+  "iO": "1798–1805",
+  "Z": "1798–1821",
+  "iZ": "1798–1805"
+ },
+ "scans": 97,
+ "places": [
+  "Běhařov"
+ ],
+ "place_codes": {
+  "Běhařov": 1392
+ },
+ "points": [
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1814,
+   "months": "II–III",
+   "page": "121–122",
+   "place": "Běhařov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1815,
+   "months": "III–X",
+   "page": "123–124",
+   "place": "Běhařov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1817,
+   "months": "VI–IV",
+   "page": "127–128",
+   "place": "Běhařov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1818,
+   "months": "IV–III",
+   "page": "129–130",
+   "place": "Běhařov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1819,
+   "months": "VII–IV",
+   "page": "131–132",
+   "place": "Běhařov",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

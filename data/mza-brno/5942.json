@@ -14,6 +14,14 @@
  "parish": "Prostějov u sv. Kříže",
  "points": [
   {
+   "scan": 69,
+   "type": "N",
+   "year": 1897,
+   "months": "I",
+   "page": "fol. 67",
+   "by": "gadamcz"
+  },
+  {
    "scan": 336,
    "type": "N",
    "year": 1899,
@@ -28,6 +36,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -32,6 +32,13 @@
  ],
  "points": [
   {
+   "scan": 95,
+   "type": "O",
+   "year": 1775,
+   "months": "II",
+   "by": "bergermarcel"
+  },
+  {
    "scan": 125,
    "type": "O",
    "year": 1783,
@@ -197,6 +204,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-24"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nepomuk-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/nepomuk-02",
+ "signature": "Nepomuk 02",
+ "parish": "Nepomuk",
+ "records": {
+  "N": "1740–1772"
+ },
+ "scans": 303,
+ "places": [
+  "Bezděkovec",
+  "Chlumy",
+  "Dvorec",
+  "Horažďovice",
+  "Kdyně",
+  "Klášter",
+  "Kovčín",
+  "Kozlovice",
+  "Kramolín",
+  "Maňovice",
+  "Mileč",
+  "Mohelnice",
+  "Měcholupy",
+  "Měrčín",
+  "Nedanice",
+  "Nepomuk",
+  "Podhůří",
+  "Slavíkovice",
+  "Soběsuky",
+  "Srby",
+  "Třebčice",
+  "Zelená Hora",
+  "Záhoří",
+  "Želvice"
+ ],
+ "place_codes": {
+  "Bezděkovec": 94544,
+  "Chlumy": 51853,
+  "Dvorec": 103462,
+  "Horažďovice": 406066,
+  "Kdyně": 64670,
+  "Klášter": 65498,
+  "Kovčín": 71544,
+  "Kozlovice": 71749,
+  "Kramolín": 73091,
+  "Maňovice": 94552,
+  "Mileč": 94561,
+  "Mohelnice": 97985,
+  "Měcholupy": 92746,
+  "Měrčín": 18813,
+  "Nedanice": 92452,
+  "Nepomuk": 103471,
+  "Podhůří": 123803,
+  "Slavíkovice": 150207,
+  "Soběsuky": 151858,
+  "Srby": 186180,
+  "Třebčice": 97993,
+  "Zelená Hora": 89192,
+  "Záhoří": 94579,
+  "Želvice": 94587
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1740,
+   "months": "V–VI",
+   "page": "10–11",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 300,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1768,
+   "months": "VIII–V",
+   "page": "567–568",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  }
+ ]
+}

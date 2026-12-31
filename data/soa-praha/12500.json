@@ -59,12 +59,21 @@
    "page": "5",
    "place": "Rožmitál pod Třemšínem",
    "by": "gadamcz"
+  },
+  {
+   "scan": 43,
+   "type": "title",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

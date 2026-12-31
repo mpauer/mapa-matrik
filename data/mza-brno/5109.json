@@ -7,15 +7,65 @@
  "signature": "N/O/Z Lovčice 1740–1781, kniha č. 5571",
  "parish": "Lovčice",
  "records": {
-  "N": "1740–1781"
+  "N": "1740–1781",
+  "O": "1772–1777"
  },
  "points": [
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1768,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1769,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1769,
+   "months": "VII",
+   "by": "matriky-index"
+  },
   {
    "scan": 163,
    "type": "N",
    "year": 1781,
    "months": "I",
-   "by": "pe-pan"
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1781,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 204,
+   "type": "O",
+   "year": 1772,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1776,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1777,
+   "months": "I",
+   "by": "matriky-index"
   }
  ],
  "sources": [

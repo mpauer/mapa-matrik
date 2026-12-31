@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "743",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/743",
+ "signature": "9573",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "Z": "1905–1907"
+ },
+ "points": [
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1906,
+   "months": "XI",
+   "page": "fol. 202",
+   "place": "Prostějov",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1906,
+   "months": "XI",
+   "page": "fol. 205",
+   "place": "Prostějov",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

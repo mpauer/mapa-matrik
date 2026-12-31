@@ -11,6 +11,58 @@
  },
  "points": [
   {
+   "scan": 32,
+   "type": "O",
+   "year": 1860,
+   "year_to": 1861,
+   "months": "X–I",
+   "page": "30",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1853,
+   "year_to": 1854,
+   "months": "I–XI",
+   "page": "86",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1854,
+   "year_to": 1855,
+   "months": "XI–VIII",
+   "page": "87",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1855,
+   "year_to": 1857,
+   "months": "XI–V",
+   "page": "88",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1857,
+   "year_to": 1860,
+   "months": "XI–X",
+   "page": "89",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1847,
+   "months": "XI",
+   "by": "divisvac"
+  },
+  {
    "scan": 102,
    "type": "O",
    "year": 1860,
@@ -80,6 +132,33 @@
    "by": "gadamcz"
   },
   {
+   "scan": 200,
+   "type": "O",
+   "year": 1857,
+   "year_to": 1860,
+   "months": "II–II",
+   "page": "208",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1860,
+   "year_to": 1863,
+   "months": "VII–II",
+   "page": "209",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1863,
+   "year_to": 1865,
+   "months": "II–II",
+   "page": "210",
+   "by": "gadamcz"
+  },
+  {
    "scan": 242,
    "type": "O",
    "year": 1856,
@@ -98,12 +177,50 @@
    "page": "252",
    "place": "Voltuš",
    "by": "gadamcz"
+  },
+  {
+   "scan": 244,
+   "type": "O",
+   "year": 1861,
+   "year_to": 1863,
+   "months": "II–X",
+   "page": "253",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 245,
+   "type": "O",
+   "year": 1864,
+   "year_to": 1867,
+   "months": "I–II",
+   "page": "254",
+   "place": "Voltuš",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1873,
+   "year_to": 1874,
+   "months": "V–II",
+   "page": "259",
+   "place": "Voltuš",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

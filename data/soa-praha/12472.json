@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12472",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12472",
+ "signature": "Starý Rožmitál 29",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "N": "1860–1881"
+ },
+ "points": [
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1864,
+   "months": "X–XI",
+   "page": "39",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1865,
+   "months": "IV–V",
+   "page": "43",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1865,
+   "months": "V–VII",
+   "page": "44",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1879,
+   "months": "II–III",
+   "page": "165",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1879,
+   "months": "III–IV",
+   "page": "166",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1879,
+   "months": "V–VI",
+   "page": "168",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1880,
+   "months": "III–IV",
+   "page": "175",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

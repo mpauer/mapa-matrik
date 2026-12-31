@@ -47,6 +47,15 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 40,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1826,
+   "months": "II–VI",
+   "page": "72–73",
+   "by": "gadamcz"
+  },
+  {
    "scan": 42,
    "type": "Z",
    "year": 1832,
@@ -73,12 +82,138 @@
    "year": 1857,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1859,
+   "page": "112–113",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1859,
+   "months": "X",
+   "page": "116–117",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1818,
+   "months": "V–X",
+   "page": "118–119",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1826,
+   "months": "XI–VII",
+   "page": "120–121",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1848,
+   "year_to": 1852,
+   "months": "XII–II",
+   "page": "134–135",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1852,
+   "year_to": 1855,
+   "months": "VIII–XI",
+   "page": "136–137",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1855,
+   "year_to": 1857,
+   "months": "XII–II",
+   "page": "138–139",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1857,
+   "months": "II–XII",
+   "page": "140–141",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1857,
+   "year_to": 1859,
+   "months": "XII–VII",
+   "page": "142–143",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1859,
+   "months": "VIII–XII",
+   "page": "144–145",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1826,
+   "months": "XI–XI",
+   "page": "148–149",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1831,
+   "year_to": 1834,
+   "months": "VI–XI",
+   "page": "152–153",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1852,
+   "year_to": 1856,
+   "months": "IV–IV",
+   "page": "196–197",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1855,
+   "year_to": 1857,
+   "months": "IV–IV",
+   "page": "242–243",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

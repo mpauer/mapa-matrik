@@ -45,12 +45,142 @@
    "year_to": 1807,
    "months": "X–V",
    "by": "gadamcz"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1841,
+   "months": "VI–XI",
+   "page": "79",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1842,
+   "year_to": 1843,
+   "months": "X–VI",
+   "page": "80",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1844,
+   "months": "I–II",
+   "page": "81",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1844,
+   "months": "III–VIII",
+   "page": "82",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1844,
+   "year_to": 1845,
+   "months": "XI–II",
+   "page": "83",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1845,
+   "months": "II–VIII",
+   "page": "84",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1845,
+   "months": "XI–XII",
+   "page": "85",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1846,
+   "months": "I–VI",
+   "page": "86",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1846,
+   "year_to": 1847,
+   "months": "IX–II",
+   "page": "87",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1847,
+   "months": "III–V",
+   "page": "88",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1847,
+   "months": "VIII",
+   "page": "89",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1847,
+   "months": "X",
+   "page": "90",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1847,
+   "year_to": 1848,
+   "months": "XI–I",
+   "page": "91",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1848,
+   "months": "I–V",
+   "page": "92",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 94,
+   "type": "blank",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 96,
+   "type": "title",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

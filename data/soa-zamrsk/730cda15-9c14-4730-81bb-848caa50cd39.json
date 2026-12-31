@@ -18,6 +18,24 @@
    "by": "schranka"
   },
   {
+   "scan": 85,
+   "type": "O",
+   "year": 1826,
+   "months": "V–VI",
+   "page": "83",
+   "place": "Sobotka",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1827,
+   "months": "VI–X",
+   "page": "88",
+   "place": "Sobotka",
+   "by": "gadamcz"
+  },
+  {
    "scan": 158,
    "type": "O",
    "year": 1784,
@@ -30,6 +48,26 @@
    "year": 1784,
    "place": "Březno",
    "by": "schranka"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1791,
+   "year_to": 1793,
+   "months": "XI–X",
+   "page": "171",
+   "place": "Březno",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1803,
+   "year_to": 1805,
+   "months": "VII–II",
+   "page": "175",
+   "place": "Březno",
+   "by": "gadamcz"
   },
   {
    "scan": 188,
@@ -138,6 +176,10 @@
   {
    "by": "schranka",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1272",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1272",
+ "signature": "12497",
+ "parish": "Dědice",
+ "records": {
+  "Z": "1840–1854"
+ },
+ "points": [
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1848,
+   "months": "VI–X",
+   "page": "44–45",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

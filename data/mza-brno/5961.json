@@ -18,6 +18,22 @@
    "by": "gadamcz"
   },
   {
+   "scan": 68,
+   "type": "Z",
+   "year": 1838,
+   "months": "VIII–IX",
+   "page": "fol. 67",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1838,
+   "months": "IX–X",
+   "page": "fol. 68",
+   "by": "gadamcz"
+  },
+  {
    "scan": 82,
    "type": "Z",
    "year": 1839,
@@ -29,6 +45,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

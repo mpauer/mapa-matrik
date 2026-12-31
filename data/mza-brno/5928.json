@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5928",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5928",
+ "signature": "9509",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "N": "1833–1839"
+ },
+ "points": [
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1838,
+   "months": "VII–VIII",
+   "page": "222",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1838,
+   "months": "XII",
+   "page": "234",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1839,
+   "months": "I",
+   "page": "238",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1839,
+   "months": "I–II",
+   "page": "241",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1839,
+   "months": "II–III",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

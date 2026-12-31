@@ -10,10 +10,74 @@
   "Domažlice"
  ],
  "records": {
-  "iN": "1674–1730"
+  "iN": "1631–1730"
  },
  "scans": 174,
  "points": [
+  {
+   "scan": 52,
+   "type": "iN",
+   "year": 1673,
+   "year_to": 1693,
+   "letters": "J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "iN",
+   "year": 1689,
+   "year_to": 1716,
+   "letters": "J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 54,
+   "type": "iN",
+   "year": 1717,
+   "year_to": 1730,
+   "letters": "J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "iN",
+   "year": 1631,
+   "year_to": 1635,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 57,
+   "type": "iN",
+   "year": 1646,
+   "year_to": 1661,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 59,
+   "type": "iN",
+   "year": 1631,
+   "year_to": 1653,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 69,
+   "type": "iN",
+   "year": 1673,
+   "year_to": 1693,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 70,
+   "type": "iN",
+   "year": 1673,
+   "year_to": 1693,
+   "letters": "K",
+   "by": "gadamcz"
+  },
   {
    "scan": 72,
    "type": "iN",
@@ -25,6 +89,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-26"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
   }
  ]
 }

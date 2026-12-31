@@ -23,9 +23,33 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "iO",
+   "year": 1732,
+   "year_to": 1743,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
    "scan": 18,
    "type": "iO",
    "letters": "I/J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "iO",
+   "year": 1721,
+   "year_to": 1742,
+   "letters": "W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 47,
+   "type": "iO",
+   "year": 1742,
+   "year_to": 1744,
+   "letters": "W",
    "by": "gadamcz"
   },
   {
@@ -39,6 +63,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
   }
  ]
 }

@@ -24,6 +24,12 @@
    "scan": 37,
    "type": "Z",
    "year": 1823
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1789,
+   "by": "michal-source"
   }
  ],
  "sources": [

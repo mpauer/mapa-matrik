@@ -160,6 +160,13 @@
    "by": "gadamcz"
   },
   {
+   "scan": 280,
+   "type": "N",
+   "year": 1731,
+   "months": "V–VI",
+   "by": "gadamcz"
+  },
+  {
    "scan": 281,
    "type": "N",
    "year": 1731,
@@ -340,6 +347,10 @@
   {
    "by": "schranka",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
   }
  ],
  "scans": 405

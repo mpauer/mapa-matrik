@@ -11,6 +11,14 @@
  },
  "points": [
   {
+   "scan": 44,
+   "type": "N",
+   "year": 1807,
+   "months": "IX",
+   "place": "Sebranice",
+   "by": "divisvac"
+  },
+  {
    "scan": 110,
    "type": "N",
    "year": 1785,
@@ -179,6 +187,10 @@
   {
    "by": "zajdliklukas",
    "date": "2026-12-21"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ],
  "district": "Blansko",

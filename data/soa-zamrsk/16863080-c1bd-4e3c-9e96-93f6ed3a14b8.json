@@ -48,11 +48,168 @@
  "scans": 384,
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1694,
+   "months": "V–VIII",
+   "page": "fol. 2v–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1694,
+   "months": "VIII–X",
+   "page": "fol. 3v–4",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1700,
+   "months": "VI–IX",
+   "page": "fol. 20v–21",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1700,
+   "year_to": 1701,
+   "months": "IX–I",
+   "page": "fol. 21v–22",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1702,
+   "year_to": 1703,
+   "months": "X–I",
+   "page": "fol. 26v–27",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1703,
+   "months": "I–IV",
+   "page": "fol. 27v–28",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1703,
+   "months": "IV–VII",
+   "page": "fol. 28v–29",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 37,
    "type": "N",
    "year": 1704,
    "months": "I",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1707,
+   "year_to": 1708,
+   "months": "XI–IV",
+   "page": "fol. 41v–42",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1708,
+   "months": "V–VII",
+   "page": "fol. 42v–43",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1708,
+   "year_to": 1709,
+   "months": "VIII–I",
+   "page": "fol. 43v–44",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1709,
+   "months": "II–III",
+   "page": "fol. 44v–45",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1709,
+   "months": "III–XII",
+   "page": "fol. 45v–46",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1709,
+   "year_to": 1710,
+   "months": "XII–XI",
+   "page": "fol. 46v–47",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1710,
+   "year_to": 1711,
+   "months": "XI–II",
+   "page": "fol. 47v–48",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1711,
+   "months": "II–III",
+   "page": "fol. 48v–49",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1711,
+   "months": "III–V",
+   "page": "fol. 49v–50",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1711,
+   "months": "V–VI",
+   "page": "fol. 50v–51",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1711,
+   "page": "fol. 51v–52",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1714,
+   "months": "VII–X",
+   "page": "fol. 61v–62",
+   "by": "HonzinaThor"
   },
   {
    "scan": 83,
@@ -69,11 +226,60 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 114,
+   "type": "N",
+   "year": 1723,
+   "months": "V–VII",
+   "page": "fol. 109v–110",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 162,
    "type": "N",
    "year": 1732,
    "months": "XI",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1736,
+   "months": "III–V",
+   "page": "fol. 176v–177",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1736,
+   "months": "V–VII",
+   "page": "fol. 177v–178",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "XI–I",
+   "page": "fol. 182v–183",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1737,
+   "months": "I–II",
+   "page": "fol. 183v–184",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1739,
+   "months": "VI–VII",
+   "page": "fol. 199v–200",
+   "by": "HonzinaThor"
   },
   {
    "scan": 213,
@@ -88,6 +294,47 @@
    "year": 1743,
    "months": "VIII",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 243,
+   "type": "O",
+   "year": 1702,
+   "year_to": 1704,
+   "months": "I–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 244,
+   "type": "O",
+   "year": 1704,
+   "year_to": 1705,
+   "months": "III–II",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 245,
+   "type": "O",
+   "year": 1705,
+   "year_to": 1706,
+   "months": "II–XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 246,
+   "type": "O",
+   "year": 1707,
+   "year_to": 1708,
+   "months": "VI–I",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 247,
+   "type": "O",
+   "year": 1708,
+   "year_to": 1709,
+   "months": "I–II",
+   "page": "fol. 243",
+   "by": "HonzinaThor"
   },
   {
    "scan": 255,
@@ -111,6 +358,23 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 261,
+   "type": "O",
+   "year": 1719,
+   "year_to": 1720,
+   "months": "XI–X",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 278,
+   "type": "O",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "XI–V",
+   "page": "fol. 274",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 279,
    "type": "O",
    "year": 1729,
@@ -123,6 +387,15 @@
    "year": 1731,
    "months": "I",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 286,
+   "type": "O",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "XI–II",
+   "page": "fol. 281v–282",
+   "by": "HonzinaThor"
   },
   {
    "scan": 287,
@@ -146,6 +419,270 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 320,
+   "type": "Z",
+   "year": 1698,
+   "year_to": 1699,
+   "months": "III–XII",
+   "page": "fol. 316",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1720,
+   "page": "fol. 335v–336",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 341,
+   "type": "Z",
+   "year": 1720,
+   "months": "IV–VII",
+   "page": "fol. 336v–337",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 342,
+   "type": "Z",
+   "year": 1720,
+   "year_to": 1721,
+   "page": "fol. 337v–338",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 343,
+   "type": "Z",
+   "year": 1721,
+   "months": "III–VI",
+   "page": "fol. 339",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 344,
+   "type": "Z",
+   "year": 1721,
+   "year_to": 1722,
+   "months": "VII–IV",
+   "page": "fol. 340",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 345,
+   "type": "Z",
+   "year": 1722,
+   "year_to": 1723,
+   "page": "fol. 341",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 346,
+   "type": "Z",
+   "year": 1723,
+   "year_to": 1724,
+   "months": "VI–IV",
+   "page": "fol. 342",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 347,
+   "type": "Z",
+   "year": 1724,
+   "year_to": 1725,
+   "page": "fol. 343",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 348,
+   "type": "Z",
+   "year": 1725,
+   "page": "fol. 344",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 349,
+   "type": "Z",
+   "year": 1725,
+   "year_to": 1726,
+   "page": "fol. 345",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 350,
+   "type": "Z",
+   "year": 1726,
+   "year_to": 1728,
+   "months": "IX–I",
+   "page": "fol. 346",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 351,
+   "type": "Z",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "II–II",
+   "page": "fol. 347",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 352,
+   "type": "Z",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "IV–I",
+   "page": "fol. 348",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1730,
+   "months": "I–IV",
+   "page": "fol. 349",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 354,
+   "type": "Z",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "IV–I",
+   "page": "fol. 349v–350",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 355,
+   "type": "Z",
+   "year": 1731,
+   "months": "II–VIII",
+   "page": "fol. 351",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 356,
+   "type": "Z",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "II–II",
+   "page": "fol. 351v–352",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 357,
+   "type": "Z",
+   "year": 1732,
+   "months": "I–V",
+   "page": "fol. 352v–353",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 358,
+   "type": "Z",
+   "year": 1732,
+   "months": "V–IX",
+   "page": "fol. 353v–354",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 359,
+   "type": "Z",
+   "year": 1732,
+   "page": "fol. 354v–355",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 360,
+   "type": "Z",
+   "year": 1732,
+   "year_to": 1733,
+   "months": "XII–III",
+   "page": "fol. 356",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 361,
+   "type": "Z",
+   "year": 1733,
+   "months": "III–X",
+   "page": "fol. 356v–357",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 362,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "X–IV",
+   "page": "fol. 357v–358",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 363,
+   "type": "Z",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "IV–I",
+   "page": "fol. 359",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 365,
+   "type": "Z",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "VIII–IV",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1736,
+   "year_to": 1737,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1737,
+   "months": "II–IV",
+   "page": "fol. 363v–364",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 369,
+   "type": "Z",
+   "year": 1737,
+   "months": "V–X",
+   "page": "fol. 364v–365",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 370,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1738,
+   "page": "fol. 366",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 371,
+   "type": "Z",
+   "year": 1738,
+   "months": "IV–XII",
+   "page": "fol. 366v–367",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "XII–IV",
+   "page": "fol. 367v–368",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 376,
    "type": "Z",
    "year": 1741,
@@ -164,6 +701,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

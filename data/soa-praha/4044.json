@@ -66,11 +66,27 @@
    "by": "gadamcz"
   },
   {
+   "scan": 25,
+   "type": "O",
+   "year": 1872,
+   "months": "XI",
+   "page": "23",
+   "by": "gadamcz"
+  },
+  {
    "scan": 49,
    "type": "N",
    "year": 1851,
    "year_to": 1852,
    "months": "IX–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1855,
+   "months": "IX–XII",
+   "page": "67",
    "by": "gadamcz"
   }
  ],
@@ -78,6 +94,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

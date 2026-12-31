@@ -1,0 +1,118 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4877",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4877",
+ "signature": "5074",
+ "parish": "Zádveřice (evang. h. v.)",
+ "records": {
+  "O": "1838–1857"
+ },
+ "notes": [
+  "Roky v records zčásti jen podle přečtených snímků; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1856,
+   "months": "IX–XI",
+   "page": "27",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1856,
+   "year_to": 1857,
+   "months": "XI–II",
+   "page": "28",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1857,
+   "months": "II",
+   "page": "29",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1857,
+   "months": "II",
+   "page": "30",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1857,
+   "months": "II",
+   "page": "31",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1857,
+   "months": "V–VII",
+   "page": "32",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1857,
+   "months": "VIII–IX",
+   "page": "33",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1857,
+   "months": "IX–X",
+   "page": "34",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1857,
+   "months": "XI",
+   "page": "35",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1839,
+   "year_to": 1841,
+   "months": "VI–II",
+   "place": "Vizovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1838,
+   "year_to": 1842,
+   "months": "II–I",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

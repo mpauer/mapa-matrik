@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "baffc94b-aecf-4871-bdb7-e3c1775aca7c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/baffc94b-aecf-4871-bdb7-e3c1775aca7c",
+ "signature": "187-10",
+ "parish": "Železnice",
+ "records": {
+  "Z": "1780–1796"
+ },
+ "scans": 86,
+ "places": [
+  "Bradlecká Lhota",
+  "Březka",
+  "Cidlina",
+  "Dolní Zámezí",
+  "Doubravice",
+  "Horní Zámezí",
+  "Kyje",
+  "Pekloves",
+  "Podůlší",
+  "Těšín",
+  "Újezdec",
+  "Železnice"
+ ],
+ "place_codes": {
+  "Březka": 17698,
+  "Cidlina": 17701,
+  "Doubravice": 17710,
+  "Kyje": 78409,
+  "Pekloves": 410314,
+  "Podůlší": 410284,
+  "Těšín": 151696,
+  "Železnice": 196126
+ },
+ "points": [
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1785,
+   "months": "II–XI",
+   "page": "fol. 276",
+   "place": "Dolní Zámezí",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1786,
+   "year_to": 1788,
+   "months": "III–X",
+   "page": "fol. 276v–277",
+   "place": "Dolní Zámezí",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1788,
+   "year_to": 1791,
+   "months": "XII–VII",
+   "page": "fol. 277v–278",
+   "place": "Dolní Zámezí",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1790,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1794,
+   "months": "XII–X",
+   "page": "fol. 278v–279",
+   "place": "Dolní Zámezí",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1795,
+   "months": "III–XI",
+   "page": "fol. 279v–280",
+   "place": "Dolní Zámezí",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

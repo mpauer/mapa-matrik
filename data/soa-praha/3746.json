@@ -18,6 +18,14 @@
    "by": "matriky-index"
   },
   {
+   "scan": 249,
+   "type": "N",
+   "year": 1834,
+   "months": "XI–XII",
+   "page": "493–494",
+   "by": "gadamcz"
+  },
+  {
    "scan": 255,
    "type": "N",
    "year": 1819,
@@ -51,6 +59,33 @@
    "year": 1827,
    "months": "VI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 363,
+   "type": "N",
+   "year": 1820,
+   "year_to": 1823,
+   "months": "VI–VII",
+   "page": "737–738",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 364,
+   "type": "N",
+   "year": 1823,
+   "year_to": 1825,
+   "months": "VIII–X",
+   "page": "739–740",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 366,
+   "type": "N",
+   "year": 1828,
+   "year_to": 1831,
+   "months": "II–III",
+   "page": "743–744",
+   "by": "gadamcz"
   }
  ],
  "sources": [
@@ -61,6 +96,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

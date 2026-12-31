@@ -317,6 +317,13 @@
    "scan": 44,
    "type": "N",
    "year": 1718,
+   "months": "X",
+   "by": "divisvac"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1718,
    "year_to": 1719,
    "by": "pe-pan"
   },
@@ -728,6 +735,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ]
 }

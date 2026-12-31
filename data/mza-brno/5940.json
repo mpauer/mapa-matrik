@@ -24,6 +24,14 @@
    "type": "N",
    "year": 1889,
    "by": "atomioweb"
+  },
+  {
+   "scan": 343,
+   "type": "N",
+   "year": 1892,
+   "months": "II",
+   "page": "fol. 343",
+   "by": "gadamcz"
   }
  ],
  "sources": [
@@ -34,6 +42,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

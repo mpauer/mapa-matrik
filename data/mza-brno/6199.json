@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6199",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6199",
+ "signature": "N Biskupice 1803–1835, kniha č. 10052",
+ "parish": "Biskupice",
+ "records": {
+  "N": "1803–1835"
+ },
+ "points": [
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1804
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1819
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-30"
+  }
+ ]
+}

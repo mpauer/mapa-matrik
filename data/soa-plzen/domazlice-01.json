@@ -67,6 +67,60 @@
  },
  "points": [
   {
+   "scan": 107,
+   "type": "N",
+   "year": 1633,
+   "year_to": 1639,
+   "page": "170–171",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1631,
+   "year_to": 1639,
+   "page": "207",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1646,
+   "year_to": 1650,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1693,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1678,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1678,
+   "year_to": 1679,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 260,
+   "type": "Z",
+   "year": 1700,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 262,
+   "type": "Z",
+   "year": 1700,
+   "by": "gadamcz"
+  },
+  {
    "scan": 320,
    "type": "Z",
    "year": 1715,
@@ -90,11 +144,88 @@
    "by": "matriky-index"
   },
   {
+   "scan": 351,
+   "type": "Z",
+   "year": 1733,
+   "page": "643–644",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 352,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "X–VI",
+   "page": "645–646",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 353,
+   "type": "Z",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "VII–VII",
+   "page": "647–648",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 355,
+   "type": "Z",
+   "year": 1736,
+   "months": "I–IX",
+   "page": "651–652",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 356,
+   "type": "Z",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "IX–VII",
+   "page": "653–654",
+   "by": "gadamcz"
+  },
+  {
    "scan": 363,
    "type": "Z",
    "year": 1741,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 366,
+   "type": "Z",
+   "year": 1742,
+   "page": "671–672",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "IX–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 368,
+   "type": "Z",
+   "year": 1743,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 369,
+   "type": "Z",
+   "year": 1743,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 370,
+   "type": "Z",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "XII–VI",
+   "by": "gadamcz"
   }
  ],
  "sources": [
@@ -105,6 +236,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
   }
  ]
 }

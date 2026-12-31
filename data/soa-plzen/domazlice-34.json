@@ -21,12 +21,25 @@
    "type": "O",
    "year": 1829,
    "by": "gadamcz"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1830,
+   "year_to": 1831,
+   "months": "V–II",
+   "page": "36",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

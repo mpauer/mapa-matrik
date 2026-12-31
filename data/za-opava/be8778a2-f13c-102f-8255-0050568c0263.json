@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8778a2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8778a2-f13c-102f-8255-0050568c0263",
+ "signature": "VM I 31",
+ "parish": "Valašské Meziříčí",
+ "district": "Vsetín",
+ "places": [
+  "Bynina",
+  "Hrachovec",
+  "Jarcová",
+  "Jasenice",
+  "Juřinka",
+  "Krásno nad Bečvou",
+  "Krhová",
+  "Křivé",
+  "Mštěnovice",
+  "Poličná",
+  "Valašské Meziříčí"
+ ],
+ "place_codes": {
+  "Bynina": 16594,
+  "Hrachovec": 47627,
+  "Jarcová": 57274,
+  "Jasenice": 57665,
+  "Juřinka": 61557,
+  "Krhová": 176508,
+  "Mštěnovice": 100315,
+  "Poličná": 125458,
+  "Valašské Meziříčí": 414816
+ },
+ "records": {
+  "iN": "1800–1893"
+ },
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 122,
+   "type": "iN",
+   "year": 1806,
+   "year_to": 1809,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 123,
+   "type": "iN",
+   "year": 1810,
+   "year_to": 1815,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 124,
+   "type": "iN",
+   "year": 1816,
+   "year_to": 1820,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 125,
+   "type": "iN",
+   "year": 1820,
+   "year_to": 1823,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 126,
+   "type": "iN",
+   "year": 1823,
+   "year_to": 1826,
+   "letters": "S",
+   "by": "bergermarcel"
+  }
+ ],
+ "notes": [
+  "Rejstřík všech obcí farnosti dohromady, po písmenech a v nich po letech; u jména je obec a strana v knize té obce."
+ ],
+ "sources": [
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-31"
+  }
+ ]
+}

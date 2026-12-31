@@ -19,6 +19,22 @@
    "by": "gadamcz"
   },
   {
+   "scan": 95,
+   "type": "O",
+   "year": 1818,
+   "months": "I–II",
+   "page": "fol. 94",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1822,
+   "months": "VIII–IX",
+   "page": "fol. 150",
+   "by": "gadamcz"
+  },
+  {
    "scan": 152,
    "type": "O",
    "year": 1822,
@@ -55,6 +71,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

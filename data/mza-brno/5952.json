@@ -11,11 +11,61 @@
  },
  "points": [
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1889,
+   "months": "VI–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1889,
+   "months": "VII–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1889,
+   "months": "VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1889,
+   "months": "VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1889,
+   "months": "VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1889,
+   "months": "VIII–IX",
+   "by": "gadamcz"
+  },
+  {
    "scan": 92,
    "type": "O",
    "year": 1891,
    "months": "VIII",
    "page": "fol. 94",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 96,
+   "type": "O",
+   "year": 1891,
+   "months": "VIII–IX",
+   "page": "fol. 95",
    "by": "gadamcz"
   }
  ],
@@ -23,6 +73,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

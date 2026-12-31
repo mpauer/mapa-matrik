@@ -1,0 +1,79 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4235",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4235",
+ "signature": "Březnice 10",
+ "parish": "Březnice",
+ "records": {
+  "O": "1820–1833"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1820,
+   "months": "II–X",
+   "page": "1",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1820,
+   "year_to": 1821,
+   "months": "X–II",
+   "page": "2",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1821,
+   "months": "II–VIII",
+   "page": "3",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1822,
+   "months": "IX–I",
+   "page": "4",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1822,
+   "months": "I–II",
+   "page": "5",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1822,
+   "year_to": 1823,
+   "months": "IV–I",
+   "page": "6",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1823,
+   "months": "I–X",
+   "page": "7",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -28,12 +28,102 @@
    "year_to": 1792,
    "months": "IV–II",
    "by": "gadamcz"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1860,
+   "year_to": 1862,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1862,
+   "year_to": 1865,
+   "months": "II–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1866,
+   "year_to": 1869,
+   "months": "X–XI",
+   "page": "36–37",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1870,
+   "months": "II–XI",
+   "page": "38–39",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1872,
+   "year_to": 1873,
+   "months": "I–VII",
+   "page": "40–41",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1874,
+   "year_to": 1878,
+   "months": "II–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1878,
+   "year_to": 1879,
+   "months": "II–XI",
+   "page": "42–43",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1881,
+   "year_to": 1883,
+   "months": "II–IV",
+   "page": "44–45",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1887,
+   "year_to": 1888,
+   "months": "I–I",
+   "page": "50–51",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1890,
+   "year_to": 1892,
+   "months": "X–XI",
+   "page": "56–57",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

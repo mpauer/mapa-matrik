@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1282",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1282",
+ "signature": "12510",
+ "parish": "Dědice",
+ "records": {
+  "iZ": "1815–1893"
+ },
+ "points": [
+  {
+   "scan": 59,
+   "type": "iZ",
+   "year": 1828,
+   "year_to": 1841,
+   "letters": "P",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 60,
+   "type": "iZ",
+   "year": 1840,
+   "year_to": 1852,
+   "letters": "P",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 61,
+   "type": "iZ",
+   "year": 1852,
+   "year_to": 1863,
+   "letters": "P",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

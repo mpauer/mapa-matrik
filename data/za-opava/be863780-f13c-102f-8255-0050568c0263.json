@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be863780-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be863780-f13c-102f-8255-0050568c0263",
+ "signature": "P XIV 9",
+ "parish": "Kateřinice",
+ "places": [
+  "Kateřinice"
+ ],
+ "place_codes": {
+  "Kateřinice": 64483
+ },
+ "records": {
+  "O": "1785–1875"
+ },
+ "scans": 46,
+ "language": "němčina, čeština",
+ "points": [
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1875,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
+   "type": "iO",
+   "letters": "K–P",
+   "note": "rejstřík ženichů s číslem listu, doplněný do roku 1875 i o druhý svazek; rok je jen u několika posledních řádků",
+   "by": "bergermarcel"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-31"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

@@ -61,6 +61,16 @@
    "by": "matriky-index"
   },
   {
+   "scan": 46,
+   "type": "N",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "IX–VI",
+   "page": "fol. 83–84",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 48,
    "type": "N",
    "year": 1731,
@@ -178,6 +188,46 @@
    "by": "matriky-index"
   },
   {
+   "scan": 169,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1740,
+   "months": "XI–XI",
+   "page": "fol. 28–29",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1743,
+   "months": "XI–XI",
+   "page": "fol. 30–31",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 171,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "V–IX",
+   "page": "fol. 32–33",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 172,
+   "type": "O",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "X–I",
+   "page": "fol. 34",
+   "place": "Křížlice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 173,
    "type": "O",
    "year": 1738,
@@ -230,6 +280,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ],
  "places": [

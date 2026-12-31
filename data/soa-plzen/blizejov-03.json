@@ -42,6 +42,76 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1734,
+   "months": "I",
+   "page": "1",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1734,
+   "months": "II–III",
+   "page": "2",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1734,
+   "months": "III–VIII",
+   "page": "3",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1734,
+   "months": "VIII",
+   "page": "4",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1734,
+   "months": "VIII–XII",
+   "page": "5",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1734,
+   "year_to": 1735,
+   "months": "XII–V",
+   "page": "6",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1735,
+   "months": "V–X",
+   "page": "7",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1735,
+   "months": "X–XII",
+   "page": "8",
+   "by": "gadamcz"
+  },
+  {
    "scan": 12,
    "type": "N",
    "year": 1736,
@@ -144,6 +214,81 @@
    "year": 1739,
    "months": "IX–XII",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "XII–III",
+   "page": "22",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1740,
+   "months": "III–VII",
+   "page": "23",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1740,
+   "months": "VII–X",
+   "page": "24",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "X–III",
+   "page": "25",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1741,
+   "months": "IV–VIII",
+   "page": "26",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1741,
+   "months": "VIII–XII",
+   "page": "27",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1741,
+   "year_to": 1742,
+   "months": "XII–II",
+   "page": "28",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1742,
+   "months": "II–VIII",
+   "page": "29",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1742,
+   "months": "VIII–XI",
+   "page": "30",
+   "by": "gadamcz"
   },
   {
    "scan": 41,
@@ -583,6 +728,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 122,
+   "type": "N",
+   "year": 1765,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 188,
    "type": "O",
    "year": 1767,
@@ -614,6 +766,13 @@
    "type": "Z",
    "year": 1740,
    "by": "ondrnovy"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1764,
+   "months": "V",
+   "by": "matriky-index"
   }
  ],
  "sources": [
@@ -628,6 +787,14 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

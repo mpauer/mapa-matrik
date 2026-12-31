@@ -7,7 +7,8 @@
  "signature": "Mnichovo Hradiště 18, N 1804–1858, O 1804–1875, Z 1804–1890",
  "parish": "Mnichovo Hradiště",
  "records": {
-  "Z": "1804–1890"
+  "Z": "1804–1890",
+  "O": "1867–1873"
  },
  "points": [
   {
@@ -16,12 +17,74 @@
    "year": 1825,
    "months": "III",
    "by": "matriky-index"
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1875,
+   "months": "IV–VIII",
+   "page": "176–177",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 320,
+   "type": "O",
+   "year": 1867,
+   "months": "IX–XI",
+   "page": "100–101",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 324,
+   "type": "O",
+   "year": 1869,
+   "year_to": 1870,
+   "months": "XI–II",
+   "page": "108–109",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 325,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1871,
+   "months": "II–I",
+   "page": "110–111",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 326,
+   "type": "O",
+   "year": 1871,
+   "months": "I–VII",
+   "page": "112–113",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 327,
+   "type": "O",
+   "year": 1872,
+   "months": "I–II",
+   "page": "114–115",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 328,
+   "type": "O",
+   "year": 1873,
+   "months": "I–IX",
+   "page": "116–117",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

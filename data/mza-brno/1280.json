@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "1280",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/1280",
+ "signature": "12507",
+ "parish": "Dědice",
+ "records": {
+  "iO": "1820–1893"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1844,
+   "year_to": 1865,
+   "letters": "P",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -11,6 +11,42 @@
  },
  "points": [
   {
+   "scan": 29,
+   "type": "O",
+   "year": 1799,
+   "year_to": 1808,
+   "months": "V–X",
+   "page": "52–53",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1796,
+   "months": "II–I",
+   "page": "54–55",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1809,
+   "months": "IV–II",
+   "page": "56–57",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1804,
+   "months": "I–X",
+   "page": "80–81",
+   "by": "gadamcz"
+  },
+  {
    "scan": 43,
    "type": "O",
    "year": 1808,
@@ -33,6 +69,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

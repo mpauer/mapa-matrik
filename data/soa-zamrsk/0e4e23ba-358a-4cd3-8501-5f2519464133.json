@@ -12,17 +12,276 @@
  "scans": 160,
  "points": [
   {
+   "scan": 13,
+   "type": "O",
+   "year": 1845,
+   "year_to": 1846,
+   "months": "I–II",
+   "page": "16–17",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1849,
+   "months": "II–XI",
+   "page": "20–21",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1856,
+   "year_to": 1857,
+   "months": "I–II",
+   "page": "26–27",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1863,
+   "months": "IV",
+   "page": "38–39",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1863,
+   "year_to": 1864,
+   "months": "VII–V",
+   "page": "40–41",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1864,
+   "months": "VI–IX",
+   "page": "42–43",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1864,
+   "year_to": 1865,
+   "months": "XI–II",
+   "page": "44–45",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1865,
+   "year_to": 1866,
+   "months": "V–II",
+   "page": "46–47",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1866,
+   "year_to": 1867,
+   "months": "XI–XI",
+   "page": "48–49",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1870,
+   "months": "II–XI",
+   "page": "52–53",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1872,
+   "months": "XI–I",
+   "page": "54–55",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1872,
+   "year_to": 1873,
+   "months": "II–II",
+   "page": "56–57",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1873,
+   "year_to": 1874,
+   "months": "VIII–VI",
+   "page": "58–59",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1874,
+   "year_to": 1875,
+   "months": "IX–XI",
+   "page": "60–61",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1876,
+   "months": "V–XI",
+   "page": "62–63",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1876,
+   "year_to": 1877,
+   "months": "XI–I",
+   "page": "64–65",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1877,
+   "months": "V–IX",
+   "page": "66–67",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1877,
+   "months": "IX–X",
+   "page": "68–69",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1877,
+   "months": "XI",
+   "page": "70–71",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
    "scan": 58,
    "type": "O",
    "year": 1868,
    "months": "X",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1865,
+   "year_to": 1866,
+   "months": "VII–II",
+   "page": "214–215",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1862,
+   "months": "II–VII",
+   "page": "244–245",
+   "place": "Malá Lhota",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1862,
+   "months": "VI–VII",
+   "page": "274–275",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1872,
+   "year_to": 1873,
+   "months": "VI–X",
+   "page": "286–287",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1874,
+   "year_to": 1875,
+   "months": "II–V",
+   "page": "288–289",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 138,
+   "type": "O",
+   "year": 1875,
+   "year_to": 1877,
+   "months": "VI–VI",
+   "page": "290–291",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1842,
+   "year_to": 1850,
+   "months": "XI–I",
+   "page": "296–297",
+   "place": "Meziluží",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 145,
+   "type": "O",
+   "year": 1862,
+   "year_to": 1863,
+   "months": "XI–IX",
+   "page": "304–305",
+   "place": "Meziluží",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

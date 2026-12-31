@@ -318,6 +318,24 @@
    "months": "II–III",
    "page": "650–651",
    "by": "gadamcz"
+  },
+  {
+   "scan": 335,
+   "type": "N",
+   "year": 1738,
+   "year_to": 1741,
+   "months": "I–X",
+   "page": "682–683",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 336,
+   "type": "N",
+   "year": 1741,
+   "year_to": 1746,
+   "months": "XII–I",
+   "page": "684–685",
+   "by": "gadamcz"
   }
  ],
  "sources": [
@@ -336,6 +354,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "loucim-09",
+ "url": "https://www.portafontium.eu/register/soap-pn/loucim-09",
+ "signature": "Loučim 09",
+ "parish": "Loučim",
+ "records": {
+  "N": "1784–1793",
+  "iN": "1784–1793"
+ },
+ "scans": 127,
+ "places": [
+  "Běhařov",
+  "Buková",
+  "Dlažov",
+  "Dubová Lhota",
+  "Chodská Lhota",
+  "Libkov",
+  "Loučim",
+  "Miletice",
+  "Nevděk",
+  "Pocinovice",
+  "Smržovice",
+  "Úborsko"
+ ],
+ "place_codes": {
+  "Buková": 15784,
+  "Chodská Lhota": 52256,
+  "Libkov": 82937,
+  "Loučim": 86975,
+  "Smržovice": 151297
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1784,
+   "months": "VIII",
+   "page": "7–8",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "X–VIII",
+   "page": "13–14",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1786,
+   "months": "IX–IV",
+   "page": "60–61",
+   "place": "Libkov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "I–V",
+   "page": "62–63",
+   "place": "Libkov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1787,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1789,
+   "months": "I–IX",
+   "page": "66–67",
+   "place": "Libkov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1792,
+   "months": "II–VII",
+   "page": "74–75",
+   "place": "Libkov",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

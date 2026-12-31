@@ -1,0 +1,29 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4805",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4805",
+ "signature": "4936",
+ "parish": "Vizovice",
+ "records": {
+  "Z": "1762–1784"
+ },
+ "points": [
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "XII–II",
+   "page": "212–213",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

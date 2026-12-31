@@ -11,6 +11,23 @@
  },
  "points": [
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1864,
+   "year_to": 1865,
+   "months": "IV–VI",
+   "page": "222",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1864,
+   "months": "III–VIII",
+   "page": "242",
+   "by": "gadamcz"
+  },
+  {
    "scan": 91,
    "type": "N",
    "year": 1860,
@@ -86,12 +103,25 @@
    "page": "290",
    "place": "Voltuš",
    "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1866,
+   "months": "II–IX",
+   "page": "292",
+   "place": "Voltuš",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

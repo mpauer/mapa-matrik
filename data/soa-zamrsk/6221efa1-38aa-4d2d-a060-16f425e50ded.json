@@ -19,17 +19,206 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 14,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1809,
+   "months": "IV–I",
+   "page": "21–22",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1811,
+   "year_to": 1813,
+   "months": "XI–II",
+   "page": "25–26",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1815,
+   "year_to": 1819,
+   "months": "XI–III",
+   "page": "29–30",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1823,
+   "months": "XI–VI",
+   "page": "33–34",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1824,
+   "year_to": 1825,
+   "months": "IX–VI",
+   "page": "35–36",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "XI–I",
+   "page": "37–38",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1828,
+   "months": "I",
+   "page": "41–42",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1831,
+   "months": "I–XI",
+   "page": "45–46",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1791,
+   "months": "XI–VI",
+   "page": "49–50",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1796,
+   "months": "IV–VI",
+   "page": "57–58",
+   "by": "gadamcz"
+  },
+  {
    "scan": 35,
    "type": "O",
    "year": 1799,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1800,
+   "year_to": 1803,
+   "months": "II–VII",
+   "page": "65–66",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1795,
+   "months": "V–XI",
+   "page": "207–208",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1799,
+   "months": "I–VII",
+   "page": "209–210",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1806,
+   "year_to": 1810,
+   "months": "II–XI",
+   "page": "211–212",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1814,
+   "year_to": 1820,
+   "months": "X–IX",
+   "page": "213–214",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1823,
+   "year_to": 1827,
+   "months": "IX–II",
+   "page": "215–216",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1794,
+   "months": "XI–II",
+   "page": "239–240",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1823,
+   "year_to": 1825,
+   "months": "VI–VI",
+   "page": "249–250",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1802,
+   "year_to": 1803,
+   "months": "VI–VII",
+   "page": "271–272",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1828,
+   "year_to": 1831,
+   "months": "V–X",
+   "page": "281–282",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -42,6 +42,13 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 51,
+   "type": "N",
+   "year": 1719,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 66,
    "type": "N",
    "year": 1721,
@@ -74,6 +81,20 @@
    "type": "O",
    "year": 1717,
    "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1718,
+   "year_to": 1719,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1719,
+   "months": "IX–XI",
    "by": "pe-pan"
   },
   {

@@ -16,12 +16,43 @@
    "year": 1889,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 248,
+   "type": "O",
+   "year": 1893,
+   "months": "V–X",
+   "page": "520–521",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 251,
+   "type": "O",
+   "year": 1862,
+   "year_to": 1870,
+   "months": "V–II",
+   "page": "526–527",
+   "place": "Podhradí",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 265,
+   "type": "O",
+   "year": 1861,
+   "year_to": 1862,
+   "months": "I–XI",
+   "page": "558–559",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

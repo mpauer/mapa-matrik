@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "loucim-22",
+ "url": "https://www.portafontium.eu/register/soap-pn/loucim-22",
+ "signature": "Loučim 22",
+ "parish": "Loučim",
+ "records": {
+  "N": "1821–1836",
+  "iN": "1821–1836",
+  "O": "1822–1836",
+  "iO": "1822–1836",
+  "Z": "1821–1836",
+  "iZ": "1821–1836"
+ },
+ "places": [
+  "Běhařov"
+ ],
+ "points": [
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1831,
+   "year_to": 1833,
+   "months": "XI–VIII",
+   "page": "9–10",
+   "place": "Běhařov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1831,
+   "months": "VIII–II",
+   "page": "15–16",
+   "place": "Běhařov",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1831,
+   "months": "II",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

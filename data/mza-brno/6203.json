@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6203",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6203",
+ "signature": "O Biskupice 1681–1814, kniha č. 10058",
+ "parish": "Biskupice",
+ "records": {
+  "O": "1681–1814"
+ },
+ "points": [
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1789
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-30"
+  }
+ ]
+}

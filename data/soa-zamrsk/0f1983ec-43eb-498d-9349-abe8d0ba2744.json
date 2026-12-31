@@ -25,6 +25,15 @@
    "by": "matriky-index"
   },
   {
+   "scan": 29,
+   "type": "N",
+   "year": 1821,
+   "months": "I–X",
+   "page": "50–51",
+   "place": "Horní Orlice",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 63,
    "type": "N",
    "year": 1837,
@@ -43,6 +52,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

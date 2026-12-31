@@ -32,6 +32,15 @@
    "by": "gadamcz"
   },
   {
+   "scan": 44,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1732,
+   "months": "XI–XI",
+   "page": "68–69",
+   "by": "gadamcz"
+  },
+  {
    "scan": 49,
    "type": "O",
    "year": 1738,
@@ -39,6 +48,13 @@
    "months": "XI–XI",
    "page": "78–79",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1741,
+   "months": "VIII",
+   "by": "matriky-index"
   },
   {
    "scan": 53,
@@ -298,6 +314,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
   }
  ]
 }

@@ -12,12 +12,59 @@
  "scans": 132,
  "points": [
   {
+   "scan": 11,
+   "type": "N",
+   "year": 1817,
+   "year_to": 1818,
+   "months": "XII–XII",
+   "page": "15–16",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1820,
+   "months": "II–XII",
+   "page": "19–20",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1821,
+   "months": "I–IX",
+   "page": "21–22",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1821,
+   "year_to": 1823,
+   "months": "IX–III",
+   "page": "23–24",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
    "scan": 20,
    "type": "N",
    "year": 1826,
    "months": "V–X",
    "page": "33–34",
    "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1816,
+   "year_to": 1819,
+   "months": "IX–I",
+   "page": "73–74",
    "by": "gadamcz"
   },
   {
@@ -33,6 +80,15 @@
    "year": 1831,
    "months": "XII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1825,
+   "year_to": 1827,
+   "months": "XII–VIII",
+   "page": "139–140",
+   "by": "gadamcz"
   }
  ],
  "sources": [
@@ -43,6 +99,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -19,6 +19,15 @@
  },
  "points": [
   {
+   "scan": 191,
+   "type": "N",
+   "year": 1900,
+   "months": "V",
+   "place": "Krhová",
+   "page": "190",
+   "by": "bergermarcel"
+  },
+  {
    "scan": 498,
    "type": "N",
    "year": 1908,
@@ -47,6 +56,10 @@
   {
    "by": "O-Palda",
    "date": "2026-12-20"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-30"
   }
  ]
 }

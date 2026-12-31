@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11110",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11110",
+ "signature": "Ratboř 06, Z 1808–1866",
+ "parish": "Ratboř",
+ "records": {
+  "Z": "1808–1866"
+ },
+ "scans": 237,
+ "places": [
+  "Kořenice",
+  "Pašinka",
+  "Ratboř",
+  "Sedlov",
+  "Těšínky"
+ ],
+ "place_codes": {
+  "Kořenice": 69728,
+  "Pašinka": 139700,
+  "Ratboř": 139718,
+  "Sedlov": 139726,
+  "Těšínky": 139734
+ },
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1814,
+   "months": "XII–XII",
+   "page": "8–9",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1814,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1820,
+   "months": "XI–X",
+   "page": "16–17",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1819,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1832,
+   "months": "I–II",
+   "page": "26–27",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1832,
+   "year_to": 1833,
+   "months": "II–XI",
+   "page": "28–29",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

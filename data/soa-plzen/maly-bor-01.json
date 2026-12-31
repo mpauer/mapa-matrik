@@ -135,6 +135,12 @@
    "scan": 21,
    "type": "N",
    "year": 1647,
+   "by": "divisvac"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1647,
    "months": "VI",
    "by": "pe-pan"
   },
@@ -1573,6 +1579,10 @@
   },
   {
    "by": "HonzinaThor",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "divisvac",
    "date": "2026-12-28"
   }
  ]

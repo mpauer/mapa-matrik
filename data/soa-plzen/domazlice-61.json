@@ -12,6 +12,20 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "iO",
+   "year": 1674,
+   "year_to": 1744,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "iO",
+   "year": 1694,
+   "year_to": 1746,
+   "by": "gadamcz"
+  },
+  {
    "scan": 9,
    "type": "iO",
    "letters": "D",
@@ -34,6 +48,22 @@
    "scan": 18,
    "type": "iO",
    "letters": "H",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 22,
+   "type": "iO",
+   "year": 1637,
+   "year_to": 1707,
+   "letters": "J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1673,
+   "year_to": 1693,
+   "letters": "K",
    "by": "gadamcz"
   },
   {
@@ -108,6 +138,14 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
   }
  ]
 }

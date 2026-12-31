@@ -16,12 +16,43 @@
    "year": 1859,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1844,
+   "year_to": 1845,
+   "months": "I–VII",
+   "page": "398–399",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1845,
+   "year_to": 1847,
+   "months": "VII–II",
+   "page": "400–401",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1853,
+   "year_to": 1854,
+   "months": "III–XI",
+   "page": "408–409",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

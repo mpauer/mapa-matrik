@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4878",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4878",
+ "signature": "5076",
+ "parish": "Zádveřice (evang. h. v.)",
+ "records": {
+  "O": "1858–1868"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "O",
+   "year": 1858,
+   "months": "I",
+   "page": "1",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1858,
+   "months": "II",
+   "page": "2",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1858,
+   "months": "IV–V",
+   "page": "3",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1858,
+   "months": "V",
+   "page": "4",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1858,
+   "months": "VI",
+   "page": "5",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1858,
+   "months": "VII",
+   "page": "6",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1858,
+   "months": "IX–X",
+   "page": "8",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1859,
+   "months": "II",
+   "page": "9",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1859,
+   "months": "II",
+   "page": "10",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1859,
+   "months": "II",
+   "page": "11",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1859,
+   "months": "II",
+   "page": "12",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1859,
+   "months": "III–V",
+   "page": "14",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

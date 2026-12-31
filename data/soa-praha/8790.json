@@ -1524,7 +1524,7 @@
    "scan": 449,
    "type": "N",
    "year": 1712,
-   "months": "II",
+   "months": "I–II",
    "by": "pe-pan"
   },
   {
@@ -1609,6 +1609,13 @@
    "type": "N",
    "year": 1713,
    "months": "X–XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 464,
+   "type": "N",
+   "year": 1713,
+   "months": "XI–XII",
    "by": "pe-pan"
   },
   {

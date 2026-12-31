@@ -13,6 +13,11 @@
  },
  "points": [
   {
+   "scan": 2,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
    "scan": 4,
    "type": "N",
    "year": 1782,
@@ -76,6 +81,22 @@
    "year": 1784,
    "months": "IX–XII",
    "page": "18–19",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1785,
+   "months": "I–V",
+   "page": "20–21",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1785,
+   "months": "V–VIII",
+   "page": "22–23",
    "by": "gadamcz"
   },
   {
@@ -370,10 +391,84 @@
    "by": "gadamcz"
   },
   {
+   "scan": 117,
+   "type": "N",
+   "year": 1850,
+   "year_to": 1851,
+   "months": "IX–II",
+   "page": "227–228",
+   "place": "Jasenná",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1856,
+   "months": "VIII–XI",
+   "page": "249–250",
+   "place": "Jasenná",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 130,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
    "scan": 131,
    "type": "O",
    "year": 1782,
    "by": "FiikCz"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1783,
+   "months": "II–XI",
+   "page": "3–4",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1785,
+   "page": "5–6",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 134,
+   "type": "O",
+   "year": 1785,
+   "months": "II–XI",
+   "page": "7–8",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 135,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "I–I",
+   "page": "9–10",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "I–I",
+   "page": "11–12",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 137,
+   "type": "O",
+   "year": 1788,
+   "months": "I–XI",
+   "page": "13–14",
+   "by": "gadamcz"
   },
   {
    "scan": 138,
@@ -402,6 +497,14 @@
    "year": 1792,
    "year_to": 1793,
    "by": "FiikCz"
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1795,
+   "page": "25–26",
+   "by": "gadamcz"
   },
   {
    "scan": 146,
@@ -433,6 +536,96 @@
    "type": "O",
    "year": 1844,
    "year_to": 1845,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "XII–III",
+   "page": "19–20",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1788,
+   "months": "III–VIII",
+   "page": "21–22",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1789,
+   "page": "25–26",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 183,
+   "type": "Z",
+   "year": 1789,
+   "months": "VII–XII",
+   "page": "27–28",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 184,
+   "type": "Z",
+   "year": 1790,
+   "months": "I–VII",
+   "page": "29–30",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 185,
+   "type": "Z",
+   "year": 1790,
+   "months": "VII–X",
+   "page": "31–32",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 186,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "XI–I",
+   "page": "33–34",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 188,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792,
+   "months": "VIII–V",
+   "page": "37–38",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1792,
+   "months": "V–XII",
+   "page": "39–40",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1793,
+   "page": "41–42",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1793,
+   "year_to": 1794,
+   "months": "VI–III",
+   "page": "43–44",
    "by": "gadamcz"
   },
   {
@@ -531,6 +724,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "396",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/396",
+ "signature": "8654",
+ "parish": "Rusava (evang. a. v.)",
+ "records": {
+  "O": "1838–1929"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1870,
+   "year_to": 1872,
+   "months": "XI–II",
+   "page": "27",
+   "place": "Rusava",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

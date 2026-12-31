@@ -1,0 +1,247 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-62",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-62",
+ "signature": "Domažlice 62",
+ "parish": "Domažlice",
+ "records": {
+  "iZ": "1678–1770"
+ },
+ "points": [
+  {
+   "scan": 8,
+   "type": "iZ",
+   "year": 1691,
+   "year_to": 1700,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 13,
+   "type": "iZ",
+   "year": 1731,
+   "year_to": 1741,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 14,
+   "type": "iZ",
+   "year": 1741,
+   "year_to": 1748,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 15,
+   "type": "iZ",
+   "year": 1748,
+   "year_to": 1754,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 16,
+   "type": "iZ",
+   "year": 1755,
+   "year_to": 1761,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 17,
+   "type": "iZ",
+   "year": 1761,
+   "year_to": 1766,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 18,
+   "type": "iZ",
+   "year": 1766,
+   "year_to": 1770,
+   "letters": "B",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 83,
+   "type": "iZ",
+   "year": 1678,
+   "year_to": 1686,
+   "letters": "J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 88,
+   "type": "iZ",
+   "year": 1740,
+   "year_to": 1752,
+   "letters": "J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 89,
+   "type": "iZ",
+   "year": 1752,
+   "year_to": 1766,
+   "letters": "J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 90,
+   "type": "iZ",
+   "year": 1766,
+   "year_to": 1770,
+   "letters": "J",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 94,
+   "type": "iZ",
+   "year": 1686,
+   "year_to": 1689,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 95,
+   "type": "iZ",
+   "year": 1689,
+   "year_to": 1691,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 97,
+   "type": "iZ",
+   "year": 1694,
+   "year_to": 1696,
+   "letters": "K",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 205,
+   "type": "iZ",
+   "year": 1768,
+   "year_to": 1770,
+   "letters": "P",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 220,
+   "type": "iZ",
+   "year": 1695,
+   "year_to": 1703,
+   "letters": "S",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 268,
+   "type": "iZ",
+   "year": 1682,
+   "year_to": 1687,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 280,
+   "type": "iZ",
+   "year": 1734,
+   "year_to": 1738,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 281,
+   "type": "iZ",
+   "year": 1738,
+   "year_to": 1741,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 282,
+   "type": "iZ",
+   "year": 1741,
+   "year_to": 1744,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 283,
+   "type": "iZ",
+   "year": 1744,
+   "year_to": 1747,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 284,
+   "type": "iZ",
+   "year": 1747,
+   "year_to": 1750,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 285,
+   "type": "iZ",
+   "year": 1750,
+   "year_to": 1753,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 286,
+   "type": "iZ",
+   "year": 1753,
+   "year_to": 1756,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 287,
+   "type": "iZ",
+   "year": 1756,
+   "year_to": 1761,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 288,
+   "type": "iZ",
+   "year": 1761,
+   "year_to": 1764,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 289,
+   "type": "iZ",
+   "year": 1764,
+   "year_to": 1766,
+   "letters": "V–W",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 290,
+   "type": "iZ",
+   "year": 1766,
+   "year_to": 1769,
+   "letters": "V–W",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
+  }
+ ],
+ "notes": [
+  "Roky v records jen podle přečtených snímků; rejstřík může být širší."
+ ]
+}

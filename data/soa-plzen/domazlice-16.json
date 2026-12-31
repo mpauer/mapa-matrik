@@ -42,6 +42,25 @@
    "by": "gadamcz"
   },
   {
+   "scan": 8,
+   "type": "O",
+   "year": 1799,
+   "year_to": 1800,
+   "months": "I–XI",
+   "page": "10–11",
+   "place": "Pasečnice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "II–XI",
+   "page": "12–13",
+   "by": "gadamcz"
+  },
+  {
    "scan": 10,
    "type": "N",
    "year": 1784,
@@ -110,9 +129,27 @@
    "by": "gadamcz"
   },
   {
+   "scan": 38,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "XII–IV",
+   "page": "56–57",
+   "by": "gadamcz"
+  },
+  {
    "scan": 39,
    "type": "N",
    "year": 1801,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "XI–III",
+   "page": "60–61",
    "by": "gadamcz"
   },
   {
@@ -126,6 +163,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

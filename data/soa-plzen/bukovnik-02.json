@@ -476,6 +476,79 @@
    "page": "fol. 93v–94",
    "place": "Soběšice",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1672,
+   "year_to": 1673,
+   "months": "X–IV",
+   "page": "fol. 96",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1673,
+   "months": "I–IV",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1686,
+   "year_to": 1687,
+   "months": "III–I",
+   "page": "fol. 97v–98",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1687,
+   "year_to": 1688,
+   "months": "III–XII",
+   "page": "fol. 98v–99",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1689,
+   "year_to": 1690,
+   "months": "VIII–III",
+   "page": "fol. 99v–100",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1663,
+   "year_to": 1665,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1665,
+   "year_to": 1667,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1667,
+   "year_to": 1672,
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1673,
+   "year_to": 1675,
+   "months": "IV–II",
+   "page": "fol. 103v–104",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -490,6 +563,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

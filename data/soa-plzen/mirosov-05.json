@@ -1846,6 +1846,60 @@
    "by": "ochaloup"
   },
   {
+   "scan": 150,
+   "type": "O",
+   "year": 1789,
+   "year_to": 1795,
+   "months": "II–VIII",
+   "page": "42",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1785,
+   "year_to": 1789,
+   "months": "II–X",
+   "page": "47",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1795,
+   "months": "V–X",
+   "page": "51",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1795,
+   "months": "XI–II",
+   "page": "52",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1790,
+   "months": "VII–V",
+   "page": "57",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 155,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1795,
+   "months": "V–II",
+   "page": "61",
+   "by": "gadamcz"
+  },
+  {
    "scan": 156,
    "type": "iO",
    "letters": "A–B",
@@ -1918,6 +1972,10 @@
   {
    "by": "ochaloup",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ],
  "district": "Rokycany",

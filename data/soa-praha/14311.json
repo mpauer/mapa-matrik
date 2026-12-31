@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14311",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14311",
+ "signature": "Starý Rožmitál 45",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "Z": "1908–1932"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1912,
+   "months": "VIII–X",
+   "page": "24",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1912,
+   "year_to": 1913,
+   "months": "X–II",
+   "page": "25",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1921,
+   "months": "VIII–X",
+   "page": "74",
+   "place": "Rožmitál pod Třemšínem",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

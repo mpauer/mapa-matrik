@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "15906",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15906",
+ "signature": "Obděnice 24",
+ "parish": "Obděnice",
+ "records": {
+  "O": "1903–1949"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1903,
+   "months": "I–X",
+   "page": "1",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1903,
+   "months": "X–XI",
+   "page": "2",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

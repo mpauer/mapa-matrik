@@ -818,6 +818,13 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 450,
+   "type": "O",
+   "year": 1720,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 469,
    "type": "Z",
    "year": 1687,
@@ -1240,6 +1247,14 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 540,
+   "type": "Z",
+   "year": 1713,
+   "months": "V–X",
+   "page": "73–74",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 541,
    "type": "Z",
    "year": 1713,
@@ -1262,6 +1277,14 @@
    "year": 1714,
    "months": "III–VII",
    "page": "76–77",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 544,
+   "type": "Z",
+   "year": 1714,
+   "months": "VII–XI",
+   "page": "77–78",
    "by": "HonzinaThor"
   },
   {
@@ -1290,11 +1313,43 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 548,
+   "type": "Z",
+   "year": 1715,
+   "months": "IV–VIII",
+   "page": "81–82",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 549,
    "type": "Z",
    "year": 1715,
    "months": "VIII",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 551,
+   "type": "Z",
+   "year": 1716,
+   "months": "II–III",
+   "page": "84–85",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 552,
+   "type": "Z",
+   "year": 1716,
+   "months": "III–V",
+   "page": "85–86",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 553,
+   "type": "Z",
+   "year": 1716,
+   "months": "V–IX",
+   "page": "86–87",
+   "by": "HonzinaThor"
   },
   {
    "scan": 554,
@@ -1303,6 +1358,14 @@
    "year_to": 1717,
    "months": "IX–I",
    "page": "87–88",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 555,
+   "type": "Z",
+   "year": 1717,
+   "months": "I–III",
+   "page": "88–89",
    "by": "HonzinaThor"
   },
   {
@@ -1387,6 +1450,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

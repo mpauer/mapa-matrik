@@ -1,0 +1,143 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "bukovnik-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/bukovnik-01",
+ "signature": "Bukovník 01",
+ "parish": "Bukovník",
+ "records": {
+  "N": "1645–1679"
+ },
+ "places": [
+  "Bílenice",
+  "Bukovník",
+  "Damíč",
+  "Dražovice",
+  "Mačice",
+  "Soběšice"
+ ],
+ "place_codes": {
+  "Bílenice": 4189,
+  "Bukovník": 16136,
+  "Damíč": 24651,
+  "Dražovice": 32336,
+  "Mačice": 16144,
+  "Soběšice": 151904
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1672,
+   "year_to": 1676,
+   "months": "V–II",
+   "page": "fol. 3v–4",
+   "place": "Bílenice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1671,
+   "year_to": 1677,
+   "months": "III–VII",
+   "page": "fol. 5v",
+   "place": "Dražovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1652,
+   "year_to": 1653,
+   "page": "fol. 15",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1653,
+   "year_to": 1655,
+   "months": "VII–IV",
+   "page": "fol. 15v–16",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1655,
+   "year_to": 1656,
+   "months": "IV–VIII",
+   "page": "fol. 16v–17",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1657,
+   "year_to": 1659,
+   "months": "VII–VI",
+   "page": "fol. 17v–18",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1661,
+   "months": "VI–I",
+   "page": "fol. 18v–19",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1664,
+   "year_to": 1666,
+   "months": "X–II",
+   "page": "fol. 21v–22",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1666,
+   "year_to": 1668,
+   "months": "II–I",
+   "page": "fol. 22v–23",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1668,
+   "year_to": 1671,
+   "page": "fol. 25",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1670,
+   "year_to": 1671,
+   "months": "VII–I",
+   "place": "Soběšice",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  }
+ ]
+}

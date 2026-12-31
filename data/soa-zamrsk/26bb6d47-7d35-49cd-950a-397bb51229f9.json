@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "26bb6d47-7d35-49cd-950a-397bb51229f9",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/26bb6d47-7d35-49cd-950a-397bb51229f9",
+ "signature": "5288",
+ "parish": "Všeň",
+ "records": {
+  "N": "1798–1818"
+ },
+ "scans": 209,
+ "points": [
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1817,
+   "months": "V–X",
+   "page": "285–286",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1798,
+   "year_to": 1800,
+   "months": "VIII–II",
+   "page": "307–308",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "IX–X",
+   "page": "309–310",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "XI–IX",
+   "page": "311–312",
+   "place": "Všeň",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1802,
+   "year_to": 1803,
+   "months": "XI–XII",
+   "page": "313–314",
+   "place": "Všeň",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1803,
+   "year_to": 1804,
+   "months": "XII–VII",
+   "page": "315–316",
+   "place": "Všeň",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1812,
+   "months": "X–IV",
+   "page": "339–340",
+   "place": "Všeň",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1800,
+   "year_to": 1801,
+   "months": "VIII–VIII",
+   "page": "393–394",
+   "place": "Žďár",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1809,
+   "year_to": 1810,
+   "months": "IX–III",
+   "page": "423–424",
+   "place": "Žďár",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1818,
+   "months": "II–VII",
+   "page": "453–454",
+   "place": "Žďár",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

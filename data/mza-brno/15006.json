@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "15006",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15006",
+ "signature": "5058",
+ "parish": "Jasenná (evang. a. v.)",
+ "records": {
+  "O": "1902–1949",
+  "iO": "1902–1949"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

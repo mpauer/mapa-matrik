@@ -12,6 +12,22 @@
  "scans": 141,
  "points": [
   {
+   "scan": 9,
+   "type": "N",
+   "year": 1744,
+   "months": "II–III",
+   "page": "8–9",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1751,
+   "months": "II–VI",
+   "page": "54–55",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 46,
    "type": "N",
    "year": 1756,
@@ -70,6 +86,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

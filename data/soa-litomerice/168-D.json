@@ -1,0 +1,109 @@
+{
+ "schema": 1,
+ "archive": "soa-litomerice",
+ "portal": "digi-soalitomerice",
+ "portal_id": "168-D",
+ "url": "https://digi.soalitomerice.cz/digitalnibadatelna/permalink/09ddd7cea03b9b8d:-1b1ffbd2:1261cfe24ad:-7e0a",
+ "signature": "168/D",
+ "parish": "Trmice",
+ "district": "Ústí nad Labem",
+ "places": [
+  "Trmice"
+ ],
+ "records": {
+  "iO": "1858–1940"
+ },
+ "scans": 162,
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 111,
+   "type": "iO",
+   "year": 1899,
+   "year_to": 1901,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 112,
+   "type": "iO",
+   "year": 1901,
+   "year_to": 1904,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 113,
+   "type": "iO",
+   "year": 1904,
+   "year_to": 1908,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 114,
+   "type": "iO",
+   "year": 1908,
+   "year_to": 1911,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 115,
+   "type": "iO",
+   "year": 1911,
+   "year_to": 1914,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 116,
+   "type": "iO",
+   "year": 1914,
+   "year_to": 1917,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 117,
+   "type": "iO",
+   "year": 1917,
+   "year_to": 1920,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 118,
+   "type": "iO",
+   "year": 1920,
+   "year_to": 1923,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 119,
+   "type": "iO",
+   "year": 1923,
+   "year_to": 1927,
+   "letters": "S",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 120,
+   "type": "iO",
+   "year": 1927,
+   "year_to": 1931,
+   "letters": "S",
+   "by": "bergermarcel"
+  }
+ ],
+ "notes": [
+  "Rejstřík oddaných podle ženichů, uvnitř písmene po letech; u každého sňatku datum, číslo knihy a strana."
+ ],
+ "sources": [
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-31"
+  }
+ ]
+}

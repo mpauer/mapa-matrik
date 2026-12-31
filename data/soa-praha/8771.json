@@ -11,6 +11,24 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1902,
+   "months": "I",
+   "page": "fol. 5",
+   "place": "Mladá Boleslav",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1902,
+   "months": "IV",
+   "page": "fol. 11",
+   "place": "Mladá Boleslav",
+   "by": "gadamcz"
+  },
+  {
    "scan": 220,
    "type": "iO",
    "letters": "Š",
@@ -27,6 +45,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

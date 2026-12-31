@@ -85,6 +85,14 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 80,
+   "type": "Z",
+   "year": 1772,
+   "months": "I",
+   "page": "155–156",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 84,
    "type": "Z",
    "year": 1772,
@@ -98,6 +106,15 @@
    "year_to": 1774,
    "months": "VIII–I",
    "page": "185–186",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1774,
+   "year_to": 1775,
+   "months": "X–II",
+   "page": "191–192",
    "by": "HonzinaThor"
   },
   {
@@ -142,6 +159,22 @@
    "year": 1781,
    "months": "IV–V",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1784,
+   "months": "VII–IX",
+   "page": "271–272",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1784,
+   "months": "IX–XI",
+   "page": "273–274",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -156,6 +189,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ],
  "notes": [

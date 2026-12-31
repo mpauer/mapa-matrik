@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5951",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5951",
+ "signature": "9546",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "O": "1876–1889"
+ },
+ "points": [
+  {
+   "scan": 261,
+   "type": "O",
+   "year": 1884,
+   "months": "II",
+   "page": "fol. 259",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

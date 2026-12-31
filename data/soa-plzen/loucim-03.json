@@ -1,0 +1,188 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "loucim-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/loucim-03",
+ "signature": "Loučim 03",
+ "parish": "Loučim",
+ "records": {
+  "N": "1735–1739",
+  "O": "1735–1739",
+  "Z": "1735–1739"
+ },
+ "scans": 156,
+ "places": [
+  "Běhařov",
+  "Buková",
+  "Dlažov",
+  "Dubová Lhota",
+  "Chodská Lhota",
+  "Libkov",
+  "Loučim",
+  "Miletice",
+  "Nevděk",
+  "Pocinovice",
+  "Smržovice",
+  "Úborsko"
+ ],
+ "place_codes": {
+  "Buková": 15784,
+  "Chodská Lhota": 52256,
+  "Libkov": 82937,
+  "Loučim": 86975,
+  "Smržovice": 151297
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1735,
+   "months": "II",
+   "page": "1",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1735,
+   "months": "II–III",
+   "page": "2–3",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1735,
+   "months": "III",
+   "page": "4–5",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1735,
+   "months": "III",
+   "page": "6–7",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1735,
+   "months": "III",
+   "page": "8–9",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1735,
+   "months": "III–IV",
+   "page": "10–11",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1735,
+   "months": "IV",
+   "page": "12–13",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1735,
+   "months": "IV",
+   "page": "14–15",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1735,
+   "months": "IV–V",
+   "page": "16–17",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1735,
+   "months": "V–VI",
+   "page": "18–19",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1735,
+   "months": "VI",
+   "page": "20–21",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1735,
+   "months": "VII–VIII",
+   "page": "22–23",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1735,
+   "months": "VIII",
+   "page": "24–25",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1735,
+   "months": "VIII–IX",
+   "page": "26–27",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1735,
+   "months": "IX–X",
+   "page": "28–29",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1735,
+   "months": "X",
+   "page": "30–31",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1735,
+   "months": "XI",
+   "page": "32–33",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1735,
+   "months": "XII",
+   "page": "34–35",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  }
+ ]
+}

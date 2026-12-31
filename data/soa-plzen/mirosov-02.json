@@ -64,6 +64,11 @@
  ],
  "points": [
   {
+   "scan": 2,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
    "scan": 3,
    "type": "N",
    "year": 1718,
@@ -2293,6 +2298,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

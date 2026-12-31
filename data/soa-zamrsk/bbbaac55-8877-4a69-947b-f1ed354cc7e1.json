@@ -80,6 +80,14 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 127,
+   "type": "Z",
+   "year": 1727,
+   "months": "III–VIII",
+   "page": "123",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 171,
    "type": "Z",
    "year": 1745,
@@ -105,6 +113,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

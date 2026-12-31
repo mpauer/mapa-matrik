@@ -1,0 +1,137 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "janovice-nad-uhlavou-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/janovice-nad-uhlavou-03",
+ "signature": "Janovice nad Úhlavou 03",
+ "parish": "Janovice nad Úhlavou",
+ "records": {
+  "N": "1781–1794"
+ },
+ "scans": 94,
+ "places": [
+  "Dolní Lhota",
+  "Dubová Lhota",
+  "Hvízdalka",
+  "Janovice",
+  "Klenová",
+  "Ondřejovice",
+  "Petrovice nad Úhlavou",
+  "Plešiny",
+  "Rohozno",
+  "Soustov",
+  "Spůle",
+  "Veselí"
+ ],
+ "place_codes": {
+  "Dolní Lhota": 29483,
+  "Dubová Lhota": 1406,
+  "Hvízdalka": 57126,
+  "Janovice": 26549,
+  "Klenová": 172294,
+  "Ondřejovice": 57142,
+  "Petrovice nad Úhlavou": 17094,
+  "Plešiny": 57151,
+  "Rohozno": 57169,
+  "Soustov": 26361,
+  "Spůle": 57177,
+  "Veselí": 57185
+ },
+ "points": [
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1784,
+   "months": "VI–VII",
+   "page": "26–27",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1785,
+   "months": "VI–XI",
+   "page": "40–41",
+   "place": "Janovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "XI–IV",
+   "page": "42–43",
+   "place": "Janovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1786,
+   "months": "IV–IX",
+   "page": "44–45",
+   "place": "Janovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1786,
+   "months": "X–XII",
+   "page": "46–47",
+   "place": "Janovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "XI–II",
+   "page": "52–53",
+   "place": "Janovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1788,
+   "months": "II–IX",
+   "page": "54–55",
+   "place": "Janovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "X–II",
+   "page": "66–67",
+   "place": "Janovice",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "II–VIII",
+   "page": "166–167",
+   "place": "Dolní Lhota",
+   "by": "HonzinaThor"
+  }
+ ],
+ "sources": [
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ]
+}

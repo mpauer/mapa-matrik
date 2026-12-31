@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6198",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6198",
+ "signature": "N Biskupice 1735–1802, kniha č. 10051",
+ "parish": "Biskupice",
+ "records": {
+  "N": "1735–1802"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1768
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1785
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1788
+  },
+  {
+   "scan": 244,
+   "type": "N",
+   "year": 1790
+  }
+ ],
+ "sources": [
+  {
+   "by": "michal-source",
+   "date": "2026-12-30"
+  }
+ ]
+}

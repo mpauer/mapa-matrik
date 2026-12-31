@@ -100,6 +100,14 @@
    "by": "gadamcz"
   },
   {
+   "scan": 67,
+   "type": "N",
+   "year": 1798,
+   "months": "I–X",
+   "page": "32–33",
+   "by": "gadamcz"
+  },
+  {
    "scan": 111,
    "type": "Z",
    "year": 1801,
@@ -130,6 +138,10 @@
   {
    "by": "xerus",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ],
  "district": "Prostějov",

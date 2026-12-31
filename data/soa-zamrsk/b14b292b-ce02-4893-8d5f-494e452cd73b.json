@@ -12,6 +12,61 @@
  "scans": 231,
  "points": [
   {
+   "scan": 26,
+   "type": "N",
+   "year": 1842,
+   "year_to": 1843,
+   "months": "XI–I",
+   "page": "46–47",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1843,
+   "months": "VI–XI",
+   "page": "50–51",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1844,
+   "months": "IX–XII",
+   "page": "56–57",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1845,
+   "months": "III–V",
+   "page": "58–59",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1845,
+   "months": "V–VIII",
+   "page": "60–61",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1847,
+   "months": "IV–V",
+   "page": "74–75",
+   "place": "Libošovice",
+   "by": "gadamcz"
+  },
+  {
    "scan": 55,
    "type": "N",
    "year": 1851,
@@ -24,12 +79,73 @@
    "year": 1843,
    "months": "IX",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1847,
+   "months": "IV–VIII",
+   "page": "154–155",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1850,
+   "months": "II–X",
+   "page": "236–237",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1846,
+   "months": "X–XII",
+   "page": "306–307",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1841,
+   "months": "IV–VIII",
+   "page": "368–369",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1842,
+   "months": "III–XII",
+   "page": "418–419",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1844,
+   "months": "III–IX",
+   "page": "422–423",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1847,
+   "year_to": 1848,
+   "months": "VI–X",
+   "page": "428–429",
+   "by": "gadamcz"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

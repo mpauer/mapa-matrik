@@ -8,10 +8,17 @@
  "parish": "Sobotka",
  "records": {
   "N": "1733–1757",
-  "Z": "1746–1753"
+  "Z": "1733–1753"
  },
  "scans": 438,
  "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1733,
+   "months": "I",
+   "by": "gadamcz"
+  },
   {
    "scan": 5,
    "type": "N",
@@ -31,6 +38,13 @@
    "type": "N",
    "year": 1733,
    "months": "III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1733,
+   "months": "III–IV",
    "by": "gadamcz"
   },
   {
@@ -94,6 +108,13 @@
    "type": "N",
    "year": 1733,
    "months": "XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1733,
+   "year_to": 1734,
    "by": "gadamcz"
   },
   {
@@ -180,6 +201,20 @@
    "by": "gadamcz"
   },
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1734,
+   "months": "IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1734,
+   "months": "IX–X",
+   "by": "gadamcz"
+  },
+  {
    "scan": 32,
    "type": "N",
    "year": 1734,
@@ -233,6 +268,12 @@
    "type": "N",
    "year": 1735,
    "months": "II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1735,
    "by": "gadamcz"
   },
   {
@@ -2119,6 +2160,131 @@
    "by": "gadamcz"
   },
   {
+   "scan": 320,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "XII–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 328,
+   "type": "Z",
+   "year": 1735,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1735,
+   "months": "IX–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 330,
+   "type": "Z",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "XII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1736,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1736,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 333,
+   "type": "Z",
+   "year": 1736,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 334,
+   "type": "Z",
+   "year": 1736,
+   "months": "VI–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 335,
+   "type": "Z",
+   "year": 1736,
+   "months": "IX–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 336,
+   "type": "Z",
+   "year": 1736,
+   "months": "XI–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 337,
+   "type": "Z",
+   "year": 1737,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 338,
+   "type": "Z",
+   "year": 1737,
+   "months": "II–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 339,
+   "type": "Z",
+   "year": 1737,
+   "months": "III–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1737,
+   "months": "IV–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 341,
+   "type": "Z",
+   "year": 1737,
+   "months": "VII–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 342,
+   "type": "Z",
+   "year": 1737,
+   "months": "IX–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 343,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "XII–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 344,
+   "type": "Z",
+   "year": 1738,
+   "months": "II–III",
+   "by": "gadamcz"
+  },
+  {
    "scan": 381,
    "type": "Z",
    "year": 1746,
@@ -2167,6 +2333,10 @@
   {
    "by": "schranka",
    "date": "2026-12-27"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
   }
  ]
 }

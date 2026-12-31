@@ -265,6 +265,19 @@
    "by": "pe-pan"
   },
   {
+   "scan": 46,
+   "type": "N",
+   "year": 1754,
+   "months": "VIII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1755,
+   "by": "divisvac"
+  },
+  {
    "scan": 59,
    "type": "N",
    "year": 1757,
@@ -298,6 +311,13 @@
    "year": 1763,
    "months": "IX",
    "by": "pe-pan"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1763,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 100,
@@ -426,6 +446,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 131,
+   "type": "O",
+   "year": 1759,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
    "scan": 133,
    "type": "O",
    "year": 1760,
@@ -438,6 +465,13 @@
    "year": 1761,
    "months": "I",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 139,
+   "type": "O",
+   "year": 1763,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 141,
@@ -603,6 +637,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-25"
+  },
+  {
+   "by": "divisvac",
+   "date": "2026-12-28"
   }
  ]
 }

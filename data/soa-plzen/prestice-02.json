@@ -78,6 +78,13 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 44,
+   "type": "N",
+   "year": 1727,
+   "page": "82–83",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 46,
    "type": "N",
    "year": 1727,
@@ -99,6 +106,14 @@
    "year": 1728,
    "months": "X–XI",
    "page": "104–105",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1729,
+   "months": "V–VII",
+   "page": "112–113",
    "by": "HonzinaThor"
   },
   {
@@ -138,11 +153,50 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 88,
+   "type": "N",
+   "year": 1733,
+   "months": "VII–IX",
+   "page": "170–171",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1734,
+   "months": "II–IV",
+   "page": "178–179",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1737,
+   "months": "III–V",
+   "page": "224–225",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1738,
+   "months": "III–IV",
+   "page": "236–237",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 143,
    "type": "N",
    "year": 1741,
    "months": "IV",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1741,
+   "months": "VII–IX",
+   "by": "HonzinaThor"
   },
   {
    "scan": 148,
@@ -256,6 +310,148 @@
    "type": "Z",
    "year": 1755,
    "months": "VIII–XI",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 281,
+   "type": "O",
+   "year": 1722,
+   "months": "II–VI",
+   "page": "471",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 282,
+   "type": "O",
+   "year": 1722,
+   "months": "VI–XI",
+   "page": "472–473",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 283,
+   "type": "O",
+   "year": 1722,
+   "year_to": 1723,
+   "months": "XI–IV",
+   "page": "474–475",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 284,
+   "type": "O",
+   "year": 1723,
+   "months": "IV–IX",
+   "page": "476–477",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1723,
+   "months": "IX–XI",
+   "page": "478–479",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 286,
+   "type": "O",
+   "year": 1723,
+   "months": "XI",
+   "page": "480–481",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "year": 1723,
+   "year_to": 1724,
+   "months": "XI–II",
+   "page": "482–483",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1724,
+   "months": "II–X",
+   "page": "484–485",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 289,
+   "type": "O",
+   "year": 1724,
+   "months": "XI",
+   "page": "486–487",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 290,
+   "type": "O",
+   "year": 1724,
+   "year_to": 1725,
+   "months": "XI–V",
+   "page": "488–489",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 291,
+   "type": "O",
+   "year": 1725,
+   "months": "V–X",
+   "page": "490–491",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 292,
+   "type": "O",
+   "year": 1725,
+   "months": "X–XI",
+   "page": "492–493",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 293,
+   "type": "O",
+   "year": 1725,
+   "year_to": 1726,
+   "months": "XI–II",
+   "page": "494–495",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 294,
+   "type": "O",
+   "year": 1726,
+   "months": "II–X",
+   "page": "496–497",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 295,
+   "type": "O",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "X–IX",
+   "page": "498–499",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 298,
+   "type": "O",
+   "year": 1728,
+   "months": "X–XI",
+   "page": "504–505",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 299,
+   "type": "O",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "XI–V",
+   "page": "506–507",
    "by": "HonzinaThor"
   },
   {
@@ -420,6 +616,14 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 365,
+   "type": "O",
+   "year": 1755,
+   "months": "XI",
+   "page": "669–670",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 370,
    "type": "N",
    "year": 1755,
@@ -487,11 +691,25 @@
    "by": "BorgDogCZ"
   },
   {
+   "scan": 433,
+   "type": "Z",
+   "year": 1737,
+   "months": "III–VII",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 434,
    "type": "Z",
    "year": 1737,
    "months": "IX",
    "by": "BorgDogCZ"
+  },
+  {
+   "scan": 435,
+   "type": "Z",
+   "year": 1737,
+   "months": "X–XII",
+   "by": "HonzinaThor"
   },
   {
    "scan": 438,
@@ -553,6 +771,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

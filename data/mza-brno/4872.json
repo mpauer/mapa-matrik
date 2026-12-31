@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4872",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4872",
+ "signature": "5063",
+ "parish": "Zádveřice (evang. h. v.)",
+ "records": {
+  "N": "1812–1852"
+ },
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1812,
+   "months": "I–IV",
+   "page": "1",
+   "place": "Zádveřice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1844,
+   "months": "VI–VII",
+   "page": "117",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1845,
+   "months": "III–IV",
+   "page": "121",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1845,
+   "months": "IV–IX",
+   "page": "122",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1845,
+   "months": "IX–XII",
+   "page": "123",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1846,
+   "months": "VIII–X",
+   "page": "127",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4882",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4882",
+ "signature": "5082",
+ "parish": "Zádveřice (evang. h. v.)",
+ "records": {
+  "Z": "1853–1883"
+ },
+ "notes": [
+  "Roky v records zčásti jen podle přečtených snímků; kniha může být širší."
+ ],
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1853,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1883,
+   "months": "II–IV",
+   "page": "118–119",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1883,
+   "months": "IV–VII",
+   "page": "120–121",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

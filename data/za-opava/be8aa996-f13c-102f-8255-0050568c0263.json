@@ -39,6 +39,182 @@
  },
  "points": [
   {
+   "scan": 52,
+   "type": "N",
+   "year": 1876,
+   "months": "I–II",
+   "page": "52",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1876,
+   "months": "III–IV",
+   "page": "53",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1876,
+   "months": "IV–V",
+   "page": "54",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1876,
+   "months": "V–VI",
+   "page": "55",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1876,
+   "months": "VI–VII",
+   "page": "56",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1876,
+   "months": "VIII–XII",
+   "page": "57",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1876,
+   "months": "XII",
+   "page": "58",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1877,
+   "months": "I–II",
+   "page": "59",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1877,
+   "months": "II–III",
+   "page": "60",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1880,
+   "months": "IV",
+   "page": "86",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1880,
+   "months": "X–XII",
+   "page": "90",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1881,
+   "months": "III–V",
+   "page": "93",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1881,
+   "months": "XII",
+   "page": "97",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1882,
+   "months": "I",
+   "page": "98",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1882,
+   "months": "II–III",
+   "page": "99",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1882,
+   "months": "IV",
+   "page": "100",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1882,
+   "months": "V–VI",
+   "page": "101",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1882,
+   "months": "VI–VII",
+   "page": "102",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1882,
+   "months": "VII–VIII",
+   "page": "103",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1882,
+   "months": "IX–X",
+   "page": "104",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1882,
+   "months": "X–XII",
+   "page": "105",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1882,
+   "months": "XII",
+   "page": "106",
+   "by": "gadamcz"
+  },
+  {
    "scan": 165,
    "type": "N",
    "year": 1891,
@@ -66,6 +242,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

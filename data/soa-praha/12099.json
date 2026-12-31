@@ -19,6 +19,27 @@
    "by": "xrojar-byte"
   },
   {
+   "scan": 177,
+   "type": "N",
+   "year": 1756,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1758,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1760,
+   "months": "VI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 212,
    "type": "N",
    "year": 1760,
@@ -668,6 +689,26 @@
    "year": 1765,
    "months": "I–VII",
    "by": "gadamcz"
+  },
+  {
+   "scan": 323,
+   "type": "Z",
+   "year": 1762,
+   "months": "XII",
+   "by": "divisvac"
+  },
+  {
+   "scan": 396,
+   "type": "Z",
+   "year": 1748,
+   "months": "V",
+   "by": "divisvac"
+  },
+  {
+   "scan": 425,
+   "type": "Z",
+   "year": 1754,
+   "by": "divisvac"
   }
  ],
  "sources": [
@@ -681,6 +722,10 @@
   },
   {
    "by": "matriky-index",
+   "date": "2026-12-28"
+  },
+  {
+   "by": "divisvac",
    "date": "2026-12-28"
   }
  ]

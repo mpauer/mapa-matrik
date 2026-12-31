@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "9279",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/9279",
+ "signature": "8651",
+ "parish": "Rusava (evang. a. v.)",
+ "records": {
+  "N": "1844–1890"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

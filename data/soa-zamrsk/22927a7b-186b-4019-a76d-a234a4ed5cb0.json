@@ -25,6 +25,30 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 30,
+   "type": "O",
+   "year": 1759,
+   "months": "II–VII",
+   "page": "fol. 234v–235",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1763,
+   "months": "II–VII",
+   "page": "fol. 245v–246",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1767,
+   "months": "II–VII",
+   "page": "fol. 255v–256",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 55,
    "type": "O",
    "year": 1769,
@@ -65,6 +89,14 @@
    "year": 1777,
    "months": "XI",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1778,
+   "months": "II–XI",
+   "page": "fol. 281v–282",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -75,6 +107,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

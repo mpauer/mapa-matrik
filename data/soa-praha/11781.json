@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11781",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11781",
+ "signature": "Počepice 20",
+ "parish": "Počepice",
+ "records": {
+  "N": "1852–1868"
+ },
+ "points": [
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1855,
+   "months": "V–XI",
+   "page": "223–224",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1861,
+   "months": "VI–XII",
+   "page": "257–258",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

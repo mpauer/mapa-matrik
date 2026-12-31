@@ -11,6 +11,11 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
    "scan": 4,
    "type": "Z",
    "year": 1771,
@@ -529,6 +534,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -11,6 +11,16 @@
  },
  "points": [
   {
+   "scan": 42,
+   "type": "O",
+   "year": 1876,
+   "year_to": 1878,
+   "months": "XI–II",
+   "page": "82–83",
+   "place": "Stará Skřeneř",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 71,
    "type": "O",
    "year": 1808,
@@ -36,6 +46,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

@@ -11,6 +11,11 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "title",
+   "by": "gadamcz"
+  },
+  {
    "scan": 22,
    "type": "O",
    "year": 1842,
@@ -47,14 +52,14 @@
    "scan": 25,
    "type": "O",
    "year": 1858,
-   "place": "Ublo",
+   "months": "VIII",
    "by": "FiikCz"
   },
   {
    "scan": 25,
    "type": "O",
    "year": 1858,
-   "months": "VIII",
+   "place": "Ublo",
    "by": "FiikCz"
   },
   {
@@ -112,6 +117,81 @@
    "year_to": 1850,
    "place": "Prlov",
    "by": "gadamcz"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1815,
+   "year_to": 1820,
+   "months": "I–II",
+   "page": "6–7",
+   "place": "Vizovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1821,
+   "year_to": 1826,
+   "months": "VI–VII",
+   "page": "8–9",
+   "place": "Vizovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1826,
+   "year_to": 1833,
+   "months": "X–II",
+   "page": "10–11",
+   "place": "Vizovice",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1833,
+   "year_to": 1837,
+   "months": "II–VI",
+   "page": "12–13",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1837,
+   "year_to": 1840,
+   "months": "VI–VI",
+   "page": "14–15",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1842,
+   "year_to": 1843,
+   "months": "I–I",
+   "page": "16–17",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1843,
+   "year_to": 1844,
+   "months": "V–X",
+   "page": "18–19",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1844,
+   "year_to": 1848,
+   "months": "XI–II",
+   "page": "20–21",
+   "by": "gadamcz"
   }
  ],
  "sources": [
@@ -126,6 +206,10 @@
   {
    "by": "gadamcz",
    "date": "2026-12-25"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

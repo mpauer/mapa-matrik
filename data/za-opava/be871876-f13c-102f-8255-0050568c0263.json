@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be871876-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be871876-f13c-102f-8255-0050568c0263",
+ "signature": "NJ I 36",
+ "parish": "Nový Jičín",
+ "records": {
+  "Z": "1861–1896"
+ },
+ "points": [
+  {
+   "scan": 307,
+   "type": "Z",
+   "year": 1877,
+   "months": "XI–XII",
+   "page": "306",
+   "by": "bergermarcel"
+  }
+ ],
+ "sources": [
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2026-12-30"
+  }
+ ],
+ "places": [
+  "Nový Jičín"
+ ]
+}

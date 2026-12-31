@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "15059",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15059",
+ "signature": "5079",
+ "parish": "Zádveřice (evang. h. v.)",
+ "records": {
+  "O": "1927–1949"
+ },
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12466",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12466",
+ "signature": "Starý Rožmitál 44",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "O": "1911–1924"
+ },
+ "points": [
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1922,
+   "months": "IX",
+   "page": "248",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

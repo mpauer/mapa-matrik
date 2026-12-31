@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "12468",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12468",
+ "signature": "Starý Rožmitál 42",
+ "parish": "Starý Rožmitál",
+ "records": {
+  "O": "1896–1911"
+ },
+ "points": [
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1900,
+   "months": "X–XI",
+   "page": "88",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1900,
+   "months": "XI",
+   "page": "89",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1900,
+   "months": "XI",
+   "page": "90",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1900,
+   "months": "XI",
+   "page": "91",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1900,
+   "months": "XI",
+   "page": "92",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 95,
+   "type": "O",
+   "year": 1900,
+   "months": "XI",
+   "page": "93",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

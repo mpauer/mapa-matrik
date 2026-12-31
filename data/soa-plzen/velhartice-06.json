@@ -367,6 +367,128 @@
    "months": "VII–IX",
    "page": "103–104",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1719,
+   "months": "X–XI",
+   "page": "104–105",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1719,
+   "year_to": 1720,
+   "months": "XI–I",
+   "page": "105–106",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1720,
+   "months": "II–III",
+   "page": "106–107",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1720,
+   "months": "IV–VII",
+   "page": "107–108",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1720,
+   "months": "VII–X",
+   "page": "108–109",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1720,
+   "months": "X–XII",
+   "page": "109–110",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1721,
+   "months": "I–III",
+   "page": "110–111",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1721,
+   "months": "III–V",
+   "page": "111–112",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1721,
+   "months": "V–VII",
+   "page": "112–113",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1721,
+   "months": "VII–IX",
+   "page": "113–114",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1721,
+   "months": "IX–X",
+   "page": "114–115",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1721,
+   "year_to": 1722,
+   "months": "XI–I",
+   "page": "115–116",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1722,
+   "months": "III–V",
+   "page": "117–118",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1722,
+   "months": "VI–VIII",
+   "page": "118–119",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1722,
+   "months": "VIII–X",
+   "page": "119–120",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -377,6 +499,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

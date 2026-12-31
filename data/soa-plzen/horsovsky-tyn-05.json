@@ -31,6 +31,38 @@
  "scans": 154,
  "points": [
   {
+   "scan": 23,
+   "type": "N",
+   "year": 1722,
+   "year_to": 1724,
+   "months": "IV–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1725,
+   "year_to": 1726,
+   "months": "VIII–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "XI–VI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "VI–V",
+   "by": "gadamcz"
+  },
+  {
    "scan": 28,
    "type": "N",
    "year": 1728,
@@ -57,6 +89,13 @@
    "by": "gadamcz"
   },
   {
+   "scan": 30,
+   "type": "N",
+   "year": 1730,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 31,
    "type": "N",
    "year": 1730,
@@ -74,6 +113,13 @@
    "by": "gadamcz"
   },
   {
+   "scan": 32,
+   "type": "N",
+   "year": 1731,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 33,
    "type": "N",
    "year": 1731,
@@ -89,6 +135,13 @@
    "months": "XII–V",
    "page": "54–55",
    "by": "gadamcz"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1732,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 35,
@@ -282,6 +335,22 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 57,
+   "type": "N",
+   "year": 1699,
+   "year_to": 1701,
+   "months": "IX–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1701,
+   "year_to": 1703,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
    "scan": 76,
    "type": "N",
    "year": 1699,
@@ -402,6 +471,14 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 96,
+   "type": "N",
+   "year": 1718,
+   "year_to": 1735,
+   "months": "IX–II",
+   "by": "gadamcz"
+  },
+  {
    "scan": 101,
    "type": "O",
    "year": 1704,
@@ -461,6 +538,13 @@
    "months": "XI–XI",
    "page": "262–263",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1717,
+   "months": "XI",
+   "by": "matriky-index"
   },
   {
    "scan": 107,
@@ -533,6 +617,13 @@
    "months": "XI–XI",
    "page": "278–279",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1731,
+   "months": "VI",
+   "by": "matriky-index"
   },
   {
    "scan": 115,
@@ -668,6 +759,13 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 138,
+   "type": "Z",
+   "year": 1725,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
    "scan": 140,
    "type": "Z",
    "year": 1727,
@@ -764,6 +862,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

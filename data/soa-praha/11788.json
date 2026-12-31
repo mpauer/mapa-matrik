@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "11788",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11788",
+ "signature": "Počepice 27",
+ "parish": "Počepice",
+ "records": {
+  "iN": "1808–1861"
+ },
+ "points": [
+  {
+   "scan": 125,
+   "type": "iN",
+   "year": 1808,
+   "year_to": 1861,
+   "page": "280–281",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 126,
+   "type": "iN",
+   "year": 1812,
+   "year_to": 1838,
+   "page": "282–283",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 127,
+   "type": "iN",
+   "year": 1838,
+   "year_to": 1860,
+   "page": "284–285",
+   "letters": "Z",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 128,
+   "type": "iN",
+   "year": 1839,
+   "year_to": 1840,
+   "page": "286–287",
+   "letters": "Z",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

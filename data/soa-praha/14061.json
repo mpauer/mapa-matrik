@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "14061",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14061",
+ "signature": "Mladá Boleslav 84",
+ "parish": "Mladá Boleslav",
+ "records": {
+  "N": "1906–1910",
+  "iN": "1906–1910"
+ },
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1906,
+   "months": "XII",
+   "page": "fol. 46",
+   "place": "Mladá Boleslav",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1906,
+   "year_to": 1907,
+   "months": "XII–I",
+   "page": "fol. 47",
+   "place": "Mladá Boleslav",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1907,
+   "months": "I",
+   "page": "fol. 52",
+   "place": "Mladá Boleslav",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 410,
+   "type": "blank",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 411,
+   "type": "iN",
+   "year": 1906,
+   "year_to": 1908,
+   "page": "51",
+   "letters": "Z",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 412,
+   "type": "iN",
+   "year": 1908,
+   "year_to": 1910,
+   "page": "52",
+   "letters": "Z",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 414,
+   "type": "title",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

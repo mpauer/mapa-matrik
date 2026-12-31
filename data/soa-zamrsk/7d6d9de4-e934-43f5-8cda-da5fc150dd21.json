@@ -20,6 +20,30 @@
    "by": "matriky-index"
   },
   {
+   "scan": 22,
+   "type": "O",
+   "year": 1784,
+   "months": "XI",
+   "page": "fol. 18v–19",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1780,
+   "months": "VIII–IX",
+   "page": "fol. 24v–25",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1780,
+   "months": "IX–X",
+   "page": "fol. 25v–26",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 33,
    "type": "N",
    "year": 1781,
@@ -58,6 +82,15 @@
    "by": "RadekSourek"
   },
   {
+   "scan": 54,
+   "type": "N",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "XII–I",
+   "page": "fol. 49v–50",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 56,
    "type": "N",
    "year": 1784,
@@ -65,11 +98,52 @@
    "by": "matriky-index"
   },
   {
+   "scan": 65,
+   "type": "N",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "I–III",
+   "page": "fol. 61",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1780,
+   "months": "I",
+   "page": "fol. 65",
+   "by": "HonzinaThor"
+  },
+  {
    "scan": 78,
    "type": "Z",
    "year": 1782,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1784,
+   "months": "I–III",
+   "page": "fol. 79v–80",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1784,
+   "months": "VII–VIII",
+   "page": "fol. 83v–84",
+   "by": "HonzinaThor"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1784,
+   "months": "VIII–IX",
+   "page": "fol. 84v–85",
+   "by": "HonzinaThor"
   }
  ],
  "sources": [
@@ -80,6 +154,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "HonzinaThor",
+   "date": "2026-12-30"
   }
  ]
 }

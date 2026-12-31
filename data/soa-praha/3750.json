@@ -11,6 +11,15 @@
  },
  "points": [
   {
+   "scan": 205,
+   "type": "Z",
+   "year": 1856,
+   "year_to": 1857,
+   "months": "I–VII",
+   "page": "647–648",
+   "by": "gadamcz"
+  },
+  {
    "scan": 229,
    "type": "Z",
    "year": 1809,
@@ -40,6 +49,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
   }
  ]
 }

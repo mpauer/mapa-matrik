@@ -11,6 +11,24 @@
  },
  "points": [
   {
+   "scan": 13,
+   "type": "N",
+   "year": 1795,
+   "year_to": 1796,
+   "months": "IX–VI",
+   "page": "24–25",
+   "by": "bergermarcel"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1796,
+   "year_to": 1797,
+   "months": "VII–I",
+   "page": "26–27",
+   "by": "bergermarcel"
+  },
+  {
    "scan": 15,
    "type": "N",
    "year": 1797,
@@ -34,6 +52,21 @@
    "year": 1841,
    "page": "138–139",
    "by": "schranka"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1784,
+   "year_to": 1841,
+   "by": "matriky-index"
+  },
+  {
+   "scan": 73,
+   "type": "iN",
+   "year": 1784,
+   "year_to": 1841,
+   "letters": "D–G",
+   "by": "bergermarcel"
   }
  ],
  "sources": [
@@ -48,6 +81,14 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-30"
+  },
+  {
+   "by": "bergermarcel",
+   "date": "2026-12-31"
   }
  ],
  "places": [

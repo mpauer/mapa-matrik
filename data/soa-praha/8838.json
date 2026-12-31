@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8838",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8838",
+ "signature": "Mnichovo Hradiště 27",
+ "parish": "Mnichovo Hradiště",
+ "records": {
+  "N": "1804–1903",
+  "O": "1804–1903",
+  "Z": "1804–1903"
+ },
+ "points": [
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1867,
+   "year_to": 1879,
+   "months": "V–I",
+   "page": "15–16",
+   "place": "Podhora",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1879,
+   "year_to": 1881,
+   "months": "II–XI",
+   "page": "17–18",
+   "place": "Podhora",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1883,
+   "year_to": 1884,
+   "months": "II–II",
+   "page": "19–20",
+   "place": "Podhora",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

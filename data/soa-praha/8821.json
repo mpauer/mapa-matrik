@@ -1,0 +1,231 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "8821",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8821",
+ "signature": "Mnichovo Hradiště 10",
+ "parish": "Mnichovo Hradiště",
+ "records": {
+  "Z": "1705–1762"
+ },
+ "scans": 178,
+ "points": [
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1738,
+   "year_to": 1739,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1739,
+   "months": "II–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1739,
+   "months": "V–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "IX–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1740,
+   "months": "II–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1740,
+   "months": "V–VIII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1740,
+   "months": "VIII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "XI–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1741,
+   "months": "II–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1741,
+   "months": "VII–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1741,
+   "year_to": 1742,
+   "months": "XII–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1742,
+   "months": "II–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1742,
+   "months": "V–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1742,
+   "months": "VII–X",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1742,
+   "months": "X–XII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1743,
+   "months": "I–II",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1743,
+   "months": "II–III",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1743,
+   "months": "III–IV",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1743,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1743,
+   "months": "IV–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1743,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1743,
+   "months": "V–VII",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1743,
+   "months": "VII–XI",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1744,
+   "months": "I–V",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1744,
+   "months": "V–IX",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "IX–I",
+   "by": "gadamcz"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1745,
+   "year_to": 1746,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1746,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "by": "gadamcz"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1747,
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-31"
+  }
+ ]
+}

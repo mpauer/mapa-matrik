@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6000",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6000",
+ "signature": "9612",
+ "parish": "Prostějov – u sv. Kříže",
+ "records": {
+  "iO": "1863–1876"
+ },
+ "points": [
+  {
+   "scan": 21,
+   "type": "iO",
+   "letters": "S",
+   "by": "gadamcz"
+  }
+ ],
+ "sources": [
+  {
+   "by": "gadamcz",
+   "date": "2026-12-30"
+  }
+ ]
+}

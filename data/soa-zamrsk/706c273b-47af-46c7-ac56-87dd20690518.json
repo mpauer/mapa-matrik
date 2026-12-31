@@ -25,6 +25,20 @@
    "by": "bammalus"
   },
   {
+   "scan": 153,
+   "type": "N",
+   "year": 1761,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1761,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
    "scan": 235,
    "type": "N",
    "year": 1766,
@@ -60,6 +74,20 @@
    "by": "bammalus"
   },
   {
+   "scan": 248,
+   "type": "N",
+   "year": 1767,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1768,
+   "months": "III",
+   "by": "matriky-index"
+  },
+  {
    "scan": 254,
    "type": "N",
    "year": 1768,
@@ -78,6 +106,13 @@
    "type": "N",
    "year": 1771,
    "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 274,
+   "type": "N",
+   "year": 1771,
+   "months": "IV",
    "by": "matriky-index"
   },
   {
@@ -134,6 +169,13 @@
    "type": "N",
    "year": 1776,
    "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 369,
+   "type": "N",
+   "year": 1779,
+   "months": "IX",
    "by": "matriky-index"
   },
   {

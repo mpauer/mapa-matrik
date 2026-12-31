@@ -46,6 +46,13 @@
    "by": "matriky-index"
   },
   {
+   "scan": 27,
+   "type": "O",
+   "year": 1761,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 31,
    "type": "O",
    "year": 1762,
@@ -61,6 +68,13 @@
   },
   {
    "scan": 43,
+   "type": "O",
+   "year": 1764,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 44,
    "type": "O",
    "year": 1764,
    "months": "II",
@@ -92,6 +106,27 @@
    "type": "O",
    "year": 1768,
    "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1774,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1782,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1783,
+   "months": "II",
    "by": "matriky-index"
   }
  ],

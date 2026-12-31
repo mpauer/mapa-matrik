@@ -13,10 +13,38 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1680,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1680,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
    "scan": 44,
    "type": "N",
    "year": 1687,
    "months": "III",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1690,
+   "months": "IV",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1696,
+   "months": "VIII",
    "by": "matriky-index"
   },
   {
@@ -27,10 +55,52 @@
    "by": "matriky-index"
   },
   {
+   "scan": 134,
+   "type": "N",
+   "year": 1703,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 165,
+   "type": "O",
+   "year": 1708,
+   "months": "II",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 210,
+   "type": "O",
+   "year": 1684,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 216,
+   "type": "O",
+   "year": 1687,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
    "scan": 234,
    "type": "O",
    "year": 1697,
    "months": "VI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 239,
+   "type": "O",
+   "year": 1701,
+   "months": "I",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 241,
+   "type": "O",
+   "year": 1702,
+   "months": "I",
    "by": "matriky-index"
   },
   {

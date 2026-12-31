@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "5985",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5985",
+ "signature": "Chotusice 15, O 1784–1836",
+ "parish": "Chotusice",
+ "records": {
+  "O": "1784–1836"
+ },
+ "points": [
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1826,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 97,
+   "type": "O",
+   "year": 1788,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1807,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1832,
+   "months": "VI",
+   "by": "matriky-index"
+  }
+ ],
+ "sources": [
+  {
+   "by": "matriky-index",
+   "date": "2026-12-31"
+  }
+ ]
+}

@@ -7,14 +7,57 @@
  "signature": "115-2",
  "parish": "Nový Bydžov",
  "records": {
-  "N": "1659–1679"
+  "N": "1659–1679",
+  "O": "1675–1677"
  },
  "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1659,
+   "months": "IX",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1662,
+   "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1672,
+   "months": "XI",
+   "by": "matriky-index"
+  },
   {
    "scan": 116,
    "type": "N",
    "year": 1677,
    "months": "XII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1678,
+   "months": "V",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1675,
+   "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 164,
+   "type": "O",
+   "year": 1677,
+   "months": "II",
    "by": "matriky-index"
   }
  ],

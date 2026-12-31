@@ -8,7 +8,8 @@
  "parish": "Chodovice",
  "records": {
   "N": "1787–1793",
-  "O": "1787–1793"
+  "O": "1787–1793",
+  "Z": "1789"
  },
  "points": [
   {
@@ -16,6 +17,13 @@
    "type": "N",
    "year": 1791,
    "months": "X",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1789,
+   "months": "III",
    "by": "matriky-index"
   },
   {

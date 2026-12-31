@@ -11,6 +11,82 @@
  },
  "points": [
   {
+   "scan": 13,
+   "type": "N",
+   "year": 1728
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1731,
+   "year_to": 1732
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1733
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1735
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1739
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1741
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1742
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1744
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1746
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1748
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1750
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1752
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1753
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1781
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1784
+  },
+  {
    "scan": 231,
    "type": "N",
    "year": 1787,
@@ -21,6 +97,10 @@
   {
    "by": "schranka",
    "date": "2026-12-19"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

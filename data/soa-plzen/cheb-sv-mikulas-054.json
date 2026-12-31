@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "cheb-sv-mikulas-054",
+ "url": "https://www.portafontium.eu/register/soap-pn/cheb-sv-mikulas-054",
+ "signature": "Cheb-sv. Mikuláš 054",
+ "parish": "Cheb-sv. Mikuláš",
+ "places": [
+  "Boden",
+  "Bor",
+  "Bříza",
+  "Cetnov",
+  "Dlouhé Mosty",
+  "Dolní Dvory",
+  "Dolní Lažany",
+  "Dolní Lipina",
+  "Dolní Lomany",
+  "Dolní Pelhřimov"
+ ],
+ "records": {
+  "O": "1587–1640"
+ },
+ "points": [
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1587
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1591
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1592
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1593
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1596
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1598
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1605
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1606
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1608
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1610
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1615
+  },
+  {
+   "scan": 136,
+   "type": "O",
+   "year": 1620
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1626
+  },
+  {
+   "scan": 162,
+   "type": "O",
+   "year": 1626
+  },
+  {
+   "scan": 242,
+   "type": "O",
+   "year": 1640
+  },
+  {
+   "scan": 245,
+   "type": "O",
+   "year": 1640
+  }
+ ],
+ "notes": [
+  "Roky v records jsou podle zapsaných bodů, kniha může být delší."
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
+  }
+ ]
+}

@@ -11,17 +11,76 @@
  },
  "points": [
   {
+   "scan": 12,
+   "type": "Z",
+   "year": 1829
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1830
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1836
+  },
+  {
    "scan": 59,
    "type": "Z",
    "year": 1836,
    "months": "X",
    "by": "matriky-index"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1829
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1832
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1833
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1834
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1834
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1836
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1836
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1835
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

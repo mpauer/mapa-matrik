@@ -16,11 +16,61 @@
  "scans": 284,
  "points": [
   {
+   "scan": 11,
+   "type": "O",
+   "year": 1694
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1695
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1696
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1698
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1706
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1710
+  },
+  {
    "scan": 28,
    "type": "O",
    "year": 1711,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1711
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1715
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1716
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1719
   },
   {
    "scan": 40,
@@ -32,6 +82,11 @@
    "by": "gadamcz"
   },
   {
+   "scan": 41,
+   "type": "O",
+   "year": 1726
+  },
+  {
    "scan": 44,
    "type": "O",
    "year": 1730,
@@ -39,6 +94,17 @@
    "months": "XI–XI",
    "page": "68–69",
    "by": "gadamcz"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1734
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736
   },
   {
    "scan": 49,
@@ -57,6 +123,11 @@
    "by": "matriky-index"
   },
   {
+   "scan": 52,
+   "type": "O",
+   "year": 1742
+  },
+  {
    "scan": 53,
    "type": "O",
    "year": 1744,
@@ -64,6 +135,26 @@
    "months": "I–VI",
    "page": "86–87",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1746
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1694
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1694
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1694
   },
   {
    "scan": 65,
@@ -82,12 +173,22 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 68,
+   "type": "N",
+   "year": 1695
+  },
+  {
    "scan": 78,
    "type": "N",
    "year": 1696,
    "months": "XI–XII",
    "place": "Domažlice",
    "by": "gadamcz"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1698
   },
   {
    "scan": 100,
@@ -98,12 +199,77 @@
    "by": "gadamcz"
   },
   {
+   "scan": 101,
+   "type": "N",
+   "year": 1699
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1700
+  },
+  {
    "scan": 111,
    "type": "N",
    "year": 1701,
    "months": "IV–V",
    "place": "Domažlice",
    "by": "gadamcz"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1701
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1705
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1705
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1706
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1708
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1709
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1713
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1714
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1714
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1715
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1718
   },
   {
    "scan": 209,
@@ -119,6 +285,11 @@
    "months": "II–X",
    "page": "308–309",
    "by": "gadamcz"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1721
   },
   {
    "scan": 215,
@@ -285,6 +456,76 @@
    "by": "gadamcz"
   },
   {
+   "scan": 238,
+   "type": "N",
+   "year": 1731
+  },
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1732
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1732
+  },
+  {
+   "scan": 241,
+   "type": "N",
+   "year": 1732
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1734
+  },
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1735
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1736
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1737
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1738
+  },
+  {
+   "scan": 256,
+   "type": "N",
+   "year": 1738
+  },
+  {
+   "scan": 259,
+   "type": "N",
+   "year": 1739
+  },
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1741
+  },
+  {
+   "scan": 271,
+   "type": "N",
+   "year": 1744
+  },
+  {
+   "scan": 275,
+   "type": "N",
+   "year": 1745
+  },
+  {
    "scan": 276,
    "type": "N",
    "year": 1745,
@@ -292,6 +533,11 @@
    "months": "XII–IV",
    "page": "440–441",
    "by": "HonzinaThor"
+  },
+  {
+   "scan": 284,
+   "type": "O",
+   "year": 1707
   }
  ],
  "sources": [
@@ -317,6 +563,10 @@
   },
   {
    "by": "gadamcz",
+   "date": "2026-12-31"
+  },
+  {
+   "by": "rodokmen",
    "date": "2026-12-31"
   }
  ]

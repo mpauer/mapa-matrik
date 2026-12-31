@@ -11,6 +11,31 @@
  },
  "points": [
   {
+   "scan": 10,
+   "type": "Z",
+   "year": 1864
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1866
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1867
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1868
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1868
+  },
+  {
    "scan": 202,
    "type": "Z",
    "year": 1870,
@@ -22,6 +47,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

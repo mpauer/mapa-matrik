@@ -12,6 +12,51 @@
  "scans": 105,
  "points": [
   {
+   "scan": 4,
+   "type": "O",
+   "year": 1772
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1775
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1778
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1779
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1772
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1775
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1783
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1778
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1778
+  },
+  {
    "scan": 38,
    "type": "O",
    "year": 1776,
@@ -36,6 +81,16 @@
    "page": "97–98",
    "place": "Pasečnice",
    "by": "gadamcz"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1774
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1781
   }
  ],
  "sources": [
@@ -50,6 +105,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

@@ -11,6 +11,36 @@
  },
  "points": [
   {
+   "scan": 30,
+   "type": "O",
+   "year": 1802
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1788
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1793
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1796
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1792
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1787
+  },
+  {
    "scan": 71,
    "type": "O",
    "year": 1796,
@@ -22,6 +52,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

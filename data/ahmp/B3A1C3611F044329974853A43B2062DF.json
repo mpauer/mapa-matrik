@@ -1,0 +1,228 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "B3A1C3611F044329974853A43B2062DF",
+ "url": "https://digi.ahmp.cz/pragapublica/permalink/B3A1C3611F044329974853A43B2062DF",
+ "signature": "ZBR O5",
+ "parish": "Praha Zbraslav",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Zbraslav",
+  "Modřany",
+  "Komořany",
+  "Cholupice",
+  "Točná",
+  "Lipence",
+  "Lahovice",
+  "Lipany",
+  "Písnice",
+  "Hodkovičky",
+  "Vrané nad Vltavou",
+  "Zvole",
+  "Ohrobec",
+  "Klínec",
+  "Trnová",
+  "Líšnice",
+  "Březová"
+ ],
+ "place_codes": {
+  "Zbraslav": 400343,
+  "Modřany": 400238,
+  "Komořany": 400246,
+  "Cholupice": 52396,
+  "Točná": 52400,
+  "Lipence": 83976,
+  "Lahovice": 129241,
+  "Lipany": 68608,
+  "Písnice": 120987,
+  "Hodkovičky": 128091,
+  "Vrané nad Vltavou": 185311,
+  "Zvole": 194051,
+  "Ohrobec": 109355,
+  "Klínec": 66346,
+  "Trnová": 60186,
+  "Líšnice": 85057,
+  "Březová": 194026
+ },
+ "aliases": {
+  "Vrané nad Vltavou": [
+   "Vrané"
+  ]
+ },
+ "records": {
+  "O": "1699–1763"
+ },
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1699
+  },
+  {
+   "scan": 5,
+   "type": "title"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1699,
+   "months": "VI–XI"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1699,
+   "year_to": 1700,
+   "months": "XI–XI"
+  },
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1700,
+   "year_to": 1701,
+   "months": "XI–XI"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1701,
+   "year_to": 1702
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1702,
+   "months": "IX–XII"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1703,
+   "months": "I–XI"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1703,
+   "year_to": 1704,
+   "months": "XI–XI"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1704,
+   "year_to": 1705,
+   "months": "XI–XI"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1705,
+   "year_to": 1706,
+   "months": "XI–IX"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1706
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1707,
+   "months": "I–VIII"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1707,
+   "months": "IX–XI"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1708,
+   "months": "I–X"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1708
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1709,
+   "year_to": 1710
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1710,
+   "year_to": 1711,
+   "months": "IX–V"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1711
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1711,
+   "year_to": 1712,
+   "months": "XI–VIII"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1712,
+   "months": "VIII–XI"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1713,
+   "months": "I–XI"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1728
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1739
+  },
+  {
+   "scan": 143,
+   "type": "O",
+   "year": 1759
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1762
+  },
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1763
+  }
+ ],
+ "notes": [
+  "Prohlédnut jen začátek knihy (sn. 5–27) a jednotlivé zápisy.",
+  "Sn. 12–13 je vložený lístek."
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
+  }
+ ]
+}

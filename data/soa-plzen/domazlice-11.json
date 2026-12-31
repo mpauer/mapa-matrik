@@ -11,6 +11,92 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "Z",
+   "year": 1785
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1790
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1801
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1795
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1799
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1801
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1786
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1787
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1791
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1791,
+   "year_to": 1792
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1794
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1800
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1802
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1802
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1801
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1802
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1790
+  },
+  {
    "scan": 148,
    "type": "Z",
    "year": 1796,
@@ -29,6 +115,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

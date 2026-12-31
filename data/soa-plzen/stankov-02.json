@@ -37,6 +37,11 @@
  },
  "points": [
   {
+   "scan": 10,
+   "type": "N",
+   "year": 1681
+  },
+  {
    "scan": 14,
    "type": "N",
    "year": 1682,
@@ -145,6 +150,21 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 34,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1692
+  },
+  {
    "scan": 40,
    "type": "N",
    "year": 1693,
@@ -157,6 +177,77 @@
    "year": 1700,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1704,
+   "year_to": 1705
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1706
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1706
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1707
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1714
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1715
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1715
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1716
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1717
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1718
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1718
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1719
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1721
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1721
   },
   {
    "scan": 140,
@@ -173,6 +264,31 @@
    "by": "matriky-index"
   },
   {
+   "scan": 151,
+   "type": "O",
+   "year": 1693
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1701
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1710
+  },
+  {
+   "scan": 158,
+   "type": "O",
+   "year": 1712
+  },
+  {
+   "scan": 159,
+   "type": "O",
+   "year": 1713
+  },
+  {
    "scan": 170,
    "type": "O",
    "year": 1723,
@@ -185,6 +301,31 @@
    "year": 1725,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 189,
+   "type": "Z",
+   "year": 1684
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1685
+  },
+  {
+   "scan": 191,
+   "type": "Z",
+   "year": 1685
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1688
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1690
   },
   {
    "scan": 195,
@@ -425,6 +566,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

@@ -67,12 +67,72 @@
  },
  "points": [
   {
+   "scan": 5,
+   "type": "O",
+   "year": 1640
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1651
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1645
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1652
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1667
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1668
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1649
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1631
+  },
+  {
    "scan": 107,
    "type": "N",
    "year": 1633,
    "year_to": 1639,
    "page": "170–171",
    "by": "gadamcz"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1633
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1642
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1649
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1653
   },
   {
    "scan": 129,
@@ -88,6 +148,11 @@
    "year": 1646,
    "year_to": 1650,
    "by": "gadamcz"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1644
   },
   {
    "scan": 159,
@@ -109,16 +174,136 @@
    "by": "gadamcz"
   },
   {
+   "scan": 178,
+   "type": "Z",
+   "year": 1683
+  },
+  {
+   "scan": 195,
+   "type": "Z",
+   "year": 1688
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1689
+  },
+  {
+   "scan": 201,
+   "type": "Z",
+   "year": 1689
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1690
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1692
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1693
+  },
+  {
+   "scan": 225,
+   "type": "Z",
+   "year": 1694
+  },
+  {
+   "scan": 228,
+   "type": "Z",
+   "year": 1695
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1695
+  },
+  {
+   "scan": 235,
+   "type": "Z",
+   "year": 1696
+  },
+  {
+   "scan": 241,
+   "type": "Z",
+   "year": 1697
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1700
+  },
+  {
    "scan": 260,
    "type": "Z",
    "year": 1700,
    "by": "gadamcz"
   },
   {
+   "scan": 261,
+   "type": "Z",
+   "year": 1700
+  },
+  {
    "scan": 262,
    "type": "Z",
    "year": 1700,
    "by": "gadamcz"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1701
+  },
+  {
+   "scan": 282,
+   "type": "Z",
+   "year": 1704
+  },
+  {
+   "scan": 295,
+   "type": "Z",
+   "year": 1706
+  },
+  {
+   "scan": 304,
+   "type": "Z",
+   "year": 1709
+  },
+  {
+   "scan": 308,
+   "type": "Z",
+   "year": 1710
+  },
+  {
+   "scan": 309,
+   "type": "Z",
+   "year": 1711
+  },
+  {
+   "scan": 310,
+   "type": "Z",
+   "year": 1712
+  },
+  {
+   "scan": 315,
+   "type": "Z",
+   "year": 1713
+  },
+  {
+   "scan": 317,
+   "type": "Z",
+   "year": 1714
+  },
+  {
+   "scan": 319,
+   "type": "Z",
+   "year": 1715
   },
   {
    "scan": 320,
@@ -137,11 +322,88 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 322,
+   "type": "Z",
+   "year": 1715
+  },
+  {
+   "scan": 324,
+   "type": "Z",
+   "year": 1716
+  },
+  {
+   "scan": 329,
+   "type": "Z",
+   "year": 1718
+  },
+  {
+   "scan": 331,
+   "type": "Z",
+   "year": 1719
+  },
+  {
+   "scan": 332,
+   "type": "Z",
+   "year": 1720
+  },
+  {
+   "scan": 333,
+   "type": "Z",
+   "year": 1721
+  },
+  {
+   "scan": 334,
+   "type": "Z",
+   "year": 1721
+  },
+  {
+   "scan": 335,
+   "type": "Z",
+   "year": 1722
+  },
+  {
+   "scan": 336,
+   "type": "Z",
+   "year": 1722,
+   "year_to": 1723
+  },
+  {
+   "scan": 339,
+   "type": "Z",
+   "year": 1724,
+   "year_to": 1725
+  },
+  {
+   "scan": 340,
+   "type": "Z",
+   "year": 1725
+  },
+  {
+   "scan": 341,
+   "type": "Z",
+   "year": 1726
+  },
+  {
+   "scan": 342,
+   "type": "Z",
+   "year": 1727
+  },
+  {
    "scan": 345,
    "type": "Z",
    "year": 1728,
    "months": "XII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 346,
+   "type": "Z",
+   "year": 1729
+  },
+  {
+   "scan": 347,
+   "type": "Z",
+   "year": 1730
   },
   {
    "scan": 351,
@@ -186,11 +448,21 @@
    "by": "gadamcz"
   },
   {
+   "scan": 357,
+   "type": "Z",
+   "year": 1737
+  },
+  {
    "scan": 363,
    "type": "Z",
    "year": 1741,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 365,
+   "type": "Z",
+   "year": 1742
   },
   {
    "scan": 366,
@@ -226,6 +498,21 @@
    "year_to": 1744,
    "months": "XII–VI",
    "by": "gadamcz"
+  },
+  {
+   "scan": 371,
+   "type": "Z",
+   "year": 1745
+  },
+  {
+   "scan": 373,
+   "type": "Z",
+   "year": 1746
+  },
+  {
+   "scan": 374,
+   "type": "Z",
+   "year": 1746
   }
  ],
  "sources": [
@@ -239,6 +526,10 @@
   },
   {
    "by": "gadamcz",
+   "date": "2026-12-31"
+  },
+  {
+   "by": "rodokmen",
    "date": "2026-12-31"
   }
  ]

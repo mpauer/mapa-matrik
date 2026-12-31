@@ -11,6 +11,86 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "N",
+   "year": 1784
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1784
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1789
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1790
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1791
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1793
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1794
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1795
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1796
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1797
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1797
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1799
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1799
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1801
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1801
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1789
+  },
+  {
    "scan": 298,
    "type": "N",
    "year": 1797,
@@ -22,6 +102,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

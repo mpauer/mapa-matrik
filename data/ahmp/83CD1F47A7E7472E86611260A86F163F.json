@@ -1,0 +1,1111 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "83CD1F47A7E7472E86611260A86F163F",
+ "url": "https://digi.ahmp.cz/pragapublica/permalink/83CD1F47A7E7472E86611260A86F163F",
+ "signature": "ZBR Z2",
+ "parish": "Praha Zbraslav",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Zbraslav",
+  "Modřany",
+  "Komořany",
+  "Cholupice",
+  "Točná",
+  "Lipence",
+  "Lahovice",
+  "Lipany",
+  "Písnice",
+  "Hodkovičky",
+  "Vrané nad Vltavou",
+  "Zvole",
+  "Ohrobec",
+  "Klínec",
+  "Trnová",
+  "Líšnice",
+  "Březová"
+ ],
+ "place_codes": {
+  "Zbraslav": 400343,
+  "Modřany": 400238,
+  "Komořany": 400246,
+  "Cholupice": 52396,
+  "Točná": 52400,
+  "Lipence": 83976,
+  "Lahovice": 129241,
+  "Lipany": 68608,
+  "Písnice": 120987,
+  "Hodkovičky": 128091,
+  "Vrané nad Vltavou": 185311,
+  "Zvole": 194051,
+  "Ohrobec": 109355,
+  "Klínec": 66346,
+  "Trnová": 60186,
+  "Líšnice": 85057,
+  "Březová": 194026
+ },
+ "aliases": {
+  "Vrané nad Vltavou": [
+   "Vrané"
+  ]
+ },
+ "records": {
+  "Z": "1697–1749"
+ },
+ "scans": 183,
+ "language": "latina",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1697
+  },
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1697,
+   "year_to": 1698,
+   "months": "IV–I"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1698,
+   "months": "II–IV"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1699,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1700,
+   "year_to": 1702
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1702,
+   "year_to": 1703
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1703,
+   "months": "III–VI"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1703
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1704,
+   "months": "I–III"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1704,
+   "months": "III–XII"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1705,
+   "months": "I–IV"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1705,
+   "months": "IV–IX"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1705,
+   "year_to": 1706,
+   "months": "IX–V"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1706,
+   "year_to": 1707,
+   "months": "VI–II"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1707,
+   "months": "II–III"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1707,
+   "months": "III–IV"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1707,
+   "months": "IV–X"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1707,
+   "year_to": 1708,
+   "months": "X–I"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1708,
+   "months": "I–III"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1708,
+   "months": "III–VII"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1708,
+   "year_to": 1709,
+   "months": "VII–II"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1709,
+   "months": "II–VI"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1709,
+   "months": "VI–XII"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1710
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1710,
+   "months": "V–IX"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1710,
+   "year_to": 1711,
+   "months": "IX–I"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1711,
+   "months": "I–IV"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1711,
+   "months": "IV–IX"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1712,
+   "months": "I–II"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1712,
+   "months": "II–III"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1712,
+   "months": "III–IV"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1712,
+   "months": "V–X"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1712,
+   "months": "X–XII"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1712,
+   "year_to": 1713,
+   "months": "XII–II"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1713,
+   "months": "IV–VI"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1713,
+   "months": "VI–VIII"
+  },
+  {
+   "scan": 43,
+   "type": "Z",
+   "year": 1713,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1713,
+   "months": "IX"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1713,
+   "months": "IX–X"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1713,
+   "months": "X"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1713,
+   "months": "X"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1713,
+   "months": "X"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1713,
+   "months": "X–XI"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1713,
+   "months": "XI"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1713,
+   "months": "XI"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "year": 1713,
+   "months": "XI"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1713,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1713,
+   "year_to": 1714,
+   "months": "XII–III"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1713,
+   "year_to": 1714,
+   "months": "X–I"
+  },
+  {
+   "scan": 57,
+   "type": "Z",
+   "year": 1714,
+   "months": "I–VIII"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1714,
+   "months": "VIII–XII"
+  },
+  {
+   "scan": 59,
+   "type": "Z",
+   "year": 1714,
+   "year_to": 1715,
+   "months": "XII–II"
+  },
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1715,
+   "months": "II–V"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1715,
+   "months": "V–IX"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1715,
+   "year_to": 1716,
+   "months": "IX–III"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1716,
+   "months": "III–VIII"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1716,
+   "months": "VIII–XII"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1716,
+   "year_to": 1717,
+   "months": "XII–II"
+  },
+  {
+   "scan": 68,
+   "type": "Z",
+   "year": 1717,
+   "months": "II–V"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1717,
+   "months": "V–IX"
+  },
+  {
+   "scan": 70,
+   "type": "Z",
+   "year": 1717,
+   "year_to": 1718
+  },
+  {
+   "scan": 71,
+   "type": "Z",
+   "year": 1718,
+   "year_to": 1719,
+   "months": "IV–I"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1719
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1719,
+   "months": "VII–X"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1719,
+   "months": "X–XII"
+  },
+  {
+   "scan": 75,
+   "type": "Z",
+   "year": 1719,
+   "year_to": 1720,
+   "months": "XII–II"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1720,
+   "months": "III–V"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1720,
+   "months": "V–VII"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1720,
+   "months": "VIII–XI"
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1720,
+   "year_to": 1721,
+   "months": "XI–I"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1721,
+   "months": "I–II"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1721,
+   "months": "II–III"
+  },
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1721,
+   "months": "III–IV"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1721,
+   "months": "IV–VIII"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1721,
+   "year_to": 1722,
+   "months": "IX–II"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1722,
+   "months": "II–VI"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1722
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1722,
+   "year_to": 1723
+  },
+  {
+   "scan": 88,
+   "type": "Z",
+   "year": 1723,
+   "year_to": 1724
+  },
+  {
+   "scan": 89,
+   "type": "Z",
+   "year": 1724,
+   "months": "V–XII"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1724,
+   "year_to": 1725,
+   "months": "XII–V"
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1725,
+   "year_to": 1726,
+   "months": "VI–II"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1726,
+   "year_to": 1727,
+   "months": "II–III"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1727
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "X–VI"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1729,
+   "months": "IV–IX"
+  },
+  {
+   "scan": 98,
+   "type": "Z",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "IX–IV"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1730,
+   "months": "IV–IX"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "IX–III"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1731,
+   "months": "III–VII"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "VIII–II"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1732,
+   "months": "II–IV"
+  },
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1732,
+   "months": "V–IX"
+  },
+  {
+   "scan": 105,
+   "type": "Z",
+   "year": 1732,
+   "months": "IX–XII"
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1733,
+   "months": "I–IV"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1733,
+   "months": "IV–VII"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1733
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1733,
+   "year_to": 1734,
+   "months": "X–II"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1734
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1734,
+   "year_to": 1735
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1735
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1735,
+   "months": "IV–VII"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1735,
+   "months": "VII–X"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "X–II"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1736,
+   "months": "II–III"
+  },
+  {
+   "scan": 117,
+   "type": "Z",
+   "year": 1736,
+   "months": "III–IV"
+  },
+  {
+   "scan": 118,
+   "type": "Z",
+   "year": 1736,
+   "months": "IV–VII"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1736,
+   "months": "VII–X"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "XI–II"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1737,
+   "months": "II–V"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1737,
+   "months": "V–IX"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1737,
+   "months": "IX–XI"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1737,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1737,
+   "year_to": 1738,
+   "months": "XII–II"
+  },
+  {
+   "scan": 126,
+   "type": "Z",
+   "year": 1738,
+   "months": "III–V"
+  },
+  {
+   "scan": 127,
+   "type": "Z",
+   "year": 1738,
+   "months": "V–VI"
+  },
+  {
+   "scan": 128,
+   "type": "Z",
+   "year": 1738,
+   "months": "VII–X"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "X–II"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1739,
+   "months": "II–IV"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1739,
+   "months": "IV–VIII"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1739,
+   "months": "VIII–XII"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "XII–I"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1740,
+   "months": "I–II"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1740,
+   "months": "III"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1740,
+   "months": "IV–V"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1740,
+   "months": "V–IX"
+  },
+  {
+   "scan": 138,
+   "type": "Z",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "IX–I"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1741,
+   "months": "II–IV"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1741,
+   "months": "IV–VII"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1741,
+   "months": "VII–XI"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1741,
+   "year_to": 1742,
+   "months": "XII–II"
+  },
+  {
+   "scan": 143,
+   "type": "Z",
+   "year": 1742,
+   "months": "II–III"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1742,
+   "months": "III–IV"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1742,
+   "months": "IV"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1742,
+   "months": "V"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1742,
+   "months": "V"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1742,
+   "months": "VI"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1742,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 150,
+   "type": "Z",
+   "year": 1742
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1742,
+   "months": "VIII"
+  },
+  {
+   "scan": 152,
+   "type": "Z",
+   "year": 1742,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1742,
+   "months": "IX–XI"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1742,
+   "months": "XI"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1742,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "XII–I"
+  },
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1743,
+   "months": "I–II"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1743,
+   "months": "II–III"
+  },
+  {
+   "scan": 159,
+   "type": "Z",
+   "year": 1743,
+   "months": "III–IV"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1743,
+   "months": "IV–VI"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1743,
+   "months": "VI–XII"
+  },
+  {
+   "scan": 162,
+   "type": "Z",
+   "year": 1744,
+   "months": "I–V"
+  },
+  {
+   "scan": 163,
+   "type": "Z",
+   "year": 1744,
+   "months": "V–XII"
+  },
+  {
+   "scan": 164,
+   "type": "Z",
+   "year": 1745,
+   "months": "I–III"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1745,
+   "months": "III–VI"
+  },
+  {
+   "scan": 166,
+   "type": "Z",
+   "year": 1745,
+   "months": "VI–X"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1746,
+   "months": "I–V"
+  },
+  {
+   "scan": 169,
+   "type": "Z",
+   "year": 1746,
+   "months": "V–VII"
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1746,
+   "months": "VII–IX"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1746,
+   "months": "IX–XII"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "XII–II"
+  },
+  {
+   "scan": 173,
+   "type": "Z",
+   "year": 1747,
+   "months": "II–IV"
+  },
+  {
+   "scan": 174,
+   "type": "Z",
+   "year": 1747,
+   "months": "IV–V"
+  },
+  {
+   "scan": 175,
+   "type": "Z",
+   "year": 1747
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1747,
+   "year_to": 1748
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1748,
+   "months": "III–VIII"
+  },
+  {
+   "scan": 178,
+   "type": "Z",
+   "year": 1748,
+   "months": "VIII–XI"
+  },
+  {
+   "scan": 179,
+   "type": "Z",
+   "year": 1748,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 180,
+   "type": "Z",
+   "year": 1748,
+   "year_to": 1749,
+   "months": "XII–I"
+  },
+  {
+   "scan": 181,
+   "type": "Z",
+   "year": 1749,
+   "months": "I–III"
+  },
+  {
+   "scan": 182,
+   "type": "blank"
+  }
+ ],
+ "notes": [
+  "Bez rejstříku. Sn. 182 prázdné strany."
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
+  }
+ ]
+}

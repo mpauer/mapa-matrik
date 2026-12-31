@@ -11,17 +11,46 @@
  },
  "points": [
   {
+   "scan": 26,
+   "type": "Z",
+   "year": 1876
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1877
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1878
+  },
+  {
    "scan": 80,
    "type": "Z",
    "year": 1878,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1879
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1880
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-30"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

@@ -11,17 +11,46 @@
  },
  "points": [
   {
+   "scan": 25,
+   "type": "O",
+   "year": 1835
+  },
+  {
    "scan": 27,
    "type": "O",
    "year": 1835,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1828
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1832
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1833
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1832
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-30"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

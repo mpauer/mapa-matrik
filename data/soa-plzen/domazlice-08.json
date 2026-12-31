@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-08",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-08",
+ "signature": "Domažlice 08",
+ "parish": "Domažlice",
+ "places": [
+  "Babylon",
+  "Bořice",
+  "Božkovy",
+  "Česká Kubice",
+  "Domažlice",
+  "Draženov",
+  "Milavče",
+  "Mrákov",
+  "Nevolice",
+  "Nová Kubice"
+ ],
+ "records": {
+  "Z": "1771–1783"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1771
+  },
+  {
+   "scan": 9,
+   "type": "Z",
+   "year": 1772
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1779
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1780
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1783
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1773
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1779
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1782
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1772
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1777
+  },
+  {
+   "scan": 106,
+   "type": "Z",
+   "year": 1772
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1778
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1775
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1772
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1774
+  }
+ ],
+ "notes": [
+  "Roky v records jsou podle zapsaných bodů, kniha může být delší."
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
+  }
+ ]
+}

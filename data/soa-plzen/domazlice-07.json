@@ -12,6 +12,46 @@
  "scans": 296,
  "points": [
   {
+   "scan": 12,
+   "type": "N",
+   "year": 1773
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1775
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1778
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1779
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1775
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1779
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1782
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1779
+  },
+  {
    "scan": 112,
    "type": "N",
    "year": 1779,
@@ -25,6 +65,16 @@
    "year_to": 1774,
    "place": "Babylon",
    "by": "gadamcz"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1773
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1776
   },
   {
    "scan": 157,
@@ -43,6 +93,11 @@
    "months": "VIII–XI",
    "place": "Nevolice",
    "by": "gadamcz"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1782
   },
   {
    "scan": 163,
@@ -158,6 +213,11 @@
    "page": "335–336",
    "place": "Petrovice",
    "by": "gadamcz"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1783
   }
  ],
  "sources": [
@@ -172,6 +232,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

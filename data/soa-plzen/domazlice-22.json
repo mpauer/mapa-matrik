@@ -16,6 +16,57 @@
  ],
  "points": [
   {
+   "scan": 6,
+   "type": "O",
+   "year": 1806
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1803
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1803
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1805
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1809
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1811,
+   "year_to": 1813
+  },
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1806
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1808
+  },
+  {
+   "scan": 91,
+   "type": "Z",
+   "year": 1811
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1812
+  },
+  {
    "scan": 102,
    "type": "O",
    "year": 1807,
@@ -34,6 +85,21 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 106,
+   "type": "O",
+   "year": 1812
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1805
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1807
+  },
+  {
    "scan": 136,
    "type": "N",
    "year": 1808,
@@ -43,6 +109,16 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 151,
+   "type": "N",
+   "year": 1812
+  },
+  {
+   "scan": 170,
+   "type": "Z",
+   "year": 1807
+  },
+  {
    "scan": 182,
    "type": "Z",
    "year": 1812,
@@ -50,12 +126,46 @@
    "page": "179",
    "place": "Domažlice – dolejší předměstí",
    "by": "ondrnovy"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1809
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1811
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1813
+  },
+  {
+   "scan": 254,
+   "type": "Z",
+   "year": 1807
+  },
+  {
+   "scan": 258,
+   "type": "Z",
+   "year": 1810
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1814
   }
  ],
  "sources": [
   {
    "by": "ondrnovy",
    "date": "2026-12-28"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

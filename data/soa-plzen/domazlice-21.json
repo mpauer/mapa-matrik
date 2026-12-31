@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-21",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-21",
+ "signature": "Domažlice 21",
+ "parish": "Domažlice",
+ "places": [
+  "Domažlice"
+ ],
+ "records": {
+  "N": "1803–1814",
+  "O": "1803–1814",
+  "Z": "1803–1814"
+ },
+ "points": [
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1812
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1812
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1812
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1814
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1814
+  },
+  {
+   "scan": 190,
+   "type": "Z",
+   "year": 1806
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1806
+  },
+  {
+   "scan": 220,
+   "type": "Z",
+   "year": 1812
+  },
+  {
+   "scan": 221,
+   "type": "Z",
+   "year": 1813
+  },
+  {
+   "scan": 230,
+   "type": "Z",
+   "year": 1814
+  }
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
+  }
+ ]
+}

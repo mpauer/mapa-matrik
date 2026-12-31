@@ -1,0 +1,113 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "cheb-sv-mikulas-001",
+ "url": "https://www.portafontium.eu/register/soap-pn/cheb-sv-mikulas-001",
+ "signature": "Cheb-sv. Mikuláš 001",
+ "parish": "Cheb-sv. Mikuláš",
+ "places": [
+  "Dasnice",
+  "Děvín",
+  "Dlouhé Mosty",
+  "Dolní Dvory",
+  "Dolní Lažany",
+  "Dolní Lomany",
+  "Dolní Pelhřimov",
+  "Dolní Žandov"
+ ],
+ "records": {
+  "N": "1593–1618"
+ },
+ "points": [
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1593
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1598
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1600
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1601
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1602
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1603
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1603
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1604
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1607
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1607
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1608
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1611
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1613
+  },
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1613
+  },
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1616
+  },
+  {
+   "scan": 277,
+   "type": "N",
+   "year": 1618
+  }
+ ],
+ "notes": [
+  "Roky v records jsou podle zapsaných bodů, kniha může být delší."
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
+  }
+ ]
+}

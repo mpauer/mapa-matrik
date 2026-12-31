@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "domazlice-28",
+ "url": "https://www.portafontium.eu/register/soap-pn/domazlice-28",
+ "signature": "Domažlice 28",
+ "parish": "Domažlice",
+ "places": [
+  "Domažlice"
+ ],
+ "records": {
+  "N": "1815–1827",
+  "O": "1821–1824",
+  "Z": "1815–1819"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1821
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1822
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1823
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1824
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1826
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1827
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1815
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1824
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1815
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1818
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1821
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1817
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1819
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1815
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1816
+  }
+ ],
+ "notes": [
+  "Roky v records jsou podle zapsaných bodů, kniha může být delší."
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
+  }
+ ]
+}

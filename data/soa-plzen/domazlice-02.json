@@ -12,6 +12,26 @@
  },
  "points": [
   {
+   "scan": 4,
+   "type": "O",
+   "year": 1673
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1676
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1678
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1681
+  },
+  {
    "scan": 10,
    "type": "O",
    "year": 1681,
@@ -35,6 +55,17 @@
    "year": 1690,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1674,
+   "year_to": 1675
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1682
   },
   {
    "scan": 56,
@@ -169,6 +200,11 @@
    "by": "HonzinaThor"
   },
   {
+   "scan": 72,
+   "type": "N",
+   "year": 1688
+  },
+  {
    "scan": 85,
    "type": "N",
    "year": 1690,
@@ -182,6 +218,150 @@
    "year": 1691,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1693
+  },
+  {
+   "scan": 106,
+   "type": "O",
+   "year": 1693
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1675,
+   "year_to": 1677
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1689
+  },
+  {
+   "scan": 112,
+   "type": "O",
+   "year": 1683
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1676
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1683
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1675,
+   "year_to": 1677
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1677
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1689
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1690
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1692
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1676
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1683
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1687
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1687,
+   "year_to": 1688
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1690
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1683,
+   "year_to": 1684
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1690
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1692
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1674
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1677
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1677
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1678
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1693
   }
  ],
  "sources": [
@@ -192,6 +372,10 @@
   {
    "by": "HonzinaThor",
    "date": "2026-12-28"
+  },
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
   }
  ]
 }

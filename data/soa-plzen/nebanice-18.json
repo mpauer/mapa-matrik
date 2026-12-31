@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nebanice-18",
+ "url": "https://www.portafontium.eu/register/soap-pn/nebanice-18",
+ "signature": "Nebanice 18",
+ "parish": "Nebanice",
+ "places": [
+  "Hartoušov",
+  "Hněvín",
+  "Loužek",
+  "Milhostov",
+  "Nebanice",
+  "Vackovec",
+  "Vokov",
+  "Vrbová"
+ ],
+ "records": {
+  "N": "1604–1662",
+  "O": "1605–1625",
+  "Z": "1610–1693"
+ },
+ "points": [
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1604
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1626
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1662
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1605
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1608,
+   "year_to": 1609
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1611
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1613
+  },
+  {
+   "scan": 120,
+   "type": "O",
+   "year": 1619
+  },
+  {
+   "scan": 121,
+   "type": "O",
+   "year": 1623
+  },
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1625
+  },
+  {
+   "scan": 193,
+   "type": "Z",
+   "year": 1610
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1612
+  },
+  {
+   "scan": 196,
+   "type": "Z",
+   "year": 1616,
+   "year_to": 1617
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1624
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1627
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1674
+  },
+  {
+   "scan": 216,
+   "type": "Z",
+   "year": 1693
+  }
+ ],
+ "notes": [
+  "Roky v records jsou podle zapsaných bodů, kniha může být delší."
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
+  }
+ ]
+}

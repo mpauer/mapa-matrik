@@ -1,0 +1,2329 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "F052A8A870AA42319991869846C87859",
+ "url": "https://digi.ahmp.cz/pragapublica/permalink/F052A8A870AA42319991869846C87859",
+ "signature": "ZBR N1 O1",
+ "parish": "Praha Zbraslav",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Zbraslav",
+  "Modřany",
+  "Komořany",
+  "Cholupice",
+  "Točná",
+  "Lipence",
+  "Lahovice",
+  "Lipany",
+  "Písnice",
+  "Hodkovičky",
+  "Vrané nad Vltavou",
+  "Zvole",
+  "Ohrobec",
+  "Klínec",
+  "Trnová",
+  "Líšnice",
+  "Březová",
+  "Slapy"
+ ],
+ "place_codes": {
+  "Zbraslav": 400343,
+  "Modřany": 400238,
+  "Komořany": 400246,
+  "Cholupice": 52396,
+  "Točná": 52400,
+  "Lipence": 83976,
+  "Lahovice": 129241,
+  "Lipany": 68608,
+  "Písnice": 120987,
+  "Hodkovičky": 128091,
+  "Vrané nad Vltavou": 185311,
+  "Zvole": 194051,
+  "Ohrobec": 109355,
+  "Klínec": 66346,
+  "Trnová": 60186,
+  "Líšnice": 85057,
+  "Březová": 194026,
+  "Slapy": 149616
+ },
+ "aliases": {
+  "Vrané nad Vltavou": [
+   "Vrané"
+  ]
+ },
+ "records": {
+  "N": "1656–1701",
+  "O": "1680–1691"
+ },
+ "scans": 456,
+ "language": "latina",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1656
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1656
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1656,
+   "months": "X–XI"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1656
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1656
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1656,
+   "year_to": 1657,
+   "months": "XII–I"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1657,
+   "months": "I–II"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1657,
+   "months": "III–IV"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1657
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1657,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1657,
+   "months": "VIII–XI"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1657,
+   "year_to": 1658,
+   "months": "XI–I"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1658
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1658,
+   "months": "II"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1658,
+   "months": "II–III"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1658
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1658,
+   "months": "III–IV"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1658,
+   "months": "IV–V"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1658,
+   "months": "V"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1658,
+   "months": "VI"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1658
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1658,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1658,
+   "months": "X–XI"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1658
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1658,
+   "year_to": 1659,
+   "months": "XII–II"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1659,
+   "months": "II"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1659,
+   "months": "II–III"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1659,
+   "months": "III–IV"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1659,
+   "months": "IV–V"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1659,
+   "months": "V–VII"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1659,
+   "months": "VIII–X"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1659
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1660,
+   "months": "XII–I"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1660,
+   "months": "I–II"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1660,
+   "months": "IV"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1660,
+   "months": "IV–V"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1660,
+   "months": "V–VI"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1660,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1660,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1660,
+   "months": "IX–X"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1660,
+   "months": "X–XII"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1660,
+   "year_to": 1661,
+   "months": "XII–I"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1661
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1661,
+   "months": "III–IV"
+  },
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1661,
+   "months": "IV–V"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1661,
+   "months": "V–VI"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1661,
+   "months": "IX–X"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1661
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1661,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1661,
+   "year_to": 1662,
+   "months": "XII–I"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1662,
+   "months": "I–II"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1662,
+   "months": "II"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1662,
+   "months": "III"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1662,
+   "months": "IV–VI"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1662,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1662,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1662,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1662,
+   "months": "IX–X"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1662,
+   "months": "X–XI"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1662,
+   "year_to": 1663,
+   "months": "XII–II"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1663,
+   "months": "III–IV"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1663
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1685,
+   "months": "II"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1685,
+   "months": "II–III"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1685,
+   "months": "III–IV"
+  },
+  {
+   "scan": 69,
+   "type": "N",
+   "year": 1685
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1685,
+   "months": "V–VI"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1685,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1685,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1685,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1685,
+   "months": "IX–X"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1685
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1685,
+   "months": "XI"
+  },
+  {
+   "scan": 77,
+   "type": "N",
+   "year": 1685,
+   "months": "XII"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "XII–I"
+  },
+  {
+   "scan": 79,
+   "type": "N",
+   "year": 1686
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1686,
+   "months": "II"
+  },
+  {
+   "scan": 81,
+   "type": "N",
+   "year": 1686,
+   "months": "II–III"
+  },
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1686,
+   "months": "III"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1686
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1686,
+   "months": "IV"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1686,
+   "months": "IV–V"
+  },
+  {
+   "scan": 86,
+   "type": "N",
+   "year": 1686,
+   "months": "V–VI"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1686,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 88,
+   "type": "N",
+   "year": 1686,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 89,
+   "type": "N",
+   "year": 1686,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1686
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1686,
+   "months": "X"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1686,
+   "months": "XI"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1686,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1686
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1686,
+   "months": "XII"
+  },
+  {
+   "scan": 96,
+   "type": "N",
+   "year": 1687
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1687
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1687,
+   "months": "II–III"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1687
+  },
+  {
+   "scan": 100,
+   "type": "N",
+   "year": 1687,
+   "months": "III–IV"
+  },
+  {
+   "scan": 101,
+   "type": "N",
+   "year": 1687
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1687,
+   "months": "IV"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1687,
+   "months": "IV–VI"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1687,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1687
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1687,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1687,
+   "months": "IX"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1687,
+   "months": "X–XI"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1687
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1687,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1687,
+   "year_to": 1688,
+   "months": "XII–I"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1687,
+   "year_to": 1688,
+   "months": "XII–I"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1688,
+   "months": "I–II"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1688
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1688
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1688,
+   "months": "III–IV"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1688
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1688,
+   "months": "V"
+  },
+  {
+   "scan": 119,
+   "type": "N",
+   "year": 1688,
+   "months": "V"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1688,
+   "months": "V–VII"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1688,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1688,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 123,
+   "type": "N",
+   "year": 1688,
+   "months": "IX–X"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1688,
+   "months": "X–XI"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1688,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1688,
+   "months": "XII"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1688,
+   "year_to": 1689,
+   "months": "XII–I"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1689,
+   "months": "I"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1689,
+   "months": "I"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1689,
+   "months": "I–II"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1689,
+   "months": "II–III"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1689,
+   "months": "III"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1689,
+   "months": "III–IV"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1689,
+   "months": "IV"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1689,
+   "months": "IV–V"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1689,
+   "months": "V–VI"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1689,
+   "months": "VII"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1689,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1689,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1689
+  },
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1689,
+   "months": "X–XII"
+  },
+  {
+   "scan": 142,
+   "type": "N",
+   "year": 1689,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1689,
+   "year_to": 1690,
+   "months": "XII–I"
+  },
+  {
+   "scan": 144,
+   "type": "N",
+   "year": 1690,
+   "months": "I"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1690,
+   "months": "I–II"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1690,
+   "months": "II–III"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1690,
+   "months": "III–IV"
+  },
+  {
+   "scan": 148,
+   "type": "N",
+   "year": 1663,
+   "months": "V–VII"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1663,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1663,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1663,
+   "months": "X–XI"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1663,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1663,
+   "year_to": 1664,
+   "months": "XII–II"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1664,
+   "months": "II–III"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1664,
+   "months": "III–V"
+  },
+  {
+   "scan": 156,
+   "type": "N",
+   "year": 1664
+  },
+  {
+   "scan": 157,
+   "type": "N",
+   "year": 1664
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1664,
+   "year_to": 1665,
+   "months": "X–I"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1665,
+   "months": "I–V"
+  },
+  {
+   "scan": 160,
+   "type": "N",
+   "year": 1665,
+   "months": "IV–VI"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1665,
+   "months": "VI–VIII"
+  },
+  {
+   "scan": 162,
+   "type": "N",
+   "year": 1665
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1665
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1665,
+   "year_to": 1666,
+   "months": "XI–II"
+  },
+  {
+   "scan": 165,
+   "type": "N",
+   "year": 1666,
+   "months": "II–III"
+  },
+  {
+   "scan": 166,
+   "type": "N",
+   "year": 1666,
+   "months": "III–V"
+  },
+  {
+   "scan": 167,
+   "type": "N",
+   "year": 1666,
+   "months": "V–VI"
+  },
+  {
+   "scan": 168,
+   "type": "N",
+   "year": 1666,
+   "months": "VI–VIII"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1666,
+   "months": "IX–XI"
+  },
+  {
+   "scan": 170,
+   "type": "N",
+   "year": 1666,
+   "year_to": 1667,
+   "months": "XI–I"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1667
+  },
+  {
+   "scan": 172,
+   "type": "N",
+   "year": 1667,
+   "months": "II–IV"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1667
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1667,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1667
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1667,
+   "months": "X–XI"
+  },
+  {
+   "scan": 177,
+   "type": "N",
+   "year": 1667,
+   "year_to": 1668,
+   "months": "XII–II"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1668,
+   "months": "II–III"
+  },
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1668,
+   "months": "III–IV"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1670,
+   "year_to": 1671,
+   "months": "XI–I"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1671,
+   "months": "I–III"
+  },
+  {
+   "scan": 182,
+   "type": "N",
+   "year": 1675,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1675,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 184,
+   "type": "N",
+   "year": 1675
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1675,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1675,
+   "year_to": 1676
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1676,
+   "months": "I–II"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1676,
+   "months": "II–III"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1676,
+   "months": "III–IV"
+  },
+  {
+   "scan": 190,
+   "type": "N",
+   "year": 1676,
+   "months": "IV"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1676,
+   "months": "V–VI"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1676,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 193,
+   "type": "N",
+   "year": 1676,
+   "months": "VII–IX"
+  },
+  {
+   "scan": 194,
+   "type": "N",
+   "year": 1676,
+   "months": "IX–X"
+  },
+  {
+   "scan": 195,
+   "type": "N",
+   "year": 1676,
+   "months": "X–XII"
+  },
+  {
+   "scan": 196,
+   "type": "N",
+   "year": 1676,
+   "year_to": 1677,
+   "months": "XII–II"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1677
+  },
+  {
+   "scan": 198,
+   "type": "N",
+   "year": 1668,
+   "months": "IV–V"
+  },
+  {
+   "scan": 199,
+   "type": "N",
+   "year": 1668,
+   "months": "V–VII"
+  },
+  {
+   "scan": 200,
+   "type": "N",
+   "year": 1668,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 201,
+   "type": "N",
+   "year": 1668,
+   "months": "VIII–X"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1668,
+   "months": "X–XI"
+  },
+  {
+   "scan": 203,
+   "type": "N",
+   "year": 1668,
+   "year_to": 1669,
+   "months": "XI–I"
+  },
+  {
+   "scan": 204,
+   "type": "N",
+   "year": 1669
+  },
+  {
+   "scan": 205,
+   "type": "N",
+   "year": 1669,
+   "months": "III–VI"
+  },
+  {
+   "scan": 206,
+   "type": "N",
+   "year": 1669,
+   "months": "V–VIII"
+  },
+  {
+   "scan": 207,
+   "type": "N",
+   "year": 1669,
+   "months": "VIII–XI"
+  },
+  {
+   "scan": 208,
+   "type": "N",
+   "year": 1669,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1669,
+   "year_to": 1670,
+   "months": "XII–II"
+  },
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1670,
+   "months": "II–IV"
+  },
+  {
+   "scan": 211,
+   "type": "N",
+   "year": 1670,
+   "months": "IV–VI"
+  },
+  {
+   "scan": 212,
+   "type": "N",
+   "year": 1670,
+   "months": "VI–IX"
+  },
+  {
+   "scan": 213,
+   "type": "N",
+   "year": 1670,
+   "months": "X–XI"
+  },
+  {
+   "scan": 214,
+   "type": "N",
+   "year": 1671,
+   "months": "III–IV"
+  },
+  {
+   "scan": 215,
+   "type": "N",
+   "year": 1671,
+   "months": "IV–VI"
+  },
+  {
+   "scan": 216,
+   "type": "N",
+   "year": 1671
+  },
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1671,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 218,
+   "type": "N",
+   "year": 1671,
+   "months": "IX–X"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1671,
+   "months": "X–XI"
+  },
+  {
+   "scan": 220,
+   "type": "N",
+   "year": 1671
+  },
+  {
+   "scan": 221,
+   "type": "N",
+   "year": 1671,
+   "year_to": 1672,
+   "months": "XII–I"
+  },
+  {
+   "scan": 223,
+   "type": "N",
+   "year": 1672,
+   "months": "II–IV"
+  },
+  {
+   "scan": 224,
+   "type": "N",
+   "year": 1672,
+   "months": "IV–VI"
+  },
+  {
+   "scan": 225,
+   "type": "N",
+   "year": 1672,
+   "months": "VI–IX"
+  },
+  {
+   "scan": 226,
+   "type": "N",
+   "year": 1677,
+   "months": "IV–V"
+  },
+  {
+   "scan": 227,
+   "type": "N",
+   "year": 1677,
+   "months": "V–VI"
+  },
+  {
+   "scan": 228,
+   "type": "N",
+   "year": 1677,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 229,
+   "type": "N",
+   "year": 1677,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 230,
+   "type": "N",
+   "year": 1677,
+   "months": "VIII"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1677,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 232,
+   "type": "N",
+   "year": 1677,
+   "months": "IX–X"
+  },
+  {
+   "scan": 233,
+   "type": "N",
+   "year": 1677,
+   "months": "X"
+  },
+  {
+   "scan": 234,
+   "type": "N",
+   "year": 1677,
+   "months": "X–XI"
+  },
+  {
+   "scan": 235,
+   "type": "N",
+   "year": 1677,
+   "months": "XII"
+  },
+  {
+   "scan": 236,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1678
+  },
+  {
+   "scan": 237,
+   "type": "N",
+   "year": 1678,
+   "months": "II–III"
+  },
+  {
+   "scan": 238,
+   "type": "N",
+   "year": 1678
+  },
+  {
+   "scan": 239,
+   "type": "N",
+   "year": 1678,
+   "months": "III–IV"
+  },
+  {
+   "scan": 240,
+   "type": "N",
+   "year": 1678,
+   "months": "IV–V"
+  },
+  {
+   "scan": 241,
+   "type": "N",
+   "year": 1678,
+   "months": "V–VI"
+  },
+  {
+   "scan": 242,
+   "type": "N",
+   "year": 1678
+  },
+  {
+   "scan": 243,
+   "type": "N",
+   "year": 1678,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 244,
+   "type": "N",
+   "year": 1678,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 245,
+   "type": "N",
+   "year": 1678,
+   "months": "IX–X"
+  },
+  {
+   "scan": 246,
+   "type": "N",
+   "year": 1678,
+   "months": "X–XI"
+  },
+  {
+   "scan": 247,
+   "type": "N",
+   "year": 1678,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1679,
+   "months": "I–II"
+  },
+  {
+   "scan": 249,
+   "type": "N",
+   "year": 1679,
+   "months": "II–III"
+  },
+  {
+   "scan": 250,
+   "type": "N",
+   "year": 1679,
+   "months": "III–V"
+  },
+  {
+   "scan": 251,
+   "type": "N",
+   "year": 1679,
+   "months": "V–VI"
+  },
+  {
+   "scan": 252,
+   "type": "N",
+   "year": 1679,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 253,
+   "type": "N",
+   "year": 1679,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 254,
+   "type": "N",
+   "year": 1679,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 255,
+   "type": "N",
+   "year": 1679,
+   "months": "IX"
+  },
+  {
+   "scan": 256,
+   "type": "N",
+   "year": 1679
+  },
+  {
+   "scan": 257,
+   "type": "N",
+   "year": 1679,
+   "months": "XI"
+  },
+  {
+   "scan": 259,
+   "type": "N",
+   "year": 1672,
+   "year_to": 1673,
+   "months": "XI–I"
+  },
+  {
+   "scan": 260,
+   "type": "N",
+   "year": 1673,
+   "months": "I–III"
+  },
+  {
+   "scan": 261,
+   "type": "N",
+   "year": 1673
+  },
+  {
+   "scan": 262,
+   "type": "N",
+   "year": 1673
+  },
+  {
+   "scan": 263,
+   "type": "N",
+   "year": 1673,
+   "months": "V–VIII"
+  },
+  {
+   "scan": 264,
+   "type": "N",
+   "year": 1673,
+   "months": "VIII–X"
+  },
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1673
+  },
+  {
+   "scan": 266,
+   "type": "N",
+   "year": 1674,
+   "months": "I"
+  },
+  {
+   "scan": 267,
+   "type": "N",
+   "year": 1674,
+   "months": "II–III"
+  },
+  {
+   "scan": 268,
+   "type": "N",
+   "year": 1674,
+   "months": "IV–VI"
+  },
+  {
+   "scan": 269,
+   "type": "N",
+   "year": 1674,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 270,
+   "type": "N",
+   "year": 1674,
+   "months": "IX–X"
+  },
+  {
+   "scan": 271,
+   "type": "N",
+   "year": 1674
+  },
+  {
+   "scan": 272,
+   "type": "N",
+   "year": 1675,
+   "months": "I–III"
+  },
+  {
+   "scan": 273,
+   "type": "N",
+   "year": 1675,
+   "months": "III–IV"
+  },
+  {
+   "scan": 274,
+   "type": "N",
+   "year": 1675
+  },
+  {
+   "scan": 275,
+   "type": "N",
+   "year": 1675,
+   "months": "V–VI"
+  },
+  {
+   "scan": 276,
+   "type": "title",
+   "note": "titulní list oddaných"
+  },
+  {
+   "scan": 277,
+   "type": "O",
+   "year": 1680,
+   "months": "I–VIII"
+  },
+  {
+   "scan": 278,
+   "type": "O",
+   "year": 1680,
+   "months": "X–XI"
+  },
+  {
+   "scan": 279,
+   "type": "O",
+   "year": 1680,
+   "months": "XI"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1680,
+   "year_to": 1681,
+   "months": "XI–I"
+  },
+  {
+   "scan": 281,
+   "type": "O",
+   "year": 1681,
+   "months": "II"
+  },
+  {
+   "scan": 282,
+   "type": "O",
+   "year": 1681,
+   "months": "V–X"
+  },
+  {
+   "scan": 283,
+   "type": "O",
+   "year": 1681,
+   "months": "XI"
+  },
+  {
+   "scan": 284,
+   "type": "O",
+   "year": 1681,
+   "year_to": 1682,
+   "months": "XI–II"
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1682,
+   "months": "II–IX"
+  },
+  {
+   "scan": 286,
+   "type": "O",
+   "year": 1682,
+   "months": "X–XI"
+  },
+  {
+   "scan": 287,
+   "type": "O",
+   "year": 1682,
+   "year_to": 1683,
+   "months": "XI–VI"
+  },
+  {
+   "scan": 288,
+   "type": "O",
+   "year": 1683,
+   "months": "VI–VIII"
+  },
+  {
+   "scan": 289,
+   "type": "O",
+   "year": 1683,
+   "months": "X"
+  },
+  {
+   "scan": 290,
+   "type": "O",
+   "year": 1683,
+   "months": "XI"
+  },
+  {
+   "scan": 291,
+   "type": "O",
+   "year": 1684,
+   "months": "I–V"
+  },
+  {
+   "scan": 292,
+   "type": "O",
+   "year": 1684,
+   "months": "VI–X"
+  },
+  {
+   "scan": 293,
+   "type": "O",
+   "year": 1684,
+   "months": "X–XI"
+  },
+  {
+   "scan": 294,
+   "type": "O",
+   "year": 1684,
+   "year_to": 1685,
+   "months": "XI–II"
+  },
+  {
+   "scan": 295,
+   "type": "O",
+   "year": 1685,
+   "months": "II–IX"
+  },
+  {
+   "scan": 296,
+   "type": "O",
+   "year": 1685,
+   "months": "XI"
+  },
+  {
+   "scan": 297,
+   "type": "O",
+   "year": 1685,
+   "year_to": 1686,
+   "months": "X–X"
+  },
+  {
+   "scan": 298,
+   "type": "O",
+   "year": 1686,
+   "months": "VI–XI"
+  },
+  {
+   "scan": 299,
+   "type": "O",
+   "year": 1687,
+   "months": "I–XI"
+  },
+  {
+   "scan": 300,
+   "type": "O",
+   "year": 1687,
+   "months": "XII"
+  },
+  {
+   "scan": 301,
+   "type": "O",
+   "year": 1688,
+   "months": "II–VIII"
+  },
+  {
+   "scan": 302,
+   "type": "O",
+   "year": 1688,
+   "months": "IX–XI"
+  },
+  {
+   "scan": 303,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1689,
+   "months": "XI–V"
+  },
+  {
+   "scan": 304,
+   "type": "O",
+   "year": 1689,
+   "months": "X"
+  },
+  {
+   "scan": 305,
+   "type": "O",
+   "year": 1689,
+   "year_to": 1690,
+   "months": "XI–V"
+  },
+  {
+   "scan": 306,
+   "type": "O",
+   "year": 1690,
+   "months": "XI"
+  },
+  {
+   "scan": 308,
+   "type": "N",
+   "year": 1693,
+   "months": "X–XI"
+  },
+  {
+   "scan": 309,
+   "type": "N",
+   "year": 1693,
+   "year_to": 1694,
+   "months": "XII–I"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1694,
+   "months": "I"
+  },
+  {
+   "scan": 311,
+   "type": "N",
+   "year": 1694,
+   "months": "I–II"
+  },
+  {
+   "scan": 312,
+   "type": "N",
+   "year": 1694,
+   "months": "III–IV"
+  },
+  {
+   "scan": 313,
+   "type": "N",
+   "year": 1694,
+   "months": "IV–V"
+  },
+  {
+   "scan": 314,
+   "type": "N",
+   "year": 1690,
+   "months": "III–IV"
+  },
+  {
+   "scan": 315,
+   "type": "N",
+   "year": 1690,
+   "months": "IV"
+  },
+  {
+   "scan": 316,
+   "type": "N",
+   "year": 1690,
+   "months": "IV–V"
+  },
+  {
+   "scan": 317,
+   "type": "N",
+   "year": 1690,
+   "months": "V–VI"
+  },
+  {
+   "scan": 318,
+   "type": "N",
+   "year": 1690,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 319,
+   "type": "N",
+   "year": 1690,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 320,
+   "type": "N",
+   "year": 1690,
+   "months": "VIII–IX"
+  },
+  {
+   "scan": 321,
+   "type": "N",
+   "year": 1690,
+   "months": "VI–IX"
+  },
+  {
+   "scan": 322,
+   "type": "N",
+   "year": 1690,
+   "months": "X"
+  },
+  {
+   "scan": 323,
+   "type": "N",
+   "year": 1690,
+   "months": "X–XI"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1690,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 326,
+   "type": "N",
+   "year": 1691,
+   "months": "I"
+  },
+  {
+   "scan": 327,
+   "type": "N",
+   "year": 1691,
+   "months": "I–II"
+  },
+  {
+   "scan": 328,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 329,
+   "type": "N",
+   "year": 1691,
+   "months": "III"
+  },
+  {
+   "scan": 330,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 331,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 332,
+   "type": "N",
+   "year": 1691,
+   "months": "V"
+  },
+  {
+   "scan": 333,
+   "type": "N",
+   "year": 1691,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 334,
+   "type": "N",
+   "year": 1691,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 335,
+   "type": "N",
+   "year": 1691,
+   "months": "VII–VIII"
+  },
+  {
+   "scan": 336,
+   "type": "N",
+   "year": 1691,
+   "months": "VIII–X"
+  },
+  {
+   "scan": 337,
+   "type": "N",
+   "year": 1691
+  },
+  {
+   "scan": 338,
+   "type": "N",
+   "year": 1691,
+   "months": "XI–XII"
+  },
+  {
+   "scan": 339,
+   "type": "N",
+   "year": 1692,
+   "months": "I"
+  },
+  {
+   "scan": 340,
+   "type": "N",
+   "year": 1692,
+   "months": "I"
+  },
+  {
+   "scan": 341,
+   "type": "N",
+   "year": 1692,
+   "months": "II"
+  },
+  {
+   "scan": 342,
+   "type": "N",
+   "year": 1692
+  },
+  {
+   "scan": 343,
+   "type": "N",
+   "year": 1692,
+   "months": "III–IV"
+  },
+  {
+   "scan": 344,
+   "type": "N",
+   "year": 1692
+  },
+  {
+   "scan": 345,
+   "type": "N",
+   "year": 1692,
+   "months": "V"
+  },
+  {
+   "scan": 346,
+   "type": "N",
+   "year": 1692
+  },
+  {
+   "scan": 347,
+   "type": "N",
+   "year": 1692
+  },
+  {
+   "scan": 348,
+   "type": "N",
+   "year": 1692
+  },
+  {
+   "scan": 349,
+   "type": "N",
+   "year": 1692
+  },
+  {
+   "scan": 350,
+   "type": "N",
+   "year": 1692,
+   "months": "IX–X"
+  },
+  {
+   "scan": 351,
+   "type": "N",
+   "year": 1692
+  },
+  {
+   "scan": 352,
+   "type": "N",
+   "year": 1692,
+   "months": "XII"
+  },
+  {
+   "scan": 353,
+   "type": "N",
+   "year": 1693,
+   "months": "I"
+  },
+  {
+   "scan": 354,
+   "type": "N",
+   "year": 1693
+  },
+  {
+   "scan": 355,
+   "type": "N",
+   "year": 1693,
+   "months": "II"
+  },
+  {
+   "scan": 356,
+   "type": "N",
+   "year": 1693,
+   "months": "II–III"
+  },
+  {
+   "scan": 357,
+   "type": "N",
+   "year": 1693,
+   "months": "III"
+  },
+  {
+   "scan": 358,
+   "type": "N",
+   "year": 1693
+  },
+  {
+   "scan": 359,
+   "type": "N",
+   "year": 1693,
+   "months": "IV"
+  },
+  {
+   "scan": 360,
+   "type": "N",
+   "year": 1693,
+   "months": "V–VI"
+  },
+  {
+   "scan": 361,
+   "type": "N",
+   "year": 1693,
+   "months": "VI–VII"
+  },
+  {
+   "scan": 362,
+   "type": "N",
+   "year": 1693,
+   "months": "VII–IX"
+  },
+  {
+   "scan": 363,
+   "type": "N",
+   "year": 1693
+  },
+  {
+   "scan": 364,
+   "type": "N",
+   "year": 1691,
+   "place": "Slapy"
+  },
+  {
+   "scan": 368,
+   "type": "N",
+   "year": 1692,
+   "year_to": 1693,
+   "months": "VII–II"
+  },
+  {
+   "scan": 369,
+   "type": "N",
+   "year": 1692,
+   "year_to": 1693,
+   "months": "VI–V"
+  },
+  {
+   "scan": 370,
+   "type": "N",
+   "year": 1693,
+   "months": "VIII–X"
+  },
+  {
+   "scan": 371,
+   "type": "N",
+   "year": 1693,
+   "months": "X"
+  },
+  {
+   "scan": 450,
+   "type": "N",
+   "year": 1661
+  },
+  {
+   "scan": 451,
+   "type": "N",
+   "year": 1661,
+   "months": "VI–VIII"
+  },
+  {
+   "scan": 454,
+   "note": "přehled uspořádání knihy z roku 1957"
+  }
+ ],
+ "sections": [
+  {
+   "scans": "4–37",
+   "type": "N",
+   "years": "1656–1660"
+  },
+  {
+   "scans": "38–49",
+   "type": "N",
+   "years": "1660–1661"
+  },
+  {
+   "scans": "50–65",
+   "type": "N",
+   "years": "1661–1663"
+  },
+  {
+   "scans": "66–147",
+   "type": "N",
+   "years": "1685–1690"
+  },
+  {
+   "scans": "148–179",
+   "type": "N",
+   "years": "1663–1668"
+  },
+  {
+   "scans": "180–181",
+   "type": "N",
+   "years": "1670–1671"
+  },
+  {
+   "scans": "182–197",
+   "type": "N",
+   "years": "1675–1677"
+  },
+  {
+   "scans": "198–213",
+   "type": "N",
+   "years": "1668–1670"
+  },
+  {
+   "scans": "214–225",
+   "type": "N",
+   "years": "1671–1672"
+  },
+  {
+   "scans": "226–257",
+   "type": "N",
+   "years": "1677–1679"
+  },
+  {
+   "scans": "258–275",
+   "type": "N",
+   "years": "1672–1675"
+  },
+  {
+   "scans": "277–307",
+   "type": "O",
+   "years": "1680–1691"
+  },
+  {
+   "scans": "308–313",
+   "type": "N",
+   "years": "1693–1694"
+  },
+  {
+   "scans": "314–363",
+   "type": "N",
+   "years": "1690–1693"
+  },
+  {
+   "scans": "364–367",
+   "type": "N",
+   "years": "1691–1701",
+   "place": "Slapy"
+  },
+  {
+   "scans": "370–371",
+   "type": "N",
+   "years": "1693"
+  },
+  {
+   "scans": "372–449",
+   "type": "N",
+   "years": "1691–1701",
+   "place": "Slapy"
+  },
+  {
+   "scans": "450–451",
+   "type": "N",
+   "years": "1661"
+  },
+  {
+   "scans": "452–453",
+   "type": "N",
+   "years": "1660"
+  }
+ ],
+ "notes": [
+  "Bez rejstříku. Listy jsou zpřeházené; vlepený strojopisný přehled pořadí z roku 1957 je na sn. 454.",
+  "Mezi listopadem 1679 a únorem 1685 křty v knize chybějí, stejně od května 1694 do června 1696 (dál kniha N2 O2).",
+  "Sn. 364–367 a 372–449 jsou křty fary Slapy 1691–1701."
+ ],
+ "sources": [
+  {
+   "by": "rodokmen",
+   "date": "2026-12-31"
+  }
+ ]
+}

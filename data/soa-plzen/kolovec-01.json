@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "kolovec-01",
+ "url": "https://www.portafontium.eu/register/soap-pn/kolovec-01",
+ "signature": "Koloveč 01",
+ "parish": "Koloveč",
+ "records": {
+  "N": "1650–1701",
+  "O": "1650–1701",
+  "Z": "1650–1701"
+ },
+ "district": "Domažlice",
+ "scans": 197,
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1662,
+   "months": "XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1669,
+   "months": "IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1677,
+   "year_to": 1678,
+   "months": "VIII–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1678,
+   "months": "II–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 83,
+   "type": "N",
+   "year": 1683,
+   "months": "VII–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1683,
+   "year_to": 1684,
+   "months": "XI–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 161,
+   "type": "N",
+   "year": 1665,
+   "year_to": 1666,
+   "months": "V–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 164,
+   "type": "N",
+   "year": 1666,
+   "year_to": 1667,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
+  }
+ ]
+}

@@ -25,20 +25,88 @@
    "by": "matriky-index"
   },
   {
+   "scan": 35,
+   "type": "Z",
+   "year": 1771,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1772,
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 44,
    "type": "Z",
    "year": 1774,
    "months": "V",
    "by": "matriky-index"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1775,
+   "months": "V–XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1775,
+   "year_to": 1776,
+   "months": "XII–III",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "VIII–IV",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1781,
+   "year_to": 1782,
+   "months": "IX–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 63,
+   "type": "iZ",
+   "letters": "A",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 64,
+   "type": "iZ",
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 66,
+   "type": "iZ",
+   "letters": "C–Ch",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "district": "Klatovy",
+ "scans": 88,
+ "order": "chronological"
 }

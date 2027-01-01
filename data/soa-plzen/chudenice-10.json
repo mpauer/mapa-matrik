@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "chudenice-10",
+ "url": "https://www.portafontium.eu/register/soap-pn/chudenice-10",
+ "signature": "Chudenice 10",
+ "parish": "Chudenice",
+ "records": {
+  "Z": "1784–1801"
+ },
+ "places": [
+  "Kámen"
+ ],
+ "place_codes": {
+  "Kámen": 75833
+ },
+ "district": "Klatovy",
+ "points": [
+  {
+   "scan": 44,
+   "type": "Z",
+   "place": "Kámen",
+   "year": 1785,
+   "months": "VI",
+   "note": "začátek úmrtí vsi",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "place": "Kámen",
+   "year": 1796,
+   "year_to": 1801,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
+  }
+ ]
+}

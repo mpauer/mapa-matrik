@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "nemcice-15",
+ "url": "https://www.portafontium.eu/register/soap-pn/nemcice-15",
+ "signature": "Němčice 15",
+ "parish": "Němčice",
+ "records": {
+  "iN": "1700–1855",
+  "iO": "1700–1855",
+  "iZ": "1700–1855"
+ },
+ "district": "Klatovy",
+ "scans": 265,
+ "points": [
+  {
+   "scan": 218,
+   "type": "iO",
+   "letters": "C–Ch",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 222,
+   "type": "iO",
+   "letters": "E",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
+  }
+ ]
+}

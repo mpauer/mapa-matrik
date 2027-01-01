@@ -23,12 +23,33 @@
    "year": 1806,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "place": "Trnčí",
+   "year": 1784,
+   "months": "V",
+   "note": "začátek vsi",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 52,
+   "type": "Z",
+   "place": "Trnčí",
+   "year": 1787,
+   "note": "do března 1787",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
   }
  ],
  "notes": [

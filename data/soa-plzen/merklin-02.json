@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "merklin-02",
+ "url": "https://www.portafontium.eu/register/soap-pn/merklin-02",
+ "signature": "Merklín 02",
+ "parish": "Merklín",
+ "records": {
+  "N": "1698–1736",
+  "O": "1698–1736",
+  "Z": "1698–1736"
+ },
+ "district": "Plzeň-jih",
+ "scans": 352,
+ "points": [
+  {
+   "scan": 206,
+   "type": "O",
+   "year": 1710,
+   "page": "311",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 208,
+   "type": "O",
+   "year": 1712,
+   "page": "315",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 300,
+   "type": "Z",
+   "year": 1720,
+   "months": "VII–XI",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
+  }
+ ]
+}

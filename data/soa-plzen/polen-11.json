@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "polen-11",
+ "url": "https://www.portafontium.eu/register/soap-pn/polen-11",
+ "signature": "Poleň 11",
+ "parish": "Poleň",
+ "records": {
+  "iN": "1665–1786",
+  "iO": "1665–1786",
+  "iZ": "1665–1786"
+ },
+ "district": "Klatovy",
+ "scans": 147,
+ "points": [
+  {
+   "scan": 112,
+   "type": "iZ",
+   "letters": "V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 115,
+   "type": "iO",
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 117,
+   "type": "iO",
+   "letters": "C",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 121,
+   "type": "iO",
+   "letters": "F",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 122,
+   "type": "iO",
+   "letters": "H–Ch",
+   "year": 1716,
+   "year_to": 1746,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 123,
+   "type": "iO",
+   "letters": "H–Ch",
+   "year": 1747,
+   "year_to": 1768,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 124,
+   "type": "iO",
+   "letters": "H–Ch",
+   "year": 1769,
+   "year_to": 1786,
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
+  }
+ ]
+}

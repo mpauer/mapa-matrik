@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "dolany-23",
+ "url": "https://www.portafontium.eu/register/soap-pn/dolany-23",
+ "signature": "Dolany 23",
+ "parish": "Dolany",
+ "records": {
+  "iN": "1731–1803"
+ },
+ "district": "Klatovy",
+ "scans": 47,
+ "notes": [
+  "a = Dolany 01, b = Dolany 02, c = Dolany 03; číslo je strana knihy."
+ ],
+ "points": [
+  {
+   "scan": 4,
+   "type": "iN",
+   "letters": "B",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "letters": "C–Ch",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 20,
+   "type": "iN",
+   "letters": "K",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "letters": "S",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
+  }
+ ]
+}

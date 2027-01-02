@@ -223,7 +223,7 @@
    "scan": 262,
    "type": "N",
    "year": 1751,
-   "months": "XI",
+   "months": "XI–XII",
    "by": "ochaloup"
   },
   {
@@ -435,7 +435,7 @@
    "scan": 350,
    "type": "O",
    "year": 1729,
-   "months": "VIII–X",
+   "months": "VIII–XI",
    "by": "ochaloup"
   },
   {
@@ -458,6 +458,13 @@
    "year": 1730,
    "months": "VI–X",
    "by": "ochaloup"
+  },
+  {
+   "scan": 379,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1742,
+   "by": "matriky-index"
   },
   {
    "scan": 379,
@@ -537,6 +544,13 @@
    "year": 1752,
    "months": "I",
    "by": "RadekSourek"
+  },
+  {
+   "scan": 411,
+   "type": "N",
+   "year": 1753,
+   "months": "IX",
+   "by": "matriky-index"
   },
   {
    "scan": 411,
@@ -799,6 +813,10 @@
   {
    "by": "RadekSourek",
    "date": "2026-12-26"
+  },
+  {
+   "by": "matriky-index",
+   "date": "2027-01-02"
   }
  ]
 }

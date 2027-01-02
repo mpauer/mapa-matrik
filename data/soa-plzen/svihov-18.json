@@ -11,11 +11,69 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "iN",
+   "letters": "A",
+   "note": "sloupce křty / svatby / úmrtí",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 6,
+   "type": "iN",
+   "letters": "B",
+   "year": 1733,
+   "year_to": 1744,
+   "note": "sloupce křty / svatby / úmrtí",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 10,
+   "type": "iN",
+   "letters": "C",
+   "year": 1715,
+   "note": "sloupce křty / svatby / úmrtí",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 11,
+   "type": "iN",
+   "letters": "C",
+   "year": 1725,
+   "year_to": 1738,
+   "note": "sloupce křty / svatby / úmrtí",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 12,
+   "type": "iN",
+   "letters": "C",
+   "year": 1739,
+   "year_to": 1753,
+   "note": "sloupce křty / svatby / úmrtí",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 13,
+   "type": "iN",
+   "letters": "C",
+   "year": 1754,
+   "year_to": 1770,
+   "note": "sloupce křty / svatby / úmrtí",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 22,
    "type": "O",
    "year": 1750,
    "year_to": 1753,
    "by": "pe-pan"
+  },
+  {
+   "scan": 30,
+   "type": "iN",
+   "letters": "J",
+   "note": "sloupce křty / svatby / úmrtí",
+   "by": "BorgDogCZ"
   },
   {
    "scan": 35,
@@ -30,15 +88,30 @@
    "year": 1747,
    "year_to": 1755,
    "by": "pe-pan"
+  },
+  {
+   "scan": 60,
+   "type": "iN",
+   "letters": "S",
+   "year": 1733,
+   "year_to": 1742,
+   "note": "sloupce křty / svatby / úmrtí",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "district": "Klatovy",
+ "scans": 80
 }

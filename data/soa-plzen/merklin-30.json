@@ -11,6 +11,28 @@
  },
  "points": [
   {
+   "scan": 40,
+   "type": "iN",
+   "letters": "S–T",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 45,
+   "type": "iO",
+   "letters": "A–B",
+   "year": 1736,
+   "year_to": 1784,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 46,
+   "type": "iO",
+   "letters": "B–E",
+   "year": 1736,
+   "year_to": 1784,
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 47,
    "type": "O",
    "year": 1741,
@@ -18,17 +40,67 @@
    "by": "pe-pan"
   },
   {
+   "scan": 47,
+   "type": "iO",
+   "letters": "F–H",
+   "year": 1736,
+   "year_to": 1784,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 48,
+   "type": "iO",
+   "letters": "H–J",
+   "year": 1736,
+   "year_to": 1784,
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 49,
    "type": "O",
    "year": 1741,
    "year_to": 1754,
    "by": "pe-pan"
+  },
+  {
+   "scan": 55,
+   "type": "iO",
+   "letters": "B–K",
+   "note": "dodatky",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 56,
+   "type": "iO",
+   "letters": "K–T",
+   "note": "dodatky",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 58,
+   "type": "iO",
+   "letters": "B–E",
+   "year": 1655,
+   "year_to": 1736,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 59,
+   "type": "iO",
+   "letters": "F–J",
+   "year": 1655,
+   "year_to": 1736,
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
   }
  ],
  "notes": [

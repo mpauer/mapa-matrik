@@ -9,7 +9,7 @@
  "records": {
   "N": "1724–1752",
   "O": "1724–1752",
-  "Z": "1729–1750"
+  "Z": "1724–1751"
  },
  "points": [
   {
@@ -22,8 +22,8 @@
   {
    "scan": 8,
    "type": "N",
-   "year": 1726,
-   "months": "I",
+   "year": 1725,
+   "year_to": 1726,
    "by": "pe-pan"
   },
   {
@@ -38,6 +38,13 @@
    "type": "N",
    "year": 1729,
    "months": "III",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1730,
+   "months": "IV",
    "by": "pe-pan"
   },
   {
@@ -65,7 +72,7 @@
    "scan": 29,
    "type": "N",
    "year": 1741,
-   "months": "VIII",
+   "months": "VIII–XII",
    "by": "pe-pan"
   },
   {
@@ -132,10 +139,24 @@
    "by": "pe-pan"
   },
   {
+   "scan": 49,
+   "type": "O",
+   "year": 1726,
+   "months": "I–VIII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 50,
    "type": "O",
    "year": 1728,
-   "months": "I–II",
+   "months": "I–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1729,
+   "months": "II–IX",
    "by": "pe-pan"
   },
   {
@@ -209,6 +230,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 62,
+   "type": "Z",
+   "year": 1724,
+   "months": "XII",
+   "by": "pe-pan"
+  },
+  {
    "scan": 64,
    "type": "Z",
    "year": 1729,
@@ -227,6 +255,13 @@
    "type": "Z",
    "year": 1732,
    "months": "XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 67,
+   "type": "Z",
+   "year": 1734,
+   "months": "XI–XII",
    "by": "pe-pan"
   },
   {
@@ -251,17 +286,24 @@
    "by": "pe-pan"
   },
   {
+   "scan": 71,
+   "type": "Z",
+   "year": 1742,
+   "year_to": 1743,
+   "by": "pe-pan"
+  },
+  {
    "scan": 72,
    "type": "Z",
-   "year": 1744,
-   "months": "X–XI",
+   "year": 1743,
+   "year_to": 1745,
    "by": "pe-pan"
   },
   {
    "scan": 73,
    "type": "Z",
    "year": 1746,
-   "months": "XI",
+   "months": "V–XI",
    "by": "pe-pan"
   },
   {
@@ -276,6 +318,13 @@
    "type": "Z",
    "year": 1749,
    "year_to": 1750,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1750,
+   "year_to": 1751,
    "by": "pe-pan"
   }
  ],

@@ -8,9 +8,73 @@
  "parish": "Přepychy",
  "records": {
   "O": "1636–1678",
-  "N": "1669–1677"
+  "N": "1641–1678",
+  "Z": "1641–1643"
  },
  "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1641,
+   "months": "XI–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1641,
+   "months": "XI",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1641,
+   "months": "XI–XII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1643,
+   "months": "VI–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1643,
+   "months": "VII–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1643,
+   "months": "VI–VIII",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1643,
+   "months": "VIII–IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1643,
+   "months": "IX",
+   "by": "pe-pan"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1643,
+   "months": "VIII–IX",
+   "by": "pe-pan"
+  },
   {
    "scan": 48,
    "type": "O",
@@ -33,11 +97,18 @@
    "by": "matriky-index"
   },
   {
+   "scan": 73,
+   "type": "N",
+   "year": 1671,
+   "months": "III–VI",
+   "by": "pe-pan"
+  },
+  {
    "scan": 74,
    "type": "N",
    "year": 1671,
-   "months": "XI",
-   "by": "matriky-index"
+   "year_to": 1672,
+   "by": "pe-pan"
   },
   {
    "scan": 78,
@@ -52,6 +123,48 @@
    "year": 1677,
    "months": "IX",
    "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1662,
+   "year_to": 1666,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1666,
+   "year_to": 1668,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1668,
+   "year_to": 1671,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1671,
+   "year_to": 1675,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1675,
+   "year_to": 1678,
+   "by": "pe-pan"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1659,
+   "year_to": 1660,
+   "by": "pe-pan"
   }
  ],
  "sources": [

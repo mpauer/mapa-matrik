@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "lohnsburg-301-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/lohnsburg/301%252F01/",
+ "signature": "Lohnsburg – Sterbebuch 01 (1), 301/01",
+ "parish": "Lohnsburg",
+ "records": {
+  "Z": "1750–1785"
+ },
+ "scans": 55,
+ "points": [
+  {
+   "scan": 3,
+   "type": "Z",
+   "year": 1750,
+   "months": "VII–XI",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
+  }
+ ]
+}

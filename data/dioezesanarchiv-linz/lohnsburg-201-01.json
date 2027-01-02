@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "dioezesanarchiv-linz",
+ "portal": "matricula",
+ "portal_id": "lohnsburg-201-01",
+ "url": "https://data.matricula-online.eu/de/oesterreich/oberoesterreich/lohnsburg/201%252F01/",
+ "signature": "Lohnsburg – Trauungsbuch 01 (1), 201/01",
+ "parish": "Lohnsburg",
+ "records": {
+  "O": "1750–1785"
+ },
+ "scans": 103,
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1750,
+   "months": "VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1750,
+   "months": "VI–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1750,
+   "months": "XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1751,
+   "months": "II–V",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
+  }
+ ]
+}

@@ -11,6 +11,29 @@
  },
  "points": [
   {
+   "scan": 10,
+   "type": "O",
+   "year": 1764,
+   "months": "IX–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1764,
+   "year_to": 1765,
+   "months": "XI–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "VIII–X",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 13,
    "type": "O",
    "year": 1766,
@@ -18,20 +41,130 @@
    "by": "matriky-index"
   },
   {
+   "scan": 14,
+   "type": "O",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "X–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1768,
+   "months": "II–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "XI–X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "XI–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1770,
+   "year_to": 1772,
+   "months": "XI–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1772,
+   "months": "VI–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1773,
+   "months": "I–X",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1773,
+   "year_to": 1774,
+   "months": "XI–I",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1774,
+   "year_to": 1775,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1775,
+   "year_to": 1776,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1776,
+   "months": "V–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1776,
+   "year_to": 1777,
+   "months": "XI–II",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 32,
    "type": "O",
    "year": 1782,
    "months": "XI",
    "by": "matriky-index"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1784,
+   "note": "konec oddaných",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 36,
+   "type": "iO",
+   "note": "začátek rejstříku",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "district": "Klatovy",
+ "scans": 55,
+ "order": "chronological"
 }

@@ -40,6 +40,13 @@
  ],
  "points": [
   {
+   "scan": 5,
+   "type": "iN",
+   "letters": "B",
+   "note": "sloupce oddaní/pokřtění/zemřelí",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 15,
    "type": "iN",
    "letters": "C",
@@ -55,6 +62,31 @@
    "year": 1714,
    "year_to": 1727,
    "by": "ondrnovy"
+  },
+  {
+   "scan": 17,
+   "type": "iN",
+   "letters": "C",
+   "year": 1736,
+   "year_to": 1747,
+   "note": "sloupce oddaní/pokřtění/zemřelí",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 19,
+   "type": "iN",
+   "letters": "C",
+   "year": 1761,
+   "year_to": 1772,
+   "note": "sloupce oddaní/pokřtění/zemřelí",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 25,
+   "type": "iN",
+   "letters": "E",
+   "note": "sloupce oddaní/pokřtění/zemřelí",
+   "by": "BorgDogCZ"
   },
   {
    "scan": 34,
@@ -122,6 +154,13 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 45,
+   "type": "iN",
+   "letters": "J",
+   "note": "sloupce oddaní/pokřtění/zemřelí",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 46,
    "type": "iN",
    "letters": "K",
@@ -174,6 +213,10 @@
   {
    "by": "ondrnovy",
    "date": "2026-12-28"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
   }
  ]
 }

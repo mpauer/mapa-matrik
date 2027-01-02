@@ -32,6 +32,120 @@
  "order": "chronological",
  "points": [
   {
+   "scan": 9,
+   "type": "O",
+   "year": 1678,
+   "year_to": 1679,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1679,
+   "year_to": 1682,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1683,
+   "year_to": 1685,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1685,
+   "year_to": 1687,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1688,
+   "year_to": 1689,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1689,
+   "year_to": 1691,
+   "months": "V–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1692,
+   "year_to": 1694,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1695,
+   "year_to": 1696,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 16,
+   "type": "O",
+   "year": 1696,
+   "months": "XI",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1696,
+   "year_to": 1697,
+   "months": "XI–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1698,
+   "year_to": 1699,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 19,
+   "type": "O",
+   "year": 1700,
+   "year_to": 1702,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1703,
+   "year_to": 1704,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1704,
+   "months": "IX–XI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 22,
+   "type": "O",
+   "year": 1705,
+   "year_to": 1706,
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1711,
+   "year_to": 1712,
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 39,
    "type": "O",
    "year": 1728,
@@ -445,6 +559,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-28"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
   }
  ]
 }

@@ -11,6 +11,34 @@
  },
  "points": [
   {
+   "scan": 3,
+   "type": "N",
+   "year": 1750,
+   "months": "I–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1750,
+   "months": "III–VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1750,
+   "months": "VI–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1751,
+   "months": "IX–XI",
+   "by": "BorgDogCZ"
+  },
+  {
    "scan": 69,
    "type": "N",
    "year": 1765,
@@ -29,6 +57,10 @@
   {
    "by": "BorgDogCZ",
    "date": "2026-12-28"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
   }
  ]
 }

@@ -7,9 +7,75 @@
  "signature": "Dolany 01, Matrika narozených Matrika oddaných Matrika zemřelých",
  "parish": "Dolany",
  "records": {
-  "N": "1744–1753"
+  "N": "1744–1753",
+  "O": "1741"
  },
  "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1739,
+   "months": "III–VII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "X–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1740,
+   "months": "II–V",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1740,
+   "months": "VI–VIII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "VIII–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1741,
+   "months": "II–VI",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1741,
+   "months": "VI–IX",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1741,
+   "months": "IX–XII",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1742,
+   "months": "I–IV",
+   "by": "BorgDogCZ"
+  },
   {
    "scan": 44,
    "type": "N",
@@ -30,15 +96,78 @@
    "year": 1753,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 108,
+   "type": "O",
+   "year": 1733,
+   "year_to": 1734,
+   "page": "207",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1736,
+   "months": "X–XI",
+   "page": "217",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "XI–IX",
+   "page": "227",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1741,
+   "months": "VII",
+   "by": "matriky-index"
+  },
+  {
+   "scan": 123,
+   "type": "O",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "X–II",
+   "page": "237",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "XI–II",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 160,
+   "type": "Z",
+   "year": 1744,
+   "year_to": 1745,
+   "page": "310",
+   "by": "BorgDogCZ"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-20"
+  },
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
   }
  ],
  "notes": [
   "Roky v records jen podle zápisů přečtených v indexu matrik; kniha může být širší."
- ]
+ ],
+ "district": "Klatovy",
+ "scans": 191
 }

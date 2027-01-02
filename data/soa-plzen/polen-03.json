@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-plzen",
+ "portal": "portafontium",
+ "portal_id": "polen-03",
+ "url": "https://www.portafontium.eu/register/soap-pn/polen-03",
+ "signature": "Poleň 03",
+ "parish": "Poleň",
+ "records": {
+  "N": "1710–1745",
+  "O": "1710–1745",
+  "Z": "1710–1745"
+ },
+ "district": "Klatovy",
+ "scans": 206,
+ "points": [
+  {
+   "scan": 122,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "XI–II",
+   "page": "fol. 120r",
+   "by": "BorgDogCZ"
+  },
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1731,
+   "year_to": 1732,
+   "months": "XI–X",
+   "page": "fol. 122r",
+   "by": "BorgDogCZ"
+  }
+ ],
+ "sources": [
+  {
+   "by": "BorgDogCZ",
+   "date": "2027-01-01"
+  }
+ ]
+}
